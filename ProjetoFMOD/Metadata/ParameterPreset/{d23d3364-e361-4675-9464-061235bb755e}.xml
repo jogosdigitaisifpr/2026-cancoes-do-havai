@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{d23d3364-e361-4675-9464-061235bb755e}">
+		<property name="name">
+			<value>player_note_index</value>
+		</property>
+		<relationship name="folder">
+			<destination>{84637981-b016-4ee2-b6ad-236298705894}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d80152ce-e335-484d-834d-d747caf258d7}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d80152ce-e335-484d-834d-d747caf258d7}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>88</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

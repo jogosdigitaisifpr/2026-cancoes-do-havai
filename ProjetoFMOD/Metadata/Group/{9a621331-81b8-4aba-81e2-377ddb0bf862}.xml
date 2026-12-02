@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{9a621331-81b8-4aba-81e2-377ddb0bf862}">
+		<property name="name">
+			<value>non_muffled_damage</value>
+		</property>
+		<relationship name="masters">
+			<destination>{0eb6eaf8-7bd2-4468-9347-7059e970d623}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{d4ba0c3e-b6e4-486f-af0c-2a1763aaddd4}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6fcf3548-2564-434e-8fd3-e8b4b618f73e}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{922c65bb-57b1-4177-a055-5ccad181972c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{d4ba0c3e-b6e4-486f-af0c-2a1763aaddd4}">
+		<relationship name="effects">
+			<destination>{b9f803f3-dd9d-4749-b80c-130303c9cb12}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6fcf3548-2564-434e-8fd3-e8b4b618f73e}" />
+	<object class="MixerBusFader" id="{b9f803f3-dd9d-4749-b80c-130303c9cb12}" />
+</objects>

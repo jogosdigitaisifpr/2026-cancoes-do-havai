@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{d6851302-35c0-4a61-914b-6d6cf4efff1d}">
+		<property name="name">
+			<value>kauai_frequency</value>
+		</property>
+		<relationship name="folder">
+			<destination>{84637981-b016-4ee2-b6ad-236298705894}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{fcd9f72d-bc4c-4a58-8d95-49d91c133a1f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{fcd9f72d-bc4c-4a58-8d95-49d91c133a1f}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

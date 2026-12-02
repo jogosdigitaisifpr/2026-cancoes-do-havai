@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{41865af1-fde4-4e34-a276-2576e4a02adf}">
+		<property name="name">
+			<value>npc_note_index</value>
+		</property>
+		<relationship name="folder">
+			<destination>{84637981-b016-4ee2-b6ad-236298705894}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{065dfe4d-7a96-4176-962f-c7ddb64f8465}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{065dfe4d-7a96-4176-962f-c7ddb64f8465}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>88</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

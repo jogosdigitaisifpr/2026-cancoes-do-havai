@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{87d54bb4-13a6-40b5-aec2-0d29eae19c2c}">
+		<property name="name">
+			<value>muffled_damage</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{6299d6f4-85f2-40c6-b980-b1ce6c4c7aad}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{f26757cf-a757-49b5-97b7-6d76e8a76d21}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{922c65bb-57b1-4177-a055-5ccad181972c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{6299d6f4-85f2-40c6-b980-b1ce6c4c7aad}">
+		<relationship name="effects">
+			<destination>{b916fd78-3a0e-4131-a163-d498db419384}</destination>
+			<destination>{10039786-76ac-4105-a370-3cc0560f195d}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{f26757cf-a757-49b5-97b7-6d76e8a76d21}" />
+	<object class="MixerBusFader" id="{b916fd78-3a0e-4131-a163-d498db419384}" />
+	<object class="MultibandEqEffect" id="{10039786-76ac-4105-a370-3cc0560f195d}">
+		<property name="frequencyA">
+			<value>22000</value>
+		</property>
+		<property name="qualityA">
+			<value>1</value>
+		</property>
+	</object>
+</objects>

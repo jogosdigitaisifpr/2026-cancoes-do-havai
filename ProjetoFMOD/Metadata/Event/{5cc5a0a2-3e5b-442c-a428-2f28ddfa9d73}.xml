@@ -1,0 +1,1024 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Event" id="{5cc5a0a2-3e5b-442c-a428-2f28ddfa9d73}">
+		<property name="name">
+			<value>npc_othersong</value>
+		</property>
+		<property name="outputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5be32bd4-d817-4bc5-9485-59c30c62f4a1}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{fe022485-b24e-438d-927d-4d31a919b865}</destination>
+		</relationship>
+		<relationship name="masterTrack">
+			<destination>{64c70468-5aca-4ae9-be87-a931141b22c5}</destination>
+		</relationship>
+		<relationship name="mixerInput">
+			<destination>{6005b93b-9036-4cba-90e5-392272552fa1}</destination>
+		</relationship>
+		<relationship name="automatableProperties">
+			<destination>{aba39ca2-7a96-41f9-8f43-ccace1a50d5c}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{38c4c89b-beb4-4585-9196-d59318d86159}</destination>
+		</relationship>
+		<relationship name="groupTracks">
+			<destination>{e4db43b8-ccd9-4487-a3b2-43fbd48706ff}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{3e1079b4-5a01-447e-948c-f42f6ff31f99}</destination>
+		</relationship>
+		<relationship name="parameters">
+			<destination>{c880abb1-3828-46e9-85df-6f0113595244}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{042b9cd2-cd69-4825-9409-3a8abb4112c5}</destination>
+		</relationship>
+	</object>
+	<object class="EventMixer" id="{fe022485-b24e-438d-927d-4d31a919b865}">
+		<relationship name="masterBus">
+			<destination>{e9460707-7d97-42fa-8c90-811955e48b45}</destination>
+		</relationship>
+	</object>
+	<object class="MasterTrack" id="{64c70468-5aca-4ae9-be87-a931141b22c5}">
+		<relationship name="mixerGroup">
+			<destination>{e9460707-7d97-42fa-8c90-811955e48b45}</destination>
+		</relationship>
+	</object>
+	<object class="MixerInput" id="{6005b93b-9036-4cba-90e5-392272552fa1}">
+		<relationship name="effectChain">
+			<destination>{14e2fb32-7dad-47e5-bd86-e6cc65e9dc45}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{754dd296-734f-4a4e-b5fd-141b09f7acaf}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{c3f5adc1-3787-446c-a041-fd72b015b67c}</destination>
+		</relationship>
+	</object>
+	<object class="EventAutomatableProperties" id="{aba39ca2-7a96-41f9-8f43-ccace1a50d5c}" />
+	<object class="MarkerTrack" id="{38c4c89b-beb4-4585-9196-d59318d86159}" />
+	<object class="GroupTrack" id="{e4db43b8-ccd9-4487-a3b2-43fbd48706ff}">
+		<relationship name="modules">
+			<destination>{3c321c0b-8cda-491f-8825-7464edf20ab8}</destination>
+			<destination>{2caf6e73-efc9-4f0a-9094-54fce94bc480}</destination>
+			<destination>{6f84187d-84e3-46cb-b230-85b26e0ae525}</destination>
+			<destination>{56371b3c-ecdf-4cd4-81a0-cb550ecfdaaa}</destination>
+			<destination>{c5343f84-c31c-4800-80b8-4e2dc7798477}</destination>
+			<destination>{1f9ed954-fcd2-4673-afd9-5fa6234c6bbb}</destination>
+			<destination>{52fee752-0592-45d0-b063-f851123d8c5d}</destination>
+			<destination>{1607f0fe-8c0d-4e25-bb0f-7d0953902a56}</destination>
+			<destination>{f1cf898d-2a25-4328-b1f0-97e15d0191c0}</destination>
+			<destination>{05f0c85f-c11e-43f0-8beb-03fd4aaa2659}</destination>
+			<destination>{b3003e99-b439-4621-b9fb-f8cb0bf18699}</destination>
+			<destination>{1e2263ab-d523-4545-8707-777c483d2b06}</destination>
+			<destination>{4ebb11f5-d0a2-4ea1-b331-f5259a3cc4da}</destination>
+			<destination>{39921355-3ef0-4460-af75-d2aa400630ea}</destination>
+			<destination>{4d0be7b8-bde8-484a-a554-0291e2952565}</destination>
+			<destination>{b905b990-06ef-43a6-8560-df64ad19e887}</destination>
+			<destination>{c73f6208-6761-4bb2-b354-f60362346b3b}</destination>
+			<destination>{1ec48c67-f825-4f14-a4f1-060e0b107983}</destination>
+			<destination>{63b0285e-bb99-401d-80a0-f55e41e9c1f2}</destination>
+			<destination>{9c752ece-97e9-4624-bccb-14ee37a5902e}</destination>
+			<destination>{3527a8fe-0e4d-49cc-a6ef-0a358d0c88f4}</destination>
+			<destination>{247c63de-63bc-468c-ae3e-81d76e1fafee}</destination>
+			<destination>{8cbfe920-fbd3-4efe-a22a-01733670138a}</destination>
+			<destination>{2ec593a9-4eee-4136-9fb5-19a7a25eee6d}</destination>
+			<destination>{d56d1157-1e05-458a-91f0-19b002598c0a}</destination>
+			<destination>{e8ebbbbf-3e92-4903-8aae-6640e8dab0fd}</destination>
+			<destination>{2e6bcec8-69ee-4105-9d02-1d347979ca49}</destination>
+			<destination>{62bddc25-78f3-498f-9bd0-c930dd491e56}</destination>
+			<destination>{c4412e0f-e137-471b-92b3-1077f250fcd5}</destination>
+			<destination>{a149d4f6-b858-402f-a3cc-ceac425cce29}</destination>
+			<destination>{bb7f798d-977d-47d4-9919-5dd6695ef018}</destination>
+			<destination>{b2fddddb-c6cb-4c48-885a-2762791ea2c1}</destination>
+			<destination>{9384ad30-00e4-40eb-96ed-3240403c3109}</destination>
+			<destination>{1d771bac-250f-44e1-926f-371b98a4d608}</destination>
+			<destination>{c793ea1a-bfc8-4f42-bfac-fd3be1bdfb00}</destination>
+			<destination>{6d9c6867-1dcb-4358-997b-b2445a3c94f1}</destination>
+			<destination>{72ff941e-015c-4236-a544-8c015791d789}</destination>
+			<destination>{cee0a526-2538-44f5-985d-7d7627b28d28}</destination>
+			<destination>{1cb76ba3-7dc2-47bc-8a23-06f1da63cb9c}</destination>
+			<destination>{4f2805ca-9310-48a0-b492-4de46e776876}</destination>
+			<destination>{8dd8b9c0-beff-4116-967b-4533d053ad5e}</destination>
+			<destination>{61112517-bace-4bcf-acd3-6f448c373085}</destination>
+			<destination>{8322a48b-0d9a-4f82-8a0a-2e41dcef8bbc}</destination>
+			<destination>{45189eed-a18f-40bd-9135-dd9db3c3f3a5}</destination>
+			<destination>{fdc61418-87c2-4ba7-9789-3643199ca6e3}</destination>
+			<destination>{990ee08f-748b-4e61-90a4-903db9103771}</destination>
+			<destination>{28f2d870-7be8-4346-9470-dedeedad1b10}</destination>
+			<destination>{9ae1de59-743d-4ffb-9386-218213a00197}</destination>
+			<destination>{c43bf0bb-2829-4c86-9991-b1e7a5714135}</destination>
+			<destination>{56a9ee77-97f6-441a-8327-3457d9cf7515}</destination>
+			<destination>{528b7124-6726-4b74-bc45-39c56fa0788d}</destination>
+			<destination>{272500c5-7826-4cb3-8481-03d1e3488408}</destination>
+			<destination>{2ca73b47-f800-42ba-8ce0-cbade8a1ce35}</destination>
+			<destination>{dabf2ca8-a7aa-4e27-880e-6526498e471f}</destination>
+			<destination>{ae9895ff-a1ed-4d60-b1dd-9f63d41a2351}</destination>
+			<destination>{d5a8f039-31fb-4577-9086-d645f1f03d86}</destination>
+			<destination>{6634d3aa-4f05-4a35-9eae-641363cf3c03}</destination>
+			<destination>{ee892800-65df-49c7-8f05-bfc5875fd620}</destination>
+			<destination>{0e2806ac-59f5-4b6d-a0bd-7ecacdfb2aef}</destination>
+			<destination>{2fcc1ade-4786-4086-97ed-fccde03acd00}</destination>
+			<destination>{ebf71c5c-e574-4a2a-9ff4-d4ae99839953}</destination>
+			<destination>{e26ccd25-4765-48ee-9e7c-fac3b053e1a1}</destination>
+			<destination>{291a1ba2-6a05-43cc-a53c-c0314dcab919}</destination>
+			<destination>{be34b0aa-13ca-4c10-a0f4-2d0ad8cfd472}</destination>
+			<destination>{a371b255-fb66-4e97-bc0c-84fb0c603252}</destination>
+			<destination>{2179ec16-17e2-417a-8f6c-3fce2559b502}</destination>
+			<destination>{f2db269f-4cd6-4219-a87d-370d44af4e55}</destination>
+			<destination>{c2285b3c-dd2a-4986-ba8b-8b105a1b5298}</destination>
+			<destination>{8a54451b-ad4a-40ee-bcf1-72917eda763c}</destination>
+			<destination>{249d1f5b-f5a7-461c-958f-b65fda6428fb}</destination>
+			<destination>{c6e46735-e859-4fe3-b446-18fdfb46dbb0}</destination>
+			<destination>{367f129e-d903-404b-8231-26189587675c}</destination>
+			<destination>{5c570ec4-2474-43d0-a923-2ab2550491d2}</destination>
+			<destination>{a2d85d8e-65dc-4726-b3cc-a460dcf18691}</destination>
+			<destination>{fadc4ab1-28bc-4901-ad98-8de4187483bf}</destination>
+			<destination>{4ff8b594-802c-4845-a135-e1441ed2f101}</destination>
+			<destination>{a995f86b-c5d5-4ff3-82ac-c2e90c4596b4}</destination>
+			<destination>{553ad426-7d09-4d51-bd63-05a40153c945}</destination>
+			<destination>{84606b04-af0e-4f35-82a6-2e515ee3586f}</destination>
+			<destination>{5c365923-55a2-41f1-9dd3-9619eafd3128}</destination>
+			<destination>{5d799c0e-c5cc-44a5-a3d9-4d48009c8e4a}</destination>
+			<destination>{a02f6df7-e77d-45f6-9b7e-0e29d1f925c2}</destination>
+			<destination>{66adff87-2b25-458d-babf-62f89e2769df}</destination>
+			<destination>{abdfc684-4fcc-4a52-9ba0-938598867238}</destination>
+			<destination>{13a098d4-073b-4b42-b172-29b763620fb1}</destination>
+			<destination>{924ce082-6634-46e0-9423-0957b8deb45b}</destination>
+			<destination>{ebcd8c16-874b-4c2f-99ee-44c36819e80f}</destination>
+			<destination>{16b75f67-d887-444e-b25b-82f473f906fa}</destination>
+		</relationship>
+		<relationship name="mixerGroup">
+			<destination>{c6447a54-bff4-4eee-92c3-f65ca496e4cb}</destination>
+		</relationship>
+	</object>
+	<object class="Timeline" id="{3e1079b4-5a01-447e-948c-f42f6ff31f99}" />
+	<object class="ParameterProxy" id="{c880abb1-3828-46e9-85df-6f0113595244}">
+		<relationship name="modules">
+			<destination>{3c321c0b-8cda-491f-8825-7464edf20ab8}</destination>
+			<destination>{2caf6e73-efc9-4f0a-9094-54fce94bc480}</destination>
+			<destination>{6f84187d-84e3-46cb-b230-85b26e0ae525}</destination>
+			<destination>{56371b3c-ecdf-4cd4-81a0-cb550ecfdaaa}</destination>
+			<destination>{c5343f84-c31c-4800-80b8-4e2dc7798477}</destination>
+			<destination>{1f9ed954-fcd2-4673-afd9-5fa6234c6bbb}</destination>
+			<destination>{52fee752-0592-45d0-b063-f851123d8c5d}</destination>
+			<destination>{1607f0fe-8c0d-4e25-bb0f-7d0953902a56}</destination>
+			<destination>{f1cf898d-2a25-4328-b1f0-97e15d0191c0}</destination>
+			<destination>{05f0c85f-c11e-43f0-8beb-03fd4aaa2659}</destination>
+			<destination>{b3003e99-b439-4621-b9fb-f8cb0bf18699}</destination>
+			<destination>{1e2263ab-d523-4545-8707-777c483d2b06}</destination>
+			<destination>{4ebb11f5-d0a2-4ea1-b331-f5259a3cc4da}</destination>
+			<destination>{39921355-3ef0-4460-af75-d2aa400630ea}</destination>
+			<destination>{4d0be7b8-bde8-484a-a554-0291e2952565}</destination>
+			<destination>{b905b990-06ef-43a6-8560-df64ad19e887}</destination>
+			<destination>{c73f6208-6761-4bb2-b354-f60362346b3b}</destination>
+			<destination>{1ec48c67-f825-4f14-a4f1-060e0b107983}</destination>
+			<destination>{63b0285e-bb99-401d-80a0-f55e41e9c1f2}</destination>
+			<destination>{9c752ece-97e9-4624-bccb-14ee37a5902e}</destination>
+			<destination>{3527a8fe-0e4d-49cc-a6ef-0a358d0c88f4}</destination>
+			<destination>{247c63de-63bc-468c-ae3e-81d76e1fafee}</destination>
+			<destination>{8cbfe920-fbd3-4efe-a22a-01733670138a}</destination>
+			<destination>{2ec593a9-4eee-4136-9fb5-19a7a25eee6d}</destination>
+			<destination>{d56d1157-1e05-458a-91f0-19b002598c0a}</destination>
+			<destination>{e8ebbbbf-3e92-4903-8aae-6640e8dab0fd}</destination>
+			<destination>{2e6bcec8-69ee-4105-9d02-1d347979ca49}</destination>
+			<destination>{62bddc25-78f3-498f-9bd0-c930dd491e56}</destination>
+			<destination>{c4412e0f-e137-471b-92b3-1077f250fcd5}</destination>
+			<destination>{a149d4f6-b858-402f-a3cc-ceac425cce29}</destination>
+			<destination>{bb7f798d-977d-47d4-9919-5dd6695ef018}</destination>
+			<destination>{b2fddddb-c6cb-4c48-885a-2762791ea2c1}</destination>
+			<destination>{9384ad30-00e4-40eb-96ed-3240403c3109}</destination>
+			<destination>{1d771bac-250f-44e1-926f-371b98a4d608}</destination>
+			<destination>{c793ea1a-bfc8-4f42-bfac-fd3be1bdfb00}</destination>
+			<destination>{6d9c6867-1dcb-4358-997b-b2445a3c94f1}</destination>
+			<destination>{72ff941e-015c-4236-a544-8c015791d789}</destination>
+			<destination>{cee0a526-2538-44f5-985d-7d7627b28d28}</destination>
+			<destination>{1cb76ba3-7dc2-47bc-8a23-06f1da63cb9c}</destination>
+			<destination>{4f2805ca-9310-48a0-b492-4de46e776876}</destination>
+			<destination>{8dd8b9c0-beff-4116-967b-4533d053ad5e}</destination>
+			<destination>{61112517-bace-4bcf-acd3-6f448c373085}</destination>
+			<destination>{8322a48b-0d9a-4f82-8a0a-2e41dcef8bbc}</destination>
+			<destination>{45189eed-a18f-40bd-9135-dd9db3c3f3a5}</destination>
+			<destination>{fdc61418-87c2-4ba7-9789-3643199ca6e3}</destination>
+			<destination>{990ee08f-748b-4e61-90a4-903db9103771}</destination>
+			<destination>{28f2d870-7be8-4346-9470-dedeedad1b10}</destination>
+			<destination>{9ae1de59-743d-4ffb-9386-218213a00197}</destination>
+			<destination>{c43bf0bb-2829-4c86-9991-b1e7a5714135}</destination>
+			<destination>{56a9ee77-97f6-441a-8327-3457d9cf7515}</destination>
+			<destination>{528b7124-6726-4b74-bc45-39c56fa0788d}</destination>
+			<destination>{272500c5-7826-4cb3-8481-03d1e3488408}</destination>
+			<destination>{2ca73b47-f800-42ba-8ce0-cbade8a1ce35}</destination>
+			<destination>{dabf2ca8-a7aa-4e27-880e-6526498e471f}</destination>
+			<destination>{ae9895ff-a1ed-4d60-b1dd-9f63d41a2351}</destination>
+			<destination>{d5a8f039-31fb-4577-9086-d645f1f03d86}</destination>
+			<destination>{6634d3aa-4f05-4a35-9eae-641363cf3c03}</destination>
+			<destination>{ee892800-65df-49c7-8f05-bfc5875fd620}</destination>
+			<destination>{0e2806ac-59f5-4b6d-a0bd-7ecacdfb2aef}</destination>
+			<destination>{2fcc1ade-4786-4086-97ed-fccde03acd00}</destination>
+			<destination>{ebf71c5c-e574-4a2a-9ff4-d4ae99839953}</destination>
+			<destination>{e26ccd25-4765-48ee-9e7c-fac3b053e1a1}</destination>
+			<destination>{291a1ba2-6a05-43cc-a53c-c0314dcab919}</destination>
+			<destination>{be34b0aa-13ca-4c10-a0f4-2d0ad8cfd472}</destination>
+			<destination>{a371b255-fb66-4e97-bc0c-84fb0c603252}</destination>
+			<destination>{2179ec16-17e2-417a-8f6c-3fce2559b502}</destination>
+			<destination>{f2db269f-4cd6-4219-a87d-370d44af4e55}</destination>
+			<destination>{c2285b3c-dd2a-4986-ba8b-8b105a1b5298}</destination>
+			<destination>{8a54451b-ad4a-40ee-bcf1-72917eda763c}</destination>
+			<destination>{249d1f5b-f5a7-461c-958f-b65fda6428fb}</destination>
+			<destination>{c6e46735-e859-4fe3-b446-18fdfb46dbb0}</destination>
+			<destination>{367f129e-d903-404b-8231-26189587675c}</destination>
+			<destination>{5c570ec4-2474-43d0-a923-2ab2550491d2}</destination>
+			<destination>{a2d85d8e-65dc-4726-b3cc-a460dcf18691}</destination>
+			<destination>{fadc4ab1-28bc-4901-ad98-8de4187483bf}</destination>
+			<destination>{4ff8b594-802c-4845-a135-e1441ed2f101}</destination>
+			<destination>{a995f86b-c5d5-4ff3-82ac-c2e90c4596b4}</destination>
+			<destination>{553ad426-7d09-4d51-bd63-05a40153c945}</destination>
+			<destination>{84606b04-af0e-4f35-82a6-2e515ee3586f}</destination>
+			<destination>{5c365923-55a2-41f1-9dd3-9619eafd3128}</destination>
+			<destination>{5d799c0e-c5cc-44a5-a3d9-4d48009c8e4a}</destination>
+			<destination>{a02f6df7-e77d-45f6-9b7e-0e29d1f925c2}</destination>
+			<destination>{66adff87-2b25-458d-babf-62f89e2769df}</destination>
+			<destination>{abdfc684-4fcc-4a52-9ba0-938598867238}</destination>
+			<destination>{13a098d4-073b-4b42-b172-29b763620fb1}</destination>
+			<destination>{924ce082-6634-46e0-9423-0957b8deb45b}</destination>
+			<destination>{ebcd8c16-874b-4c2f-99ee-44c36819e80f}</destination>
+			<destination>{16b75f67-d887-444e-b25b-82f473f906fa}</destination>
+		</relationship>
+		<relationship name="preset">
+			<destination>{065dfe4d-7a96-4176-962f-c7ddb64f8465}</destination>
+		</relationship>
+	</object>
+	<object class="EventMixerMaster" id="{e9460707-7d97-42fa-8c90-811955e48b45}">
+		<relationship name="effectChain">
+			<destination>{1f1549ed-3632-47d0-a2cf-cbfef3e4346e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{94db1a92-ac1a-462d-a021-6b8da3fa5afb}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{fe022485-b24e-438d-927d-4d31a919b865}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{14e2fb32-7dad-47e5-bd86-e6cc65e9dc45}">
+		<relationship name="effects">
+			<destination>{97cc6a56-182c-45dc-adb4-2f98d0f17ae3}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{754dd296-734f-4a4e-b5fd-141b09f7acaf}" />
+	<object class="SingleSound" id="{3c321c0b-8cda-491f-8825-7464edf20ab8}">
+		<property name="start">
+			<value>2</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{770a8fd7-cebb-4480-8dbe-b80a37ad942c}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2caf6e73-efc9-4f0a-9094-54fce94bc480}">
+		<property name="start">
+			<value>4</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7230e979-5c95-4ccc-b948-89dbe3a8ef6b}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{6f84187d-84e3-46cb-b230-85b26e0ae525}">
+		<property name="start">
+			<value>6</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ae06341f-7296-47e1-a460-22d995469c0c}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{56371b3c-ecdf-4cd4-81a0-cb550ecfdaaa}">
+		<property name="start">
+			<value>9</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7f369007-1a5b-499c-96a6-ca5c9d6ddb8d}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c5343f84-c31c-4800-80b8-4e2dc7798477}">
+		<property name="start">
+			<value>11</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{afbdf844-d670-4e2a-b061-325179e7a279}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1f9ed954-fcd2-4673-afd9-5fa6234c6bbb}">
+		<property name="start">
+			<value>13</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{94d7aeb1-a64c-40a2-a392-8bcac1514abe}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{52fee752-0592-45d0-b063-f851123d8c5d}">
+		<property name="start">
+			<value>15</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{e10d34fe-9611-49aa-995f-8ed6b09d5adf}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1607f0fe-8c0d-4e25-bb0f-7d0953902a56}">
+		<property name="start">
+			<value>17</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{1819d264-5a3c-4920-8202-a36af588fd74}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{f1cf898d-2a25-4328-b1f0-97e15d0191c0}">
+		<property name="start">
+			<value>19</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{fe9e8cc0-7802-44be-b041-0fa964b2c188}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{05f0c85f-c11e-43f0-8beb-03fd4aaa2659}">
+		<property name="start">
+			<value>21</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{5d210b6f-1d28-40de-b66c-f9a142ba4c90}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{b3003e99-b439-4621-b9fb-f8cb0bf18699}">
+		<property name="start">
+			<value>23</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{548715af-552a-4d85-9369-b73091789980}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1e2263ab-d523-4545-8707-777c483d2b06}">
+		<property name="start">
+			<value>25</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{1138464f-4b93-4476-9f7b-850defc3b786}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{4ebb11f5-d0a2-4ea1-b331-f5259a3cc4da}">
+		<property name="start">
+			<value>27</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{671d9bdb-14b9-47b8-ad99-f0cca3017d40}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{39921355-3ef0-4460-af75-d2aa400630ea}">
+		<property name="start">
+			<value>29</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{3cb9ee34-0dbb-4f51-9b3f-076fe749e9ab}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{4d0be7b8-bde8-484a-a554-0291e2952565}">
+		<property name="start">
+			<value>31</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{b6d285c8-b6ec-4e07-bca8-cc90dc72ed19}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{b905b990-06ef-43a6-8560-df64ad19e887}">
+		<property name="start">
+			<value>33</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{c6fa5f8f-6fdb-4d56-bbdd-a430c7a301f6}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c73f6208-6761-4bb2-b354-f60362346b3b}">
+		<property name="start">
+			<value>35</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{1e26dc59-9c16-4a23-b2b6-b350c63ca753}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1ec48c67-f825-4f14-a4f1-060e0b107983}">
+		<property name="start">
+			<value>37</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{96f21f55-fd68-4c39-b1d3-3a4c7b45b247}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{63b0285e-bb99-401d-80a0-f55e41e9c1f2}">
+		<property name="start">
+			<value>39</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{899654c5-e2d3-473d-bdaf-1a7453270c00}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{9c752ece-97e9-4624-bccb-14ee37a5902e}">
+		<property name="start">
+			<value>41</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{fa45cf2f-0ef0-415c-992b-89de4b0fc670}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{3527a8fe-0e4d-49cc-a6ef-0a358d0c88f4}">
+		<property name="start">
+			<value>43</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7c15c88d-8d4e-46a3-bb96-df28a562dd09}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{247c63de-63bc-468c-ae3e-81d76e1fafee}">
+		<property name="start">
+			<value>45</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{c4149cc3-a149-4150-a9fd-f0bdb7a16473}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{8cbfe920-fbd3-4efe-a22a-01733670138a}">
+		<property name="start">
+			<value>47</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{eb57d0b6-103c-42a4-8e66-fb248e860c7b}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2ec593a9-4eee-4136-9fb5-19a7a25eee6d}">
+		<property name="start">
+			<value>49</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{896ce7a5-719c-4aed-bafe-dba3de8c0f4d}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{d56d1157-1e05-458a-91f0-19b002598c0a}">
+		<property name="start">
+			<value>51</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7f6d6785-1e21-4c96-af85-718037b4d411}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{e8ebbbbf-3e92-4903-8aae-6640e8dab0fd}">
+		<property name="start">
+			<value>53</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{8d344b94-5863-4887-ac95-1b1f45fb3f74}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2e6bcec8-69ee-4105-9d02-1d347979ca49}">
+		<property name="start">
+			<value>55</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{5f835151-fcd1-470c-87c7-3b1dd35ae6a4}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{62bddc25-78f3-498f-9bd0-c930dd491e56}">
+		<property name="start">
+			<value>57</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7d4bd737-2d50-4a98-9ed8-c1403910c471}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c4412e0f-e137-471b-92b3-1077f250fcd5}">
+		<property name="start">
+			<value>59</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{8399761a-48d2-45ad-bb3a-14012810b6d0}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a149d4f6-b858-402f-a3cc-ceac425cce29}">
+		<property name="start">
+			<value>61</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{03d6853f-6ae8-421e-abc6-8e8a1f0f0aaa}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{bb7f798d-977d-47d4-9919-5dd6695ef018}">
+		<property name="start">
+			<value>63</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{a3939bec-d18f-44f3-a4a1-7eb7379fb932}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{b2fddddb-c6cb-4c48-885a-2762791ea2c1}">
+		<property name="start">
+			<value>65</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{f0cca659-4ce7-48cf-85b9-83f2fe73953b}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{9384ad30-00e4-40eb-96ed-3240403c3109}">
+		<property name="start">
+			<value>67</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{160ba92a-75cc-40f3-8467-326496e1d468}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1d771bac-250f-44e1-926f-371b98a4d608}">
+		<property name="start">
+			<value>69</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{a063350c-599e-4f43-9ca8-bd11ad755c84}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c793ea1a-bfc8-4f42-bfac-fd3be1bdfb00}">
+		<property name="start">
+			<value>71</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{65fd0c84-4b76-423b-9e48-7d108581c6ce}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{6d9c6867-1dcb-4358-997b-b2445a3c94f1}">
+		<property name="start">
+			<value>73</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{f0633467-78a9-4765-b632-0d09f98ea5c8}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{72ff941e-015c-4236-a544-8c015791d789}">
+		<property name="start">
+			<value>75</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{60a3ff26-ecd5-4ae6-b70d-8295e4beefdb}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{cee0a526-2538-44f5-985d-7d7627b28d28}">
+		<property name="start">
+			<value>77</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{2068690a-c7fc-4de3-93db-3a278924f3d6}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{1cb76ba3-7dc2-47bc-8a23-06f1da63cb9c}">
+		<property name="start">
+			<value>79</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7e189bf3-458c-4213-80d8-444350e4c881}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{4f2805ca-9310-48a0-b492-4de46e776876}">
+		<property name="start">
+			<value>81</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{b736af09-5ae4-4855-b373-3c4b139d4c03}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{8dd8b9c0-beff-4116-967b-4533d053ad5e}">
+		<property name="start">
+			<value>83</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{1748e95a-acad-403d-9147-70d7f52d23f2}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{61112517-bace-4bcf-acd3-6f448c373085}">
+		<property name="start">
+			<value>85</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{3b2c9e2d-aa6e-462e-930d-fb2d57f12da5}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{8322a48b-0d9a-4f82-8a0a-2e41dcef8bbc}">
+		<property name="start">
+			<value>87</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ac1b491d-094e-496f-9397-bca78a579912}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{45189eed-a18f-40bd-9135-dd9db3c3f3a5}">
+		<relationship name="audioFile">
+			<destination>{0985b291-05d5-4285-9ad5-b22f8b031c40}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{fdc61418-87c2-4ba7-9789-3643199ca6e3}">
+		<property name="start">
+			<value>86</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{2e043a16-0fdb-4de4-8c48-670af8d89947}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{990ee08f-748b-4e61-90a4-903db9103771}">
+		<property name="start">
+			<value>84</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ed28869c-c8e0-4d66-b246-f03038b1c29d}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{28f2d870-7be8-4346-9470-dedeedad1b10}">
+		<property name="start">
+			<value>82</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{68177c98-e76e-4d15-bd20-0af86d8afeee}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{9ae1de59-743d-4ffb-9386-218213a00197}">
+		<property name="start">
+			<value>80</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{775e80d8-0a8c-4dd2-bc4e-296161d8d71b}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c43bf0bb-2829-4c86-9991-b1e7a5714135}">
+		<property name="start">
+			<value>78</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{04a0c782-a689-42f9-a27e-4d0db66304c7}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{56a9ee77-97f6-441a-8327-3457d9cf7515}">
+		<property name="start">
+			<value>76</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{9642851c-b2b5-4032-9206-76bad7711a0c}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{528b7124-6726-4b74-bc45-39c56fa0788d}">
+		<property name="start">
+			<value>74</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{0646fd38-6379-41d9-b13e-3aabe3e8a211}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{272500c5-7826-4cb3-8481-03d1e3488408}">
+		<property name="start">
+			<value>72</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{18a57e49-ab7c-431c-8f14-2de7588cffa6}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2ca73b47-f800-42ba-8ce0-cbade8a1ce35}">
+		<property name="start">
+			<value>70</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{be8a7b15-1325-4c33-a01e-ce2c798b6b91}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{dabf2ca8-a7aa-4e27-880e-6526498e471f}">
+		<property name="start">
+			<value>68</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{e80e57bb-9380-4b89-8b95-de9927c819ac}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{ae9895ff-a1ed-4d60-b1dd-9f63d41a2351}">
+		<property name="start">
+			<value>66</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{035a71d2-62c8-4840-bc50-542599f9d468}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{d5a8f039-31fb-4577-9086-d645f1f03d86}">
+		<property name="start">
+			<value>64</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{209633c6-4223-416c-bca2-fcbb165941ea}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{6634d3aa-4f05-4a35-9eae-641363cf3c03}">
+		<property name="start">
+			<value>62</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ad81f7f0-1b8e-4785-8bc3-3b53b07c578e}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{ee892800-65df-49c7-8f05-bfc5875fd620}">
+		<property name="start">
+			<value>60</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{44cc99fd-e3d0-4b7a-beb2-b2288c3e130c}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{0e2806ac-59f5-4b6d-a0bd-7ecacdfb2aef}">
+		<property name="start">
+			<value>58</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{ad53aea9-4f93-4e65-859b-78ab5930f964}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2fcc1ade-4786-4086-97ed-fccde03acd00}">
+		<property name="start">
+			<value>56</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{560cd004-c04c-4fe1-9366-b33ff17d0608}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{ebf71c5c-e574-4a2a-9ff4-d4ae99839953}">
+		<property name="start">
+			<value>54</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{29acd870-1952-45bc-acb6-f6131533d32e}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{e26ccd25-4765-48ee-9e7c-fac3b053e1a1}">
+		<property name="start">
+			<value>52</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{87041c2c-dab4-476b-af26-91401e8c3763}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{291a1ba2-6a05-43cc-a53c-c0314dcab919}">
+		<property name="start">
+			<value>50</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{e1bb12d4-db94-48aa-a1f4-4aecf52a728c}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{be34b0aa-13ca-4c10-a0f4-2d0ad8cfd472}">
+		<property name="start">
+			<value>48</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{b4573041-1303-488e-910f-031f53ff8bd1}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a371b255-fb66-4e97-bc0c-84fb0c603252}">
+		<property name="start">
+			<value>46</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{69533b44-5f47-445f-9971-1640ee46df47}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{2179ec16-17e2-417a-8f6c-3fce2559b502}">
+		<property name="start">
+			<value>44</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{cd442fbc-0f66-4bb2-80fe-506ce1187738}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{f2db269f-4cd6-4219-a87d-370d44af4e55}">
+		<property name="start">
+			<value>42</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{cda42623-d2e3-4f30-9fce-03ca2157b0fe}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c2285b3c-dd2a-4986-ba8b-8b105a1b5298}">
+		<property name="start">
+			<value>40</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{15f7f6e4-c3eb-41e3-ac72-547205c25e1e}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{8a54451b-ad4a-40ee-bcf1-72917eda763c}">
+		<property name="start">
+			<value>38</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{3b807d43-6978-499b-8e94-e11a7383431b}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{249d1f5b-f5a7-461c-958f-b65fda6428fb}">
+		<property name="start">
+			<value>36</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{cd18b2ca-8888-4064-9975-b12bda4011d9}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c6e46735-e859-4fe3-b446-18fdfb46dbb0}">
+		<property name="start">
+			<value>34</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{002fc099-599c-4fd8-8343-3ded0f2d3fc1}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{367f129e-d903-404b-8231-26189587675c}">
+		<property name="start">
+			<value>32</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{0b75fadd-2f51-4469-bdde-c012f806153d}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{5c570ec4-2474-43d0-a923-2ab2550491d2}">
+		<property name="start">
+			<value>30</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{806cfc6c-1378-4a7c-b1ac-4b41b96e0f23}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a2d85d8e-65dc-4726-b3cc-a460dcf18691}">
+		<property name="start">
+			<value>28</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{7c86975e-ee3b-4891-9a61-86c2c0efc8ea}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{fadc4ab1-28bc-4901-ad98-8de4187483bf}">
+		<property name="start">
+			<value>26</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{e1d22736-0639-4a3e-a9a7-c1f950bddbc4}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{4ff8b594-802c-4845-a135-e1441ed2f101}">
+		<property name="start">
+			<value>24</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{425b6566-65e5-4f69-a3b2-04c50773b2ed}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a995f86b-c5d5-4ff3-82ac-c2e90c4596b4}">
+		<property name="start">
+			<value>22</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{36a3ec20-d9e7-49a9-995b-b89c3d24c2a9}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{553ad426-7d09-4d51-bd63-05a40153c945}">
+		<property name="start">
+			<value>20</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{5975af3c-5c84-4f13-bd0b-3050bc5926a3}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{84606b04-af0e-4f35-82a6-2e515ee3586f}">
+		<property name="start">
+			<value>18</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{85ecc4db-6bda-4574-b14d-3f37ac4dfcfa}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{5c365923-55a2-41f1-9dd3-9619eafd3128}">
+		<property name="start">
+			<value>16</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{18524154-5fda-4fdf-aae3-e469e6c56664}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{5d799c0e-c5cc-44a5-a3d9-4d48009c8e4a}">
+		<property name="start">
+			<value>14</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{fcc28538-9c10-458f-a300-09524ec3f251}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{a02f6df7-e77d-45f6-9b7e-0e29d1f925c2}">
+		<property name="start">
+			<value>12</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{62a57979-1ba3-4c07-b4d4-7c8feedd0b48}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{66adff87-2b25-458d-babf-62f89e2769df}">
+		<property name="start">
+			<value>10</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{3d19aa2a-377d-429f-8f8d-546c8de71d8f}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{abdfc684-4fcc-4a52-9ba0-938598867238}">
+		<property name="start">
+			<value>8</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{e1202280-3422-4bfd-a60a-5f44e10d9b93}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{13a098d4-073b-4b42-b172-29b763620fb1}">
+		<property name="start">
+			<value>3</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{3d8cb619-b7a3-48ce-9699-bd2892f41051}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{924ce082-6634-46e0-9423-0957b8deb45b}">
+		<property name="start">
+			<value>5</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{bc90fbf7-b624-46f8-8e19-4760739dc785}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{ebcd8c16-874b-4c2f-99ee-44c36819e80f}">
+		<property name="start">
+			<value>7</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{f789522c-9958-493d-a554-866de08dcb64}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{16b75f67-d887-444e-b25b-82f473f906fa}">
+		<property name="start">
+			<value>1</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{951a01bc-651b-477b-9701-03e3d71913ba}</destination>
+		</relationship>
+	</object>
+	<object class="EventMixerGroup" id="{c6447a54-bff4-4eee-92c3-f65ca496e4cb}">
+		<property name="name">
+			<value>Audio 1</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{cc377fe4-a232-4964-9300-be4a57c0e622}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{54dc8fbc-f889-4caf-b253-f0ac5470fe2b}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{cf2fb18e-0084-41de-9080-d0e48d4fa913}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{e9460707-7d97-42fa-8c90-811955e48b45}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{1f1549ed-3632-47d0-a2cf-cbfef3e4346e}">
+		<relationship name="effects">
+			<destination>{9550efa6-1fc5-4efa-878a-45db10745ac4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{94db1a92-ac1a-462d-a021-6b8da3fa5afb}" />
+	<object class="MixerBusFader" id="{97cc6a56-182c-45dc-adb4-2f98d0f17ae3}" />
+	<object class="ADSRModulator" id="{cc377fe4-a232-4964-9300-be4a57c0e622}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>20</value>
+		</property>
+		<property name="releaseTime">
+			<value>80</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="MixerBusEffectChain" id="{54dc8fbc-f889-4caf-b253-f0ac5470fe2b}">
+		<relationship name="effects">
+			<destination>{6e1c2cc0-0a25-4251-97ea-ce56dea781ce}</destination>
+			<destination>{e27a1947-eba9-4ac3-995d-6353ac78968b}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{cf2fb18e-0084-41de-9080-d0e48d4fa913}" />
+	<object class="MixerBusFader" id="{9550efa6-1fc5-4efa-878a-45db10745ac4}" />
+	<object class="MixerBusFader" id="{6e1c2cc0-0a25-4251-97ea-ce56dea781ce}" />
+	<object class="PitchShifterEffect" id="{e27a1947-eba9-4ac3-995d-6353ac78968b}" />
+</objects>

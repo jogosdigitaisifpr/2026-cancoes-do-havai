@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{f33092b5-ef05-4a60-8ce9-17f3e719a46c}">
+		<property name="note">
+			<value>miss note when mr notes comes in</value>
+		</property>
+		<property name="assetPath">
+			<value>edited/game/miss note/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f0db8f21-9fe1-40a7-9f71-e5f9d573375a}</destination>
+		</relationship>
+	</object>
+</objects>
