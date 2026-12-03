@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7859261525124994014
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4428569937653130979}
+  - component: {fileID: 7826517012786480943}
+  m_Layer: 0
+  m_Name: SingManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4428569937653130979
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7859261525124994014}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.24052, y: 1.90409, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7826517012786480943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7859261525124994014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bc6da6cbb5369a478e660bfbd6c7496, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SingManager
+  OnSongSucess:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSongFail:
+    m_PersistentCalls:
+      m_Calls: []
+  spawnXs:
+  - 0.125
+  - 0.375
+  - 0.625
+  - 0.875
+  spawnY: 0.1
+  distanceBetweenNotes: 0.2
+  spawnInterval: 0.7
+  startProgress: 30
+  sucessPoints: 5
+  missPoints: 15
+  sucessMagin: 0.4
+  hitLineDistanceToBorder: 85
+  hitDirection:
+  - {x: -1, y: 0}
+  - {x: 0, y: 1}
+  - {x: 0, y: -1}
+  - {x: 1, y: 0}
+  singActions:
+  - {fileID: 6925861431857483737, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  - {fileID: 6540193805383970463, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  - {fileID: -9146538952307099924, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  - {fileID: 6971727785562545410, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  musicNote: {fileID: 513145046528586389, guid: de408cbb7f8a4f941950b5bfc7836b36, type: 3}
+  noteParent: {fileID: 0}
+  singIcons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  SingSystemObject: {fileID: 0}
+  progressSlider: {fileID: 0}
+  limit: {fileID: 0}
+  hitLine: {fileID: 0}
+  deviceAdapter: {fileID: 0}
+  inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  GameMapId: 0
+  UIMapId: 1
+  song: {fileID: 11400000, guid: 49c75e661487ff0dd8831cb1dfdb7476, type: 2}

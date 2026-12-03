@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1796950c3b131a94a91313d8a18496e9, type: 3}
+  m_Name: FMODEvents
+  m_EditorClassIdentifier: Assembly-CSharp::FMODEvents
+  <forestDay>k__BackingField:
+    Guid:
+      Data1: -1372714567
+      Data2: 1262826717
+      Data3: -688054397
+      Data4: 1494174885
+    Path: event:/ambience/amb_forestday
+  <footsteps>k__BackingField:
+    Guid:
+      Data1: 1029298937
+      Data2: 1172234211
+      Data3: 1172200122
+      Data4: 369087279
+    Path: event:/character/footsteps
+  <jump>k__BackingField:
+    Guid:
+      Data1: 390612262
+      Data2: 1076053628
+      Data3: 486777016
+      Data4: -165146420
+    Path: event:/character/cat/hfx_jump
+  <birdSong>k__BackingField:
+    Guid:
+      Data1: -120262136
+      Data2: 1314583151
+      Data3: -778423110
+      Data4: -1097660474
+    Path: event:/character/sfx_birdsong
+  <npcSong>k__BackingField:
+    Guid:
+      Data1: 1556455586
+      Data2: 1143750235
+      Data3: 674179236
+      Data4: 1939733213
+    Path: event:/character/npc_othersong
+  <squeak>k__BackingField:
+    Guid:
+      Data1: -883706552
+      Data2: 1154690802
+      Data3: -1843240289
+      Data4: -2104197
+    Path: event:/character/caio/sfx_vegetation
+  <ratScratch>k__BackingField:
+    Guid:
+      Data1: -2011137943
+      Data2: 1155759303
+      Data3: 746804105
+      Data4: -648600696
+    Path: event:/character/rat/sfx_ratscratch
+  <fly>k__BackingField:
+    Guid:
+      Data1: -1860190427
+      Data2: 1084954966
+      Data3: 1016403084
+      Data4: 1250791516
+    Path: event:/character/caio/hfx_fly
+  <birdDamage>k__BackingField:
+    Guid:
+      Data1: -1846305350
+      Data2: 1092596886
+      Data3: -1374011746
+      Data4: 863625041
+    Path: event:/character/caio/sfx_birddamage
+  <drinkFlower>k__BackingField:
+    Guid:
+      Data1: 1546451256
+      Data2: 1119959328
+      Data3: -2126571904
+      Data4: -860373828
+    Path: event:/character/caio/sfx_drinkflower
+  <grabHerb>k__BackingField:
+    Guid:
+      Data1: 1181018676
+      Data2: 1235678544
+      Data3: 1107351208
+      Data4: 1029013655
+    Path: event:/character/caio/sfx_grabherb
+  <heartbeat>k__BackingField:
+    Guid:
+      Data1: 814199343
+      Data2: 1168822144
+      Data3: 338904993
+      Data4: -180599454
+    Path: event:/character/caio/sfx_heartbeat
+  <glide>k__BackingField:
+    Guid:
+      Data1: -21595916
+      Data2: 1312725420
+      Data3: 1689408930
+      Data4: -1559148236
+    Path: event:/character/caio/hfx_glide
+  <vegetation>k__BackingField:
+    Guid:
+      Data1: -883706552
+      Data2: 1154690802
+      Data3: -1843240289
+      Data4: -2104197
+    Path: event:/character/caio/sfx_vegetation
+  <respawn>k__BackingField:
+    Guid:
+      Data1: 1242845262
+      Data2: 1154141153
+      Data3: 339709588
+      Data4: 390139980
+    Path: event:/character/caio/sfx_respawn
+  <putEgg>k__BackingField:
+    Guid:
+      Data1: 968190941
+      Data2: 1143606448
+      Data3: 1014956706
+      Data4: 1635376651
+    Path: event:/character/caio/sfx_putegg
+  <meow>k__BackingField:
+    Guid:
+      Data1: -1792503811
+      Data2: 1313572089
+      Data3: 1678620604
+      Data4: 1415956672
+    Path: event:/character/cat/npc_meow
+  <otherKauai>k__BackingField:
+    Guid:
+      Data1: -903404224
+      Data2: 1240121705
+      Data3: -1815743825
+      Data4: -750165084
+    Path: event:/environment/bgfx_otherakauai
+  <wind>k__BackingField:
+    Guid:
+      Data1: 1022847561
+      Data2: 1077062931
+      Data3: -1617519186
+      Data4: 1293556086
+    Path: event:/environment/bgfx_wind
+  <windMovement>k__BackingField:
+    Guid:
+      Data1: 890309037
+      Data2: 1221209195
+      Data3: 2129005735
+      Data4: -1250314996
+    Path: event:/environment/bgfx_windmovement
+  <forestTheme>k__BackingField:
+    Guid:
+      Data1: 559189516
+      Data2: 1106272778
+      Data3: 1722412718
+      Data4: -1870857311
+    Path: event:/music/mx_foresttheme
+  <level2Theme>k__BackingField:
+    Guid:
+      Data1: 1270894953
+      Data2: 1210976308
+      Data3: 699183763
+      Data4: -1364700213
+    Path: event:/music/mx_level2theme
+  <level3Theme>k__BackingField:
+    Guid:
+      Data1: 559189516
+      Data2: 1106272778
+      Data3: 1722412718
+      Data4: -1870857311
+    Path: event:/music/mx_foresttheme
+  <level5Theme>k__BackingField:
+    Guid:
+      Data1: -2097453841
+      Data2: 1310980597
+      Data3: -826527100
+      Data4: -703707648
+    Path: event:/music/mx_level5theme
+  <gameOver>k__BackingField:
+    Guid:
+      Data1: -1685090317
+      Data2: 1180586817
+      Data3: -173871743
+      Data4: -699086375
+    Path: event:/ui/sfx_gameover
+  <missNote>k__BackingField:
+    Guid:
+      Data1: 901723876
+      Data2: 1187834995
+      Data3: 1507074483
+      Data4: -822517586
+    Path: event:/ui/sfx_missnote
+  <isSmall>k__BackingField: is_small
+  <kauaiFrequency>k__BackingField: kauai_frequency
+  <material>k__BackingField: material
+  <onChase>k__BackingField: on_chase
+  <randomAhdsr>k__BackingField: random_ahdsr
+  <is2d>k__BackingField: is_2d
+  <damage>k__BackingField: damage
+  <playerNoteIndexParam>k__BackingField: player_note_index
+  <npcNoteIndexParam>k__BackingField: npc_note_index
+  <volume>k__BackingField: volume
+  <sfxVCA>k__BackingField: vca:/sfx
+  <musicVCA>k__BackingField: vca:/music
+  <ambienceVCA>k__BackingField: vca:/ambience
+  <healthSnapshotRef>k__BackingField: snapshot:/Snapshot_Damage_Muffled

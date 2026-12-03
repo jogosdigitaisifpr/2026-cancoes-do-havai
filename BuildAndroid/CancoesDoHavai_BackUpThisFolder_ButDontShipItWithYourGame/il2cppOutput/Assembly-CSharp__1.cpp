@@ -1,0 +1,9970 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+
+struct Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1;
+struct Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E;
+struct Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180;
+struct Func_3_tC721DF8CDD07ED66A4833A19A2ED2302608C906C;
+struct Func_3_t6F6D9932638EA1A5A45303C6626C818C25D164E5;
+struct List_1_t2CDCA768E7F493F5EDEBC75AEB200FD621354E35;
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B;
+struct List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19;
+struct List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct UnityEvent_1_t8ABE5544759145B8D7A09F1C54FFCB6907EDD56E;
+struct Action_1U5BU5D_tB846E6FE2326CCD34124D1E5D70117C9D33DEE76;
+struct TMP_TextProcessingStack_1U5BU5D_t08293E0BB072311BB96170F351D1083BCA97B9B2;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259;
+struct DecimalU5BU5D_t93BA0C88FA80728F73B792EE1A5199D0C060B615;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct FontWeightU5BU5D_t2A406B5BAB0DD0F06E7F1773DB062E4AF98067BA;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct HighlightStateU5BU5D_tA878A0AF1F4F52882ACD29515AADC277EE135622;
+struct HorizontalAlignmentOptionsU5BU5D_t4D185662282BFB910D8B9A8199E91578E9422658;
+struct ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78;
+struct InputActionMapU5BU5D_t4B352E8DA73976FEDA107E35E81FB5BE6838C045;
+struct InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57;
+struct InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86;
+struct InputDeviceU5BU5D_tA9AEFC6AF63557D3D5DCFB2B26DDA6F63147D548;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D;
+struct MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct RichTextTagAttributeU5BU5D_t5816316EFD8F59DBC30B9F88E15828C564E47B6D;
+struct SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192;
+struct SelectableU5BU5D_t4160E135F02A40F75A63F787D36F31FEC6FE91A9;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99;
+struct TMP_ColorGradientU5BU5D_t2F65E8C42F268DFF33BB1392D94BCF5B5087308A;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct WordWrapStateU5BU5D_t473D59C9DBCC949CE72EF1EB471CBA152A6CEAC9;
+struct changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329;
+struct ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE;
+struct TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113;
+struct AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B;
+struct BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CameraFollower_t3C313BE9FECD9D85B24B549D4A01181D2818E405;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9;
+struct EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707;
+struct FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931;
+struct GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct ITextPreprocessor_tDBB49C8B68D7B80E8D233B9D9666C43981EFAAB9;
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E;
+struct InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD;
+struct InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D;
+struct InputActionMap_tFCE82E0E014319D4DED9F8962B06655DD0420A09;
+struct InputActionState_t780948EA293BAA800AD8699518B58B59FFB8A700;
+struct LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A;
+struct Light2D_t76A34C6BE8F18AE427924700DB6DC26882DA4CAC;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Movement_t7ED030E814A2C7E091389CFDABC85C6995DD35E7;
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct PlayerMapEnabler_t0C9720A23D527AA24304E70A85E5EF15AA4425C7;
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E;
+struct Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712;
+struct Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B;
+struct String_t;
+struct TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35;
+struct TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB;
+struct TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160;
+struct TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4;
+struct TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39;
+struct TMP_Style_tA9E5B1B35EBFE24EF980CEA03251B638282E120C;
+struct TMP_StyleSheet_t70C71699F5CB2D855C361DBB78A44C901236C859;
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9;
+struct TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5;
+struct TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3;
+struct adTutorial_tCAC9E806002FE6A065AF345D69BA7EF4F0540E5A;
+struct changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B;
+struct startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8;
+struct tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+struct ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24;
+struct U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60;
+struct SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555;
+struct MissingCharacterEventCallback_t955241181324E0FEF9A9BDBA400E8780F8979DE6;
+struct U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9;
+struct U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333;
+struct U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE;
+struct U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0;
+struct U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC;
+struct U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3;
+struct U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F;
+struct U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimeManager_t8E78AD643D1B838B80E527F55596F997F5B7340D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____1491CEDAB9B927763926AA6ABEC027E4D039AC8791E677726A2204E8FD5235F9_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____631DD2A447570DAED0FB71936AA88BF84C797C036F13ED17901D2B0482D9884D_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AAC225CCEA02EBD62275AD7EDAC51CA486FBAD6AA21A6C146797452602B11FAC_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral000E6F488C4BFBAD929A9ED558662797D830E719;
+IL2CPP_EXTERN_C String_t* _stringLiteral2D867F5D9EE94A42D0DFCE448BBB10ED2908764B;
+IL2CPP_EXTERN_C String_t* _stringLiteral39A2A369177109802319DB9A9CB19D2D2FFF7091;
+IL2CPP_EXTERN_C String_t* _stringLiteral6F5DC295F8AA395185E978B7D6DE85F3427EDEA0;
+IL2CPP_EXTERN_C String_t* _stringLiteral7399EC83D4DC123A764AEF40E4C58916D0C7724D;
+IL2CPP_EXTERN_C String_t* _stringLiteral97D3B7A1F142977B17830D929F2B4370227A0E66;
+IL2CPP_EXTERN_C String_t* _stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542;
+IL2CPP_EXTERN_C String_t* _stringLiteral9EDF371000C2C229538ABF863A9A2E835A4BD733;
+IL2CPP_EXTERN_C String_t* _stringLiteralA9AEDC90441E9AA7E86F87C9D17975940289BC17;
+IL2CPP_EXTERN_C String_t* _stringLiteralB60FE67B6C49AE1A43299C322A06600F9C81B53D;
+IL2CPP_EXTERN_C String_t* _stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687;
+IL2CPP_EXTERN_C String_t* _stringLiteralC3DCAA6979B30E6E5C8D11530D1E6290E9A9C1C6;
+IL2CPP_EXTERN_C String_t* _stringLiteralC7DB27B18C7041D9392EA06384420490D7253D1C;
+IL2CPP_EXTERN_C String_t* _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70;
+IL2CPP_EXTERN_C String_t* _stringLiteralCDF9B2DDB2FF6011E0EC5D4F55E8669D74C0261E;
+IL2CPP_EXTERN_C String_t* _stringLiteralD34F53D6EAB55E6A41864ABFDDAD1C942F3CE340;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralF5AAD6AE872C4B5D904529E7D4B9CB482DCCF98E;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_mCBBD283BB42C56D73B7C4194020EC95292B36129_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mB84A0931B2081CCADE7C5D459B2A8FAA6D3D3BD3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Contains_m2ED407EE04C433B314B858BDB193D055A0D33795_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_m01FCD3FC513065087F7E312BC9DE2D1C3FF655E5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Remove_mECB7FF3D5F371E6281E23CE94667A539695B1995_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CAnimarEscalaU3Ed__59_System_Collections_IEnumerator_Reset_mF48950A597116F0C24E2A2D975FDA4F71F4D1500_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CAnimarLetrasU3Ed__16_System_Collections_IEnumerator_Reset_mE31490053EEDE6F40562B00087FF6689A2C057D9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CDescerObjetoU3Ed__60_System_Collections_IEnumerator_Reset_mC4854835B762EFAE02F0040AC611D585232D1C56_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CPositionSelfU3Ed__11_System_Collections_IEnumerator_Reset_m948C6C59444EAA60637E671066BC3211BE7DF208_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CRespawnTimerU3Ed__21_System_Collections_IEnumerator_Reset_m14815BA524747345407F148C2B11EFD2155B9863_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSubirObjetoU3Ed__62_System_Collections_IEnumerator_Reset_m9C6F8785481F277D6C0796E9F2425C8E476F9DB3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSubirRespawnU3Ed__65_System_Collections_IEnumerator_Reset_m9EF73FC12DB4A71AB7C4E70FC1CF276302C65B44_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSubirSpaceU3Ed__63_System_Collections_IEnumerator_Reset_m22B5AABFB6A6FC15C93D6C5E187BFB8FB0C5015A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CTempoRespawnU3Ed__64_System_Collections_IEnumerator_Reset_m9D93D6F4020F060C2359A22B541873D2695A07A9_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D  : public RuntimeObject
+{
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7  : public RuntimeObject
+{
+	bool ___m_Used;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+struct U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* ___U3CU3E4__this;
+};
+struct U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* ___U3CU3E4__this;
+	float ___multiplicador;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___U3CdestinosU3E5__2;
+	bool ___U3CterminouU3E5__3;
+};
+struct U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+};
+struct U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objeto;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+};
+struct U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+};
+struct Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A 
+{
+	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	RuntimeObject* ____current;
+};
+struct Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D 
+{
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ____current;
+};
+struct InlinedArray_1_tC208D319D19C2B3DF550BD9CDC11549F23D8F91B 
+{
+	int32_t ___length;
+	Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* ___firstValue;
+	Action_1U5BU5D_tB846E6FE2326CCD34124D1E5D70117C9D33DEE76* ___additionalValues;
+};
+struct TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C 
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___itemStack;
+	int32_t ___index;
+	float ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C 
+{
+	TMP_ColorGradientU5BU5D_t2F65E8C42F268DFF33BB1392D94BCF5B5087308A* ___itemStack;
+	int32_t ___index;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F  : public AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7
+{
+	EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707* ___m_EventSystem;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	Il2CppChar ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___rgba;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___rgba_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			uint8_t ___r;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			uint8_t ___r_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___g_OffsetPadding[1];
+			uint8_t ___g;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___g_OffsetPadding_forAlignmentOnly[1];
+			uint8_t ___g_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___b_OffsetPadding[2];
+			uint8_t ___b;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___b_OffsetPadding_forAlignmentOnly[2];
+			uint8_t ___b_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___a_OffsetPadding[3];
+			uint8_t ___a;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___a_OffsetPadding_forAlignmentOnly[3];
+			uint8_t ___a_forAlignmentOnly;
+		};
+	};
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	uint64_t ____dateData;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1__padding[1];
+	};
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			int32_t ___m_Data;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[4];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct GUID_tFB268B4FFFA3CA85D227CAE412BC765F4B71BE54 
+{
+	int32_t ___Data1;
+	int32_t ___Data2;
+	int32_t ___Data3;
+	int32_t ___Data4;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B 
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	bool ___isDefaultMaterial;
+	bool ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B_marshaled_pinvoke
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___isDefaultMaterial;
+	int32_t ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B_marshaled_com
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___isDefaultMaterial;
+	int32_t ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD 
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD_marshaled_pinvoke
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD_marshaled_com
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_HighlightedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_PressedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_SelectedSprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_DisabledSprite;
+};
+struct TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC 
+{
+	uint8_t ___bold;
+	uint8_t ___italic;
+	uint8_t ___underline;
+	uint8_t ___strikethrough;
+	uint8_t ___highlight;
+	uint8_t ___superscript;
+	uint8_t ___subscript;
+	uint8_t ___uppercase;
+	uint8_t ___lowercase;
+	uint8_t ___smallcaps;
+};
+struct TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 
+{
+	float ___m_Left;
+	float ___m_Right;
+	float ___m_Top;
+	float ___m_Bottom;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	float ___m_Seconds;
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72__padding[20];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D2342_t5A249C9F51A48FB2397E2A22736E3CDFDC2355C4 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D2342_t5A249C9F51A48FB2397E2A22736E3CDFDC2355C4__padding[2342];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D6_t38FD8BCE7DBF33FCFABA6823EC6C9368D958290D 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D6_t38FD8BCE7DBF33FCFABA6823EC6C9368D958290D__padding[6];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D871_t43B86E156C95ABEFE92A0AE897425A04D6F269DD 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D871_t43B86E156C95ABEFE92A0AE897425A04D6F269DD__padding[871];
+	};
+};
+#pragma pack(pop, tp)
+struct CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8 
+{
+	InputActionState_t780948EA293BAA800AD8699518B58B59FFB8A700* ___m_State;
+	int32_t ___m_ActionIndex;
+};
+struct CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8_marshaled_pinvoke
+{
+	InputActionState_t780948EA293BAA800AD8699518B58B59FFB8A700* ___m_State;
+	int32_t ___m_ActionIndex;
+};
+struct CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8_marshaled_com
+{
+	InputActionState_t780948EA293BAA800AD8699518B58B59FFB8A700* ___m_State;
+	int32_t ___m_ActionIndex;
+};
+struct DeviceArray_t7F2F2D8A9D5CAF504DC1A21C1FEF79BCA9E4761E 
+{
+	bool ___m_HaveValue;
+	int32_t ___m_DeviceCount;
+	InputDeviceU5BU5D_tA9AEFC6AF63557D3D5DCFB2B26DDA6F63147D548* ___m_DeviceArray;
+};
+struct DeviceArray_t7F2F2D8A9D5CAF504DC1A21C1FEF79BCA9E4761E_marshaled_pinvoke
+{
+	int32_t ___m_HaveValue;
+	int32_t ___m_DeviceCount;
+	InputDeviceU5BU5D_tA9AEFC6AF63557D3D5DCFB2B26DDA6F63147D548* ___m_DeviceArray;
+};
+struct DeviceArray_t7F2F2D8A9D5CAF504DC1A21C1FEF79BCA9E4761E_marshaled_com
+{
+	int32_t ___m_HaveValue;
+	int32_t ___m_DeviceCount;
+	InputDeviceU5BU5D_tA9AEFC6AF63557D3D5DCFB2B26DDA6F63147D548* ___m_DeviceArray;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777_marshaled_pinvoke
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777_marshaled_com
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361 
+{
+	UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* ___m_Array;
+	int32_t ___m_Index;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___m_Array;
+	int32_t ___m_Index;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361_marshaled_com
+{
+	Il2CppSafeArray* ___m_Array;
+	int32_t ___m_Index;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct CallbackArray_1_tDFF8C4C6015023B6C2E70BAD26D8BC6BF00D8775 
+{
+	bool ___m_CannotMutateCallbacksArray;
+	InlinedArray_1_tC208D319D19C2B3DF550BD9CDC11549F23D8F91B ___m_Callbacks;
+	InlinedArray_1_tC208D319D19C2B3DF550BD9CDC11549F23D8F91B ___m_CallbacksToAdd;
+	InlinedArray_1_tC208D319D19C2B3DF550BD9CDC11549F23D8F91B ___m_CallbacksToRemove;
+};
+struct TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 
+{
+	Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* ___itemStack;
+	int32_t ___index;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 
+{
+	MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* ___itemStack;
+	int32_t ___index;
+	MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_NormalColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_HighlightedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_PressedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_SelectedColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_DisabledColor;
+	float ___m_ColorMultiplier;
+	float ___m_FadeDuration;
+};
+struct ColorMode_tA7A815AAB9F175EFBA0AE0814E55728432A880BF 
+{
+	int32_t ___value__;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF 
+{
+	intptr_t ___handle;
+};
+struct EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 
+{
+	GUID_tFB268B4FFFA3CA85D227CAE412BC765F4B71BE54 ___Guid;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___min;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___max;
+};
+struct FontStyles_t9E611EE6BBE6E192A73EAFF7872596517C527FF5 
+{
+	int32_t ___value__;
+};
+struct FontWeight_tA2585C0A73B70D31CE71E7843149098A5E16BC80 
+{
+	int32_t ___value__;
+};
+struct ForceMode2D_tED0B49EFC7DE2D6679187CE772C38F82CC9E45CA 
+{
+	int32_t ___value__;
+};
+struct HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B 
+{
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___color;
+	TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 ___padding;
+};
+struct HorizontalAlignmentOptions_tCC21260E9FBEC656BA7783643ED5F44AFF7955A1 
+{
+	int32_t ___value__;
+};
+struct InputActionType_t7E3615BDDF3C84F39712E5889559D3AD8E773108 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8 
+{
+	int32_t ___value__;
+};
+struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD 
+{
+	intptr_t ___m_Ptr;
+};
+struct RESULT_t1E31B643F38EE21E9B10FF1843F93EC77D3D11D7 
+{
+	int32_t ___value__;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_pinvoke
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_com
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Value;
+};
+struct StringSplitOptions_t4DD892C76C70DD4800FC1B76054D69826F770062 
+{
+	int32_t ___value__;
+};
+struct TMP_TextElementType_t51EE6662436732F22C6B599F5757B7F35F706342 
+{
+	int32_t ___value__;
+};
+struct TextAlignmentOptions_tF3FA9020F7E2AF1A48660044540254009A22EF01 
+{
+	int32_t ___value__;
+};
+struct TextOverflowModes_t7DCCD00C16E3223CE50CDDCC53F785C0405BE203 
+{
+	int32_t ___value__;
+};
+struct TextRenderFlags_tE023FF398ECFE57A1DBC6FD2A1AF4AE9620F6E1C 
+{
+	int32_t ___value__;
+};
+struct TextWrappingModes_t982BC65D6DA703E73C04B99286285ECD3DDF207E 
+{
+	int32_t ___value__;
+};
+struct TextureMappingOptions_t0E1A47C529DEB45A875486256E7026E97C940DAE 
+{
+	int32_t ___value__;
+};
+struct VCA_t5FBCD56FAEF89AD05DED1A20671D8B5D327C1A98 
+{
+	intptr_t ___handle;
+};
+struct VertexGradient_t2C057B53C0EA6E987C2B7BAB0305E686DA1C9A8F 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___topLeft;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___topRight;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___bottomLeft;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___bottomRight;
+};
+struct VertexSortingOrder_t95B7AEDBDCAACC3459B6476E5CCC594A6422FFA8 
+{
+	int32_t ___value__;
+};
+struct VerticalAlignmentOptions_tCEF70AF60282B71AEEE14D51253CE6A61E72D855 
+{
+	int32_t ___value__;
+};
+struct FillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19 
+{
+	int32_t ___value__;
+};
+struct Type_t81D6F138C2FC745112D5247CD91BD483EDFFC041 
+{
+	int32_t ___value__;
+};
+struct ActionFlags_t639BD2944E073F8DD263CE2CA581FC62C401AB1E 
+{
+	int32_t ___value__;
+};
+struct Flags_t2ED4EFE461994B03533B3B524C8C2EA71315AAE6 
+{
+	int32_t ___value__;
+};
+struct Mode_t2D49D0E10E2FDA0026278C2400C16033888D0542 
+{
+	int32_t ___value__;
+};
+struct levelObjectives_tC41709D2F15FAA8F0B470299C0AA641097E1CB1B 
+{
+	int32_t ___value__;
+};
+struct InputButton_t7F40241CC7C406EBD574D426F736CB744DE86CDA 
+{
+	int32_t ___value__;
+};
+struct Transition_tF856A77C9FAC6D26EA3CA158CF68B739D35397B3 
+{
+	int32_t ___value__;
+};
+struct Direction_t4C81D17BB6C089A0EC1C4934525B86E75E693EFA 
+{
+	int32_t ___value__;
+};
+struct TextInputSources_t41387D6C9CB16E60390F47A15AEB8185BE966D26 
+{
+	int32_t ___value__;
+};
+struct U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* ___U3CU3E4__this;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___target;
+	float ___targetTime;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpositionOnStartU3E5__2;
+	float ___U3CtimeElapsedU3E5__3;
+};
+struct U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___atual;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___proximo;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CposicaoU3E5__2;
+};
+struct U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CposicaoU3E5__2;
+};
+struct U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___U3CU3E4__this;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CposicaoU3E5__2;
+};
+struct TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 
+{
+	FontWeightU5BU5D_t2A406B5BAB0DD0F06E7F1773DB062E4AF98067BA* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D 
+{
+	HighlightStateU5BU5D_tA878A0AF1F4F52882ACD29515AADC277EE135622* ___itemStack;
+	int32_t ___index;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 
+{
+	HorizontalAlignmentOptionsU5BU5D_t4D185662282BFB910D8B9A8199E91578E9422658* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5 
+{
+	String_t* ___m_Name;
+	String_t* ___m_Id;
+	String_t* ___m_Path;
+	String_t* ___m_Interactions;
+	String_t* ___m_Processors;
+	String_t* ___m_Groups;
+	String_t* ___m_Action;
+	int32_t ___m_Flags;
+	String_t* ___m_OverridePath;
+	String_t* ___m_OverrideInteractions;
+	String_t* ___m_OverrideProcessors;
+};
+struct InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_marshaled_pinvoke
+{
+	char* ___m_Name;
+	char* ___m_Id;
+	char* ___m_Path;
+	char* ___m_Interactions;
+	char* ___m_Processors;
+	char* ___m_Groups;
+	char* ___m_Action;
+	int32_t ___m_Flags;
+	char* ___m_OverridePath;
+	char* ___m_OverrideInteractions;
+	char* ___m_OverrideProcessors;
+};
+struct InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_marshaled_com
+{
+	Il2CppChar* ___m_Name;
+	Il2CppChar* ___m_Id;
+	Il2CppChar* ___m_Path;
+	Il2CppChar* ___m_Interactions;
+	Il2CppChar* ___m_Processors;
+	Il2CppChar* ___m_Groups;
+	Il2CppChar* ___m_Action;
+	int32_t ___m_Flags;
+	Il2CppChar* ___m_OverridePath;
+	Il2CppChar* ___m_OverrideInteractions;
+	Il2CppChar* ___m_OverrideProcessors;
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C 
+{
+	int32_t ___m_Mode;
+	bool ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C_marshaled_pinvoke
+{
+	int32_t ___m_Mode;
+	int32_t ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C_marshaled_com
+{
+	int32_t ___m_Mode;
+	int32_t ___m_WrapAround;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnUp;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnDown;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnLeft;
+	Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* ___m_SelectOnRight;
+};
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB  : public BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerEnterU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_PointerPress;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3ClastPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CrawPointerPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerDragU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerClickU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerCurrentRaycastU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerPressRaycastU3Ek__BackingField;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___hovered;
+	bool ___U3CeligibleForClickU3Ek__BackingField;
+	int32_t ___U3CdisplayIndexU3Ek__BackingField;
+	int32_t ___U3CpointerIdU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpositionU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CdeltaU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpressPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldNormalU3Ek__BackingField;
+	float ___U3CclickTimeU3Ek__BackingField;
+	int32_t ___U3CclickCountU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CscrollDeltaU3Ek__BackingField;
+	bool ___U3CuseDragThresholdU3Ek__BackingField;
+	bool ___U3CdraggingU3Ek__BackingField;
+	int32_t ___U3CbuttonU3Ek__BackingField;
+	float ___U3CpressureU3Ek__BackingField;
+	float ___U3CtangentialPressureU3Ek__BackingField;
+	float ___U3CaltitudeAngleU3Ek__BackingField;
+	float ___U3CazimuthAngleU3Ek__BackingField;
+	float ___U3CtwistU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CtiltU3Ek__BackingField;
+	int32_t ___U3CpenStatusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusVarianceU3Ek__BackingField;
+	bool ___U3CfullyExitedU3Ek__BackingField;
+	bool ___U3CreenteredU3Ek__BackingField;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 ___m_Handle;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 
+{
+	int32_t ___controlCharacterCount;
+	int32_t ___characterCount;
+	int32_t ___visibleCharacterCount;
+	int32_t ___spaceCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___wordCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharacterIndex;
+	float ___length;
+	float ___lineHeight;
+	float ___ascender;
+	float ___baseline;
+	float ___descender;
+	float ___maxAdvance;
+	float ___width;
+	float ___marginLeft;
+	float ___marginRight;
+	int32_t ___alignment;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___lineExtents;
+};
+struct Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E  : public MulticastDelegate_t
+{
+};
+struct Nullable_1_t11786EE914FE65E70B9671129B0DFC4D0DE80C44 
+{
+	bool ___hasValue;
+	InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5 ___value;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CforestDayU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CfootstepsU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CjumpU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CbirdSongU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CnpcSongU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CsqueakU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CratScratchU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CflyU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CbirdDamageU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CdrinkFlowerU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CgrabHerbU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CheartbeatU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CglideU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CvegetationU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CrespawnU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CputEggU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CmeowU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CotherKauaiU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CwindU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CwindMovementU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CforestThemeU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3Clevel2ThemeU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3Clevel3ThemeU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3Clevel5ThemeU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CgameOverU3Ek__BackingField;
+	EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___U3CmissNoteU3Ek__BackingField;
+	String_t* ___U3CisSmallU3Ek__BackingField;
+	String_t* ___U3CkauaiFrequencyU3Ek__BackingField;
+	String_t* ___U3CmaterialU3Ek__BackingField;
+	String_t* ___U3ConChaseU3Ek__BackingField;
+	String_t* ___U3CrandomAhdsrU3Ek__BackingField;
+	String_t* ___U3Cis2dU3Ek__BackingField;
+	String_t* ___U3CdamageU3Ek__BackingField;
+	String_t* ___U3CplayerNoteIndexParamU3Ek__BackingField;
+	String_t* ___U3CnpcNoteIndexParamU3Ek__BackingField;
+	String_t* ___U3CvolumeU3Ek__BackingField;
+	String_t* ___U3CsfxVCAU3Ek__BackingField;
+	String_t* ___U3CmusicVCAU3Ek__BackingField;
+	String_t* ___U3CambienceVCAU3Ek__BackingField;
+	String_t* ___U3ChealthSnapshotRefU3Ek__BackingField;
+};
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A 
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	bool ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	bool ___tagNoParsing;
+	bool ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A_marshaled_pinvoke
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	int32_t ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	int32_t ___tagNoParsing;
+	int32_t ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A_marshaled_com
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	int32_t ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	int32_t ___tagNoParsing;
+	int32_t ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct TMP_TextProcessingStack_1_t2DDA00FFC64AF6E3AFD475AB2086D16C34787E0F 
+{
+	WordWrapStateU5BU5D_t473D59C9DBCC949CE72EF1EB471CBA152A6CEAC9* ___itemStack;
+	int32_t ___index;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD  : public RuntimeObject
+{
+	String_t* ___m_Name;
+	int32_t ___m_Type;
+	String_t* ___m_ExpectedControlType;
+	String_t* ___m_Id;
+	String_t* ___m_Processors;
+	String_t* ___m_Interactions;
+	InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* ___m_SingletonActionBindings;
+	int32_t ___m_Flags;
+	Nullable_1_t11786EE914FE65E70B9671129B0DFC4D0DE80C44 ___m_BindingMask;
+	int32_t ___m_BindingsStartIndex;
+	int32_t ___m_BindingsCount;
+	int32_t ___m_ControlStartIndex;
+	int32_t ___m_ControlCount;
+	int32_t ___m_ActionIndexInState;
+	InputActionMap_tFCE82E0E014319D4DED9F8962B06655DD0420A09* ___m_ActionMap;
+	CallbackArray_1_tDFF8C4C6015023B6C2E70BAD26D8BC6BF00D8775 ___m_OnStarted;
+	CallbackArray_1_tDFF8C4C6015023B6C2E70BAD26D8BC6BF00D8775 ___m_OnCanceled;
+	CallbackArray_1_tDFF8C4C6015023B6C2E70BAD26D8BC6BF00D8775 ___m_OnPerformed;
+};
+struct InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	InputActionMapU5BU5D_t4B352E8DA73976FEDA107E35E81FB5BE6838C045* ___m_ActionMaps;
+	InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86* ___m_ControlSchemes;
+	bool ___m_IsProjectWide;
+	InputActionState_t780948EA293BAA800AD8699518B58B59FFB8A700* ___m_SharedStateForAllMaps;
+	Nullable_1_t11786EE914FE65E70B9671129B0DFC4D0DE80C44 ___m_BindingMask;
+	int32_t ___m_ParameterOverridesCount;
+	ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* ___m_ParameterOverrides;
+	DeviceArray_t7F2F2D8A9D5CAF504DC1A21C1FEF79BCA9E4761E ___m_Devices;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5  : public Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1
+{
+};
+struct SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B  : public Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF
+{
+	UnityEvent_1_t8ABE5544759145B8D7A09F1C54FFCB6907EDD56E* ___m_SpriteChangeEvent;
+};
+struct AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* ___fmodEvents;
+	VCA_t5FBCD56FAEF89AD05DED1A20671D8B5D327C1A98 ___sfx;
+	VCA_t5FBCD56FAEF89AD05DED1A20671D8B5D327C1A98 ___music;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___healthSnapshotInstance;
+	float ___initialSfxVolume;
+	float ___initialMusicVolume;
+};
+struct CameraFollower_t3C313BE9FECD9D85B24B549D4A01181D2818E405  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___move;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___aim;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___dir;
+	float ___speed;
+	float ___offset;
+	Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* ___playerRb;
+	InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* ___inputActions;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___animator;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___cam;
+	float ___zoomSpeed;
+	float ___zoom;
+	float ___timeUntilZoom;
+	float ___defaultCamSize;
+	float ___t;
+	float ___j;
+	bool ___olhando;
+	float ___offsetMultipliyer;
+};
+struct DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___forceMobile;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___mobileObjects;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___nonMobileObjects;
+	Light2D_t76A34C6BE8F18AE427924700DB6DC26882DA4CAC* ___global;
+	float ___defaultLight;
+	float ___mobileLight;
+	bool ___U3CisMobileU3Ek__BackingField;
+};
+struct GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___pause;
+	bool ___startEasy;
+	int32_t ___currentLevel;
+	int32_t ___currentObjective;
+	int32_t ___objectiveCounter;
+	bool ___disableCounter;
+	int32_t ___startObjective;
+	int32_t ___objectiveRequirement;
+	int32_t ___requirementIndex;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___displayObjective;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___displayCounter;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___displayMaxCounter;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pauseObj;
+	InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* ___inputActions;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___completedColor;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___OnObjectiveCompleted;
+	DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* ___DevAdapt;
+	Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* ___menu;
+	bool ___paused;
+	InputActionMap_tFCE82E0E014319D4DED9F8962B06655DD0420A09* ___playerMap;
+	InputActionMap_tFCE82E0E014319D4DED9F8962B06655DD0420A09* ___UIMap;
+};
+struct GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___player;
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ___targets;
+	SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___sprite;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___actualTarget;
+	float ___playerDist;
+	float ___offset;
+	float ___oscilationSpeed;
+	float ___oscilationValue;
+	float ___moveSpeed;
+	bool ___isAbove;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___pos;
+};
+struct Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___tutorial;
+	bool ___isPaused;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___botao;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pausado;
+	String_t* ___lastScene;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___ativadores;
+	Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* ___sfxSlider;
+	Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* ___musicSlider;
+};
+struct Movement_t7ED030E814A2C7E091389CFDABC85C6995DD35E7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___jump;
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___move;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___groundLayer;
+	float ___speed;
+	float ___acceleration;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___jumpForce;
+	float ___jumpAngle;
+	float ___jumpDelay;
+	float ___moveDelay;
+	int32_t ___maxJumps;
+	float ___jumpCheckRadius;
+	float ___jumpCheckOffset;
+	float ___glideAcceleration;
+	float ___glidingSpeed;
+	bool ___isGrounded;
+	bool ___disableMovement;
+	float ___startGravity;
+	float ___delayTimer;
+	bool ___canMoveJump;
+	int32_t ___jumpsLeft;
+	bool ___jumping;
+	bool ___gliding;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___moveDir;
+	Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* ___rb;
+	SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___spriteRenderer;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___animator;
+	InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* ___inputActions;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___footstepsSFX;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___flySFX;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___glideSFX;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___vegetationSFX;
+};
+struct PlayerMapEnabler_t0C9720A23D527AA24304E70A85E5EF15AA4425C7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* ___respawn;
+	float ___timeToRespawn;
+	float ___timeToChangePosition;
+	float ___respawnDelay;
+	float ___respawnForce;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___spawn;
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___featherParticles;
+	SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___spriteRenderer;
+	Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* ___rb;
+	Movement_t7ED030E814A2C7E091389CFDABC85C6995DD35E7* ___movement;
+	InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* ___inputActions;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___coroutine;
+	float ___timer;
+	bool ___coroutineInPlay;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___spriteColor;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___eggAnimator;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___gameOverSFX;
+	EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF ___respawnSFX;
+};
+struct TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___targetYPos;
+	float ___durationPerWord;
+	float ___timeToAppear;
+	float ___timeToGoBack;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___tooltip;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___tooltipTransform;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___startPos;
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct adTutorial_tCAC9E806002FE6A065AF345D69BA7EF4F0540E5A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* ___tutorial;
+	CameraFollower_t3C313BE9FECD9D85B24B549D4A01181D2818E405* ___cameraFollower;
+};
+struct changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___letrasContainer;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___normalColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___hoverColor;
+	float ___tamanhoNormal;
+	float ___tamanhoHover;
+	float ___velocidade;
+	ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* ___letterImages;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___escalasOriginais;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___animacao;
+};
+struct startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___opcoes;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___credits;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___but;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___started;
+	changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329* ___coresBotoes;
+	bool ___jogoIniciado;
+	Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* ___sfxSlider;
+	Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* ___musicSlider;
+};
+struct tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___move;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___view;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___jump;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___checkpoint;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___respawn;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___player;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___CheckpointAtivador;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___RespawnAtivador;
+	DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* ___adapter;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___ad;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___ws;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___space;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___c;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___r;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pcCheckAct;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pcRespAct;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___moveJoys;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___viewJoys;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___jumpButton;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___checkpointButton;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___respawnButton;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___mobCheckAct;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___mobRespAct;
+	float ___posicaoInicialY;
+	float ___posicaoFinalY;
+	float ___velocidadeMovimento;
+	float ___alturaFinalSpace;
+	float ___escalaFinal;
+	float ___velocidadeEscala;
+	bool ___avancarAD;
+	bool ___avancarWS;
+	bool ___avancarSpace;
+	bool ___avancarCheckpoint;
+	bool ___avancarRespawn;
+	bool ___concluiuAD;
+	bool ___concluiuWS;
+	bool ___concluiuSpace;
+	bool ___concluiuCheckpoint;
+	bool ___concluiuRespawn;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___escalaAD;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___escalaWS;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___escalaSpace;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___escalaCheckpoint;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___escalaRespawn;
+	bool ___podeAvancar;
+	bool ___spaceDesceu;
+	bool ___subindoSpace;
+	bool ___animarAD;
+	bool ___animarWS;
+	bool ___animarSpace;
+	bool ___animarCheckpoint;
+	bool ___animarRespawn;
+	float ___tempoAD;
+	float ___tempoWS;
+	float ___tempoSpace;
+	float ___tempoCheckpoint;
+	float ___tempoRespawn;
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	bool ___m_EnableCalled;
+	Navigation_t4D2E201D65749CF4E104E8AC1232CF1D6F14795C ___m_Navigation;
+	int32_t ___m_Transition;
+	ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11 ___m_Colors;
+	SpriteState_tC8199570BE6337FB5C49347C97892B4222E5AACD ___m_SpriteState;
+	AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074* ___m_AnimationTriggers;
+	bool ___m_Interactable;
+	Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___m_TargetGraphic;
+	bool ___m_GroupsAllowInteraction;
+	int32_t ___m_CurrentIndex;
+	bool ___U3CisPointerInsideU3Ek__BackingField;
+	bool ___U3CisPointerDownU3Ek__BackingField;
+	bool ___U3ChasSelectionU3Ek__BackingField;
+	List_1_t2CDCA768E7F493F5EDEBC75AEB200FD621354E35* ___m_CanvasGroupCache;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	bool ___m_IncludeForMasking;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	bool ___m_ShouldRecalculate;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F  : public Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_FillRect;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_HandleRect;
+	int32_t ___m_Direction;
+	float ___m_MinValue;
+	float ___m_MaxValue;
+	bool ___m_WholeNumbers;
+	float ___m_Value;
+	SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* ___m_OnValueChanged;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___m_FillImage;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_FillTransform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_FillContainerRect;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_HandleTransform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_HandleContainerRect;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Offset;
+	DrivenRectTransformTracker_tFB0706C933E3C68E4F377C204FCEEF091F1EE0B1 ___m_Tracker;
+	bool ___m_DelayedUpdateVisuals;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_OverrideSprite;
+	int32_t ___m_Type;
+	bool ___m_PreserveAspect;
+	bool ___m_FillCenter;
+	int32_t ___m_FillMethod;
+	float ___m_FillAmount;
+	bool ___m_FillClockwise;
+	int32_t ___m_FillOrigin;
+	float ___m_AlphaHitTestMinimumThreshold;
+	bool ___m_Tracked;
+	bool ___m_UseSpriteMesh;
+	float ___m_PixelsPerUnitMultiplier;
+	float ___m_CachedReferencePixelsPerUnit;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___m_SecondaryTextures;
+};
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	String_t* ___m_text;
+	bool ___m_IsTextBackingStringDirty;
+	RuntimeObject* ___m_TextPreprocessor;
+	bool ___m_isRightToLeft;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___m_fontAsset;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___m_currentFontAsset;
+	bool ___m_isSDFShader;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_sharedMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_currentMaterial;
+	int32_t ___m_currentMaterialIndex;
+	MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___m_fontSharedMaterials;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_fontMaterial;
+	MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___m_fontMaterials;
+	bool ___m_isMaterialDirty;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_fontColor32;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_fontColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___m_HighlightState;
+	bool ___m_ConvertToLinearSpace;
+	bool ___m_enableVertexGradient;
+	int32_t ___m_colorMode;
+	VertexGradient_t2C057B53C0EA6E987C2B7BAB0305E686DA1C9A8F ___m_fontColorGradient;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_fontColorGradientPreset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_spriteAsset;
+	bool ___m_tintAllSprites;
+	bool ___m_tintSprite;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_spriteColor;
+	TMP_StyleSheet_t70C71699F5CB2D855C361DBB78A44C901236C859* ___m_StyleSheet;
+	TMP_Style_tA9E5B1B35EBFE24EF980CEA03251B638282E120C* ___m_TextStyle;
+	int32_t ___m_TextStyleHashCode;
+	bool ___m_overrideHtmlColors;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_faceColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_outlineColor;
+	float ___m_outlineWidth;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_currentEnvMapRotation;
+	bool ___m_hasEnvMapProperty;
+	float ___m_fontSize;
+	float ___m_currentFontSize;
+	float ___m_fontSizeBase;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_sizeStack;
+	int32_t ___m_fontWeight;
+	int32_t ___m_FontWeightInternal;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___m_FontWeightStack;
+	bool ___m_enableAutoSizing;
+	float ___m_maxFontSize;
+	float ___m_minFontSize;
+	int32_t ___m_AutoSizeIterationCount;
+	int32_t ___m_AutoSizeMaxIterationCount;
+	bool ___m_IsAutoSizePointSizeSet;
+	float ___m_fontSizeMin;
+	float ___m_fontSizeMax;
+	int32_t ___m_fontStyle;
+	int32_t ___m_FontStyleInternal;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___m_fontStyleStack;
+	bool ___m_isUsingBold;
+	int32_t ___m_HorizontalAlignment;
+	int32_t ___m_VerticalAlignment;
+	int32_t ___m_textAlignment;
+	int32_t ___m_lineJustification;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___m_lineJustificationStack;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_textContainerLocalCorners;
+	float ___m_characterSpacing;
+	float ___m_cSpacing;
+	float ___m_monoSpacing;
+	bool ___m_duoSpace;
+	float ___m_characterHorizontalScale;
+	float ___m_wordSpacing;
+	float ___m_lineSpacing;
+	float ___m_lineSpacingDelta;
+	float ___m_lineHeight;
+	bool ___m_IsDrivenLineSpacing;
+	float ___m_lineSpacingMax;
+	float ___m_paragraphSpacing;
+	float ___m_charWidthMaxAdj;
+	float ___m_charWidthAdjDelta;
+	int32_t ___m_TextWrappingMode;
+	bool ___m_isCharacterWrappingEnabled;
+	bool ___m_isNonBreakingSpace;
+	bool ___m_isIgnoringAlignment;
+	float ___m_wordWrappingRatios;
+	int32_t ___m_overflowMode;
+	int32_t ___m_firstOverflowCharacterIndex;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___m_linkedTextComponent;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___parentLinkedComponent;
+	bool ___m_isTextTruncated;
+	bool ___m_enableKerning;
+	int32_t ___m_LastBaseGlyphIndex;
+	List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607* ___m_ActiveFontFeatures;
+	bool ___m_enableExtraPadding;
+	bool ___checkPaddingRequired;
+	bool ___m_isRichText;
+	bool ___m_EmojiFallbackSupport;
+	bool ___m_parseCtrlCharacters;
+	bool ___m_isOverlay;
+	bool ___m_isOrthographic;
+	bool ___m_isCullingEnabled;
+	bool ___m_isMaskingEnabled;
+	bool ___isMaskUpdateRequired;
+	bool ___m_ignoreCulling;
+	int32_t ___m_horizontalMapping;
+	int32_t ___m_verticalMapping;
+	float ___m_uvLineOffset;
+	int32_t ___m_renderMode;
+	int32_t ___m_geometrySortingOrder;
+	bool ___m_IsTextObjectScaleStatic;
+	bool ___m_VertexBufferAutoSizeReduction;
+	int32_t ___m_firstVisibleCharacter;
+	int32_t ___m_maxVisibleCharacters;
+	int32_t ___m_maxVisibleWords;
+	int32_t ___m_maxVisibleLines;
+	bool ___m_useMaxVisibleDescender;
+	int32_t ___m_pageToDisplay;
+	bool ___m_isNewPage;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_margin;
+	float ___m_marginLeft;
+	float ___m_marginRight;
+	float ___m_marginWidth;
+	float ___m_marginHeight;
+	float ___m_width;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___m_textInfo;
+	bool ___m_havePropertiesChanged;
+	bool ___m_isUsingLegacyAnimationComponent;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_transform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_rectTransform;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_PreviousRectTransformSize;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_PreviousPivotPosition;
+	bool ___U3CautoSizeTextContainerU3Ek__BackingField;
+	bool ___m_autoSizeTextContainer;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_mesh;
+	bool ___m_isVolumetricText;
+	Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* ___OnPreRenderText;
+	TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4* ___m_spriteAnimator;
+	float ___m_flexibleHeight;
+	float ___m_flexibleWidth;
+	float ___m_minWidth;
+	float ___m_minHeight;
+	float ___m_maxWidth;
+	float ___m_maxHeight;
+	LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A* ___m_LayoutElement;
+	float ___m_preferredWidth;
+	float ___m_RenderedWidth;
+	bool ___m_isPreferredWidthDirty;
+	float ___m_preferredHeight;
+	float ___m_RenderedHeight;
+	bool ___m_isPreferredHeightDirty;
+	bool ___m_isCalculatingPreferredValues;
+	int32_t ___m_layoutPriority;
+	bool ___m_isLayoutDirty;
+	bool ___m_isAwake;
+	bool ___m_isWaitingOnResourceLoad;
+	int32_t ___m_inputSource;
+	float ___m_fontScaleMultiplier;
+	float ___tag_LineIndent;
+	float ___tag_Indent;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_indentStack;
+	bool ___tag_NoParsing;
+	bool ___m_isTextLayoutPhase;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_FXRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_FXScale;
+	TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* ___m_TextProcessingArray;
+	int32_t ___m_InternalTextProcessingArraySize;
+	TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* ___m_internalCharacterInfo;
+	int32_t ___m_totalCharacterCount;
+	int32_t ___m_characterCount;
+	int32_t ___m_firstCharacterOfLine;
+	int32_t ___m_firstVisibleCharacterOfLine;
+	int32_t ___m_lastCharacterOfLine;
+	int32_t ___m_lastVisibleCharacterOfLine;
+	int32_t ___m_lineNumber;
+	int32_t ___m_lineVisibleCharacterCount;
+	int32_t ___m_lineVisibleSpaceCount;
+	int32_t ___m_pageNumber;
+	float ___m_PageAscender;
+	float ___m_maxTextAscender;
+	float ___m_maxCapHeight;
+	float ___m_ElementAscender;
+	float ___m_ElementDescender;
+	float ___m_maxLineAscender;
+	float ___m_maxLineDescender;
+	float ___m_startOfLineAscender;
+	float ___m_startOfLineDescender;
+	float ___m_lineOffset;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___m_meshExtents;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_htmlColor;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_strikethroughColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___m_HighlightStateStack;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_colorGradientPreset;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___m_colorGradientStack;
+	bool ___m_colorGradientPresetIsTinted;
+	float ___m_tabSpacing;
+	float ___m_spacing;
+	TMP_TextProcessingStack_1U5BU5D_t08293E0BB072311BB96170F351D1083BCA97B9B2* ___m_TextStyleStacks;
+	int32_t ___m_TextStyleStackDepth;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___m_ItalicAngleStack;
+	int32_t ___m_ItalicAngle;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___m_actionStack;
+	float ___m_padding;
+	float ___m_baselineOffset;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_baselineOffsetStack;
+	float ___m_xAdvance;
+	int32_t ___m_textElementType;
+	TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* ___m_cached_TextElement;
+	SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 ___m_Ellipsis;
+	SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 ___m_Underline;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_defaultSpriteAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_currentSpriteAsset;
+	int32_t ___m_spriteCount;
+	int32_t ___m_spriteIndex;
+	int32_t ___m_spriteAnimationID;
+	bool ___m_ignoreActiveState;
+	TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361 ___m_TextBackingArray;
+	DecimalU5BU5D_t93BA0C88FA80728F73B792EE1A5199D0C060B615* ___k_Power;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray;
+};
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_StaticFields
+{
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D2342_t5A249C9F51A48FB2397E2A22736E3CDFDC2355C4 ___1491CEDAB9B927763926AA6ABEC027E4D039AC8791E677726A2204E8FD5235F9;
+	__StaticArrayInitTypeSizeU3D6_t38FD8BCE7DBF33FCFABA6823EC6C9368D958290D ___631DD2A447570DAED0FB71936AA88BF84C797C036F13ED17901D2B0482D9884D;
+	__StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72 ___76A178475DBA653A521700B70CC65CED91D6C64711A44D8AA82AA47CB01B76AE;
+	__StaticArrayInitTypeSizeU3D871_t43B86E156C95ABEFE92A0AE897425A04D6F269DD ___AAC225CCEA02EBD62275AD7EDAC51CA486FBAD6AA21A6C146797452602B11FAC;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InputActionEnableProfilerMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InputActionDisableProfilerMarker;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_StaticFields
+{
+	ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24* ___reapplyDrivenProperties;
+};
+struct AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields
+{
+	AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* ___U3CInstanceU3Ek__BackingField;
+};
+struct GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields
+{
+	bool ___easyMode;
+	bool ___speedrunMode;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___startTime;
+	String_t* ___finalTimerText;
+	GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* ____instance;
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_DefaultUI;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___s_WhiteTexture;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___s_Mesh;
+	VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE* ___s_VertexHelper;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_ETC1DefaultUI;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___s_TempNewSecondaryTextures;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_VertScratch;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_UVScratch;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Xy;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Uv;
+	List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* ___m_TrackedTexturelessImages;
+	bool ___s_Initialized;
+};
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields
+{
+	MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* ___m_materialReferences;
+	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ___m_materialReferenceIndexLookup;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___m_materialReferenceStack;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___s_colorWhite;
+	Func_3_tC721DF8CDD07ED66A4833A19A2ED2302608C906C* ___OnFontAssetRequest;
+	Func_3_t6F6D9932638EA1A5A45303C6626C818C25D164E5* ___OnSpriteAssetRequest;
+	MissingCharacterEventCallback_t955241181324E0FEF9A9BDBA400E8780F8979DE6* ___OnMissingCharacter;
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_htmlTag;
+	RichTextTagAttributeU5BU5D_t5816316EFD8F59DBC30B9F88E15828C564E47B6D* ___m_xmlAttribute;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___m_attributeParameterValues;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedWordWrapState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedLineState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedEllipsisState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedLastValidState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedSoftLineBreakState;
+	TMP_TextProcessingStack_1_t2DDA00FFC64AF6E3AFD475AB2086D16C34787E0F ___m_EllipsisInsertionCandidateStack;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ParseTextMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InsertNewLineMarker;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___k_LargePositiveVector2;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___k_LargeNegativeVector2;
+	float ___k_LargePositiveFloat;
+	float ___k_LargeNegativeFloat;
+	int32_t ___k_LargePositiveInt;
+	int32_t ___k_LargeNegativeInt;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* m_Items[1];
+
+	inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 m_Items[1];
+
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF  : public RuntimeArray
+{
+	ALIGN_FIELD (8) GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* m_Items[1];
+
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329  : public RuntimeArray
+{
+	ALIGN_FIELD (8) changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* m_Items[1];
+
+	inline changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppChar m_Items[1];
+
+	inline Il2CppChar GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppChar* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppChar value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Il2CppChar GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppChar* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppChar value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57_gshared (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Component_GetComponentsInChildren_TisRuntimeObject_m1F5B6FC0689B07D4FAAC0C605D9B2933A9B32543_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m4C9139C2A6B23E9343D3F87807B32C6E2CFE660D_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00 (InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* __this, String_t* ___0_actionNameOrId, bool ___1_throwIfNotFound, const RuntimeMethod* method) ;
+inline void Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57 (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputAction_add_performed_m0337FFA16EBEF7AE365C3B558CFDFF7BB9747B54 (InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* __this, Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputAction_add_canceled_m69EC253E21CC314BFB350A86E294D0651F5ECA77 (InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* __this, Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* AudioManager_get_Events_m75082D05D3ACAD752E12FC25AFA4FB0AA76E369A_inline (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 FMODEvents_get_gameOver_m1A820C8B8518CE003E763EC5BE9E923C88ADC3E8_inline (FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF RuntimeManager_CreateInstance_m399146922E684F16CFB04FE82F177BB2A0BFDF0D (EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 ___0_eventReference, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 FMODEvents_get_respawn_mC8E783CF10BB9950025C597C609C8223430F7522_inline (FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* __this, const RuntimeMethod* method) ;
+inline Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* GameObject_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mB84A0931B2081CCADE7C5D459B2A8FAA6D3D3BD3 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F SpriteRenderer_get_color_mF19DA1B83ABD9A825127D4FBED9A111FE52F1F52 (SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputAction_remove_performed_m1BE84CED38F11F17C825FA782B35C92D708E6E44 (InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* __this, Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputAction_remove_canceled_m7CF8D377C61DB1290E153C56312A7C075544AF7F (InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* __this, Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRespawnTimerU3Ed__21__ctor_mD7A27E0BB2261223A85FF2366EE043284A13CB33 (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EventInstance_start_mA66929F498D81CE8EBEF687D9EFEC93BDB4AAEF4 (EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteRenderer_set_color_mB0EEC2845A0347E296C01C831F967731D2804546 (SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, String_t* ___0_methodName, float ___1_time, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Animator_SetTrigger_mC9CD54D627C8843EF6E159E167449D216EF6EB30 (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody2D_AddForce_mDD5CAE0137A42660C2D585B090D7E24496976E1B (Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_force, int32_t ___1_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RespawnQuick_RespawnTimer_mDBF77CEDB1FC1E8532B54961E3C4F1A85542C1EF (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, RuntimeObject* ___0_routine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___0_routine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_Die_m813C21980A19B67C7323328E322344B082B0DF00 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, String_t* ___0_tag, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, String_t* ___0_n, const RuntimeMethod* method) ;
+inline ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentsInChildren_TisRuntimeObject_m1F5B6FC0689B07D4FAAC0C605D9B2933A9B32543_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_Animar_mB5D124B5F084D08FF6F85392C98870E796471E90 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, float ___0_multiplicador, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* changeColor_AnimarLetras_m862A9785382D052FE99AFC7436AA6FCDFC461F41 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, float ___0_multiplicador, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarLetrasU3Ed__16__ctor_mA574E6A68D25109CCAF9D87BE25BD5D3A5F08EDE (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_SetActualTarget_m9076156F91A9C78CFE42E923D290E7D9DF1E22B0 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_SetPosition_mDB789D8EB9B11D7FFA55F2CC2B01F392A05D6E23 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_VerifyPos_m4C3A93C4C5EBA9045C112C343B4BC71F897AE3A5 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_Rotate_m34A89A3E6A09F5AE88EC6F98AEA068B92DC075CC (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_Move_mB5ADF16BC2B9AFF2FCBC346F1C9516EEE13ECB82 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+inline Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D List_1_GetEnumerator_m01FCD3FC513065087F7E312BC9DE2D1C3FF655E5 (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5 (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Enumerator_get_Current_mCBBD283BB42C56D73B7C4194020EC95292B36129_inline (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D* __this, const RuntimeMethod* method)
+{
+	return ((  Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* (*) (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87 (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_MoveTowards_m138E823B0F25EF10A2261E57C5706232E8EA9A9A_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_current, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_target, float ___2_maxDistanceDelta, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+inline bool List_1_Contains_m2ED407EE04C433B314B858BDB193D055A0D33795 (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))List_1_Contains_m4C9139C2A6B23E9343D3F87807B32C6E2CFE660D_gshared)(__this, ___0_item, method);
+}
+inline bool List_1_Remove_mECB7FF3D5F371E6281E23CE94667A539695B1995 (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared)(__this, ___0_item, method);
+}
+inline void List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_inline (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioManager_GetSFXVolume_mA822673F53D59978D09A10425ACCDDE65DD1E35D (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioManager_GetMusicVolume_m74B839E592686A41AE7AC4C95E35DBAE5CC3384C (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256 (String_t* ___0_key, String_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_takeScene_m66BC2FB5FCDE9034A2C435D23BC7483CA570D9C1 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331 (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E (String_t* ___0_sceneName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_fechar_mD128BC3C9124FCDA2EC8BE187A1FF378E32DD0DF (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_closeOpt_mD93702A61183F552FA607012E9B59968083CA44F (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetSFXVolume_m09240358997290D89E7B69A7A18D15B07CB92F3A (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, float ___0_volume, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetMusicVolume_m910F6090BDA7F3DFEF8C8534246D5CE21F91A005 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, float ___0_volume, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D (String_t* ___0_key, int32_t ___1_defaultValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30 (String_t* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948 (String_t* ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2 (String_t* ___0_key, String_t* ___1_defaultValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_RestaurarCor_mAFEBFA25E63DC1C732EB167D6EF037A1A7E19597 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_Quit_mE304382DB9A6455C2A474C8F364C7387F37E9281 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_print_m9E6FF71C673B651F35DD418C293CFC50C46803B6 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* String_Split_m6811F7CF4DE7C68019D76E9DC6D17B2293BA8B12 (String_t* __this, CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_separator, int32_t ___1_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_CancelInvoke_m177BCBDFCEA3E09C02E3E444BF4FBA648FAE3CFA (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TooltipManager_PositionSelf_m421484E9F379DE4A35F802EA7DF08BBBDD91DEDB (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_target, float ___1_targetTime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPositionSelfU3Ed__11__ctor_m94791D9C0D867F204F720BBB535E962B58A7E75C (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Inequality_mBEA93B5A0E954FEFB863DC61CB209119980EC713_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DeviceAdapter_get_isMobile_m32C094A1321F2705FC5B27377B9906A4258DD4D6_inline (DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_DescerObjeto_m9044221B6FBF81D8865400C5D7A1BA0C4A927EC6 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_objeto, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_AnimarEscala_m5B4F9DF7BB65E999ABC4F4811F37F60476BC491A (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Boolean_ToString_m6646C8026B1DF381A1EE8CD13549175E9703CC63 (bool* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirObjeto_mC24087A791E9A17D59383B5DF7125F166D236384 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_atual, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_proximo, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirSpace_m29F6359C67F3E796950B59219FD73BBFFEE9620D (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_StopCoroutine_m1DA0B9343DCDB53221A6CD707CBF0827A6FFF17F (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, String_t* ___0_methodName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirRespawn_m7B129E24219C0B4266A679665EED8EFFB4B3CD34 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarEscalaU3Ed__59__ctor_mBE79FC015873CBE8B0DA2EDF5B331FD5228F7A99 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDescerObjetoU3Ed__60__ctor_m87D2D7DBA1B3CF955E7AF934B97532439D4614EE (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline (float ___0_current, float ___1_target, float ___2_maxDelta, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirObjetoU3Ed__62__ctor_m8DB18A9F947AD8B56330C81D87D7C5B284770626 (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirSpaceU3Ed__63__ctor_mA490FC5DE3965B356094AC387F7CE1C14FEB2F05 (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTempoRespawnU3Ed__64__ctor_mFE5206A9D534CEF83B9F3A60F8C6CE9DDC16C276 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirRespawnU3Ed__65__ctor_mD6D30A4D12238C15BCB132D58E8D9BAE2D9918B7 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tutorialLetters_MoverObjeto_mA70CBB1414E35419361DD8B6CD7A2B763151F6C6 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_objeto, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_TempoRespawn_mC54E656F72A6E4C31CFE138A06F738F26991BC67 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* __this, float ___0_seconds, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_euler, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Internal_Slerp_m35A70ECE16468E7E543C14B7396B8183709C8464 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared)(__this, ___0_item, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81158
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerMapEnabler_Start_m4524AE66909798F1EEDB32B900943B7C15ADC000 (PlayerMapEnabler_t0C9720A23D527AA24304E70A85E5EF15AA4425C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/PlayerMapEnabler.cs:9>
+		return;
+	}
+}
+// Method Definition Index: 81159
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerMapEnabler_Update_mBB4AD4FAC026C6DD013612B0AE279B0C49E8EAC7 (PlayerMapEnabler_t0C9720A23D527AA24304E70A85E5EF15AA4425C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/PlayerMapEnabler.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 81160
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerMapEnabler__ctor_m37E117EFB32B4A31F3BB936B7C58D04371E8C4C5 (PlayerMapEnabler_t0C9720A23D527AA24304E70A85E5EF15AA4425C7* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81161
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_Awake_mA10FA5E5C8D90511811C9D491DA67329A589497D (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2D867F5D9EE94A42D0DFCE448BBB10ED2908764B);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:33>
+		InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* L_0 = __this->___inputActions;
+		NullCheck(L_0);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_1;
+		L_1 = InputActionAsset_FindAction_m50D07EAFAA8628B9793E7BBEEB2E89C2A9C45C00(L_0, _stringLiteral2D867F5D9EE94A42D0DFCE448BBB10ED2908764B, (bool)0, NULL);
+		__this->___respawn = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___respawn), (void*)L_1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:35>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_3 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_3, __this, (intptr_t)((void*)RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var), NULL);
+		NullCheck(L_2);
+		InputAction_add_performed_m0337FFA16EBEF7AE365C3B558CFDFF7BB9747B54(L_2, L_3, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:36>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_4 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_5 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_5, __this, (intptr_t)((void*)RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var), NULL);
+		NullCheck(L_4);
+		InputAction_add_canceled_m69EC253E21CC314BFB350A86E294D0651F5ECA77(L_4, L_5, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:37>
+		return;
+	}
+}
+// Method Definition Index: 81162
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_Start_m0D7D867B9498AB33DE329FB50E2DB100A58E9C4C (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mB84A0931B2081CCADE7C5D459B2A8FAA6D3D3BD3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeManager_t8E78AD643D1B838B80E527F55596F997F5B7340D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:41>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0;
+		L_0 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_0);
+		FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* L_1;
+		L_1 = AudioManager_get_Events_m75082D05D3ACAD752E12FC25AFA4FB0AA76E369A_inline(L_0, NULL);
+		NullCheck(L_1);
+		EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 L_2;
+		L_2 = FMODEvents_get_gameOver_m1A820C8B8518CE003E763EC5BE9E923C88ADC3E8_inline(L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(RuntimeManager_t8E78AD643D1B838B80E527F55596F997F5B7340D_il2cpp_TypeInfo_var);
+		EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF L_3;
+		L_3 = RuntimeManager_CreateInstance_m399146922E684F16CFB04FE82F177BB2A0BFDF0D(L_2, NULL);
+		__this->___gameOverSFX = L_3;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:42>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_4;
+		L_4 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_4);
+		FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* L_5;
+		L_5 = AudioManager_get_Events_m75082D05D3ACAD752E12FC25AFA4FB0AA76E369A_inline(L_4, NULL);
+		NullCheck(L_5);
+		EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 L_6;
+		L_6 = FMODEvents_get_respawn_mC8E783CF10BB9950025C597C609C8223430F7522_inline(L_5, NULL);
+		EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF L_7;
+		L_7 = RuntimeManager_CreateInstance_m399146922E684F16CFB04FE82F177BB2A0BFDF0D(L_6, NULL);
+		__this->___respawnSFX = L_7;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:44>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___spawn;
+		NullCheck(L_8);
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_9;
+		L_9 = GameObject_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mB84A0931B2081CCADE7C5D459B2A8FAA6D3D3BD3(L_8, GameObject_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mB84A0931B2081CCADE7C5D459B2A8FAA6D3D3BD3_RuntimeMethod_var);
+		__this->___eggAnimator = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___eggAnimator), (void*)L_9);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:45>
+		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_10 = __this->___spriteRenderer;
+		NullCheck(L_10);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11;
+		L_11 = SpriteRenderer_get_color_mF19DA1B83ABD9A825127D4FBED9A111FE52F1F52(L_10, NULL);
+		__this->___spriteColor = L_11;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:46>
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_12 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		if (L_12)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:48>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_13 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_14 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_14, __this, (intptr_t)((void*)RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var), NULL);
+		NullCheck(L_13);
+		InputAction_remove_performed_m1BE84CED38F11F17C825FA782B35C92D708E6E44(L_13, L_14, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:49>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_15 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_16 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_16, __this, (intptr_t)((void*)RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var), NULL);
+		NullCheck(L_15);
+		InputAction_remove_canceled_m7CF8D377C61DB1290E153C56312A7C075544AF7F(L_15, L_16, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:50>
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+	}
+
+IL_0092:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 81163
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_OnDestroy_m114EBDF9FBAA1151DECD298241FBFF5F0344F185 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:56>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_0 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_1 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_1, __this, (intptr_t)((void*)RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06_RuntimeMethod_var), NULL);
+		NullCheck(L_0);
+		InputAction_remove_performed_m1BE84CED38F11F17C825FA782B35C92D708E6E44(L_0, L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:57>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2 = __this->___respawn;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_3 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_3, __this, (intptr_t)((void*)RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2_RuntimeMethod_var), NULL);
+		NullCheck(L_2);
+		InputAction_remove_canceled_m7CF8D377C61DB1290E153C56312A7C075544AF7F(L_2, L_3, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 81164
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RespawnQuick_RespawnTimer_mDBF77CEDB1FC1E8532B54961E3C4F1A85542C1EF (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* L_0 = (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60*)il2cpp_codegen_object_new(U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60_il2cpp_TypeInfo_var);
+		U3CRespawnTimerU3Ed__21__ctor_mD7A27E0BB2261223A85FF2366EE043284A13CB33(L_0, 0, NULL);
+		U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 81165
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_Die_m813C21980A19B67C7323328E322344B082B0DF00 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2D867F5D9EE94A42D0DFCE448BBB10ED2908764B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD34F53D6EAB55E6A41864ABFDDAD1C942F3CE340);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:78>
+		EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF* L_0 = (EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF*)(&__this->___gameOverSFX);
+		int32_t L_1;
+		L_1 = EventInstance_start_mA66929F498D81CE8EBEF687D9EFEC93BDB4AAEF4(L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:79>
+		Movement_t7ED030E814A2C7E091389CFDABC85C6995DD35E7* L_2 = __this->___movement;
+		NullCheck(L_2);
+		L_2->___disableMovement = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:80>
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = __this->___featherParticles;
+		NullCheck(L_3);
+		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_3, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:81>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_4 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___spriteColor);
+		L_4->___a = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:82>
+		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_5 = __this->___spriteRenderer;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = __this->___spriteColor;
+		NullCheck(L_5);
+		SpriteRenderer_set_color_mB0EEC2845A0347E296C01C831F967731D2804546(L_5, L_6, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:83>
+		float L_7 = __this->___respawnDelay;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral2D867F5D9EE94A42D0DFCE448BBB10ED2908764B, L_7, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:84>
+		float L_8 = __this->___timeToChangePosition;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteralD34F53D6EAB55E6A41864ABFDDAD1C942F3CE340, L_8, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:85>
+		return;
+	}
+}
+// Method Definition Index: 81166
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_ChangePosition_m0B7B389E78A0A777F570B7492C97AB149409973A (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCDF9B2DDB2FF6011E0EC5D4F55E8669D74C0261E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:89>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0 = __this->___eggAnimator;
+		NullCheck(L_0);
+		Animator_SetTrigger_mC9CD54D627C8843EF6E159E167449D216EF6EB30(L_0, _stringLiteralCDF9B2DDB2FF6011E0EC5D4F55E8669D74C0261E, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:90>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___spawn;
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_2, NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		NullCheck(L_1);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_1, L_4, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:91>
+		return;
+	}
+}
+// Method Definition Index: 81167
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_Respawn_m0AA44001FD7B81FB75C1868EE47EB2172A3C86C6 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:94>
+		EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF* L_0 = (EventInstance_tB965FE66D8F64AF5ED7084290FED14B1B50B11CF*)(&__this->___respawnSFX);
+		int32_t L_1;
+		L_1 = EventInstance_start_mA66929F498D81CE8EBEF687D9EFEC93BDB4AAEF4(L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:95>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_2 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___spriteColor);
+		L_2->___a = (1.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:96>
+		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_3 = __this->___spriteRenderer;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4 = __this->___spriteColor;
+		NullCheck(L_3);
+		SpriteRenderer_set_color_mB0EEC2845A0347E296C01C831F967731D2804546(L_3, L_4, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:97>
+		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_5 = __this->___rb;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline(NULL);
+		float L_7 = __this->___respawnForce;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_6, L_7, NULL);
+		NullCheck(L_5);
+		Rigidbody2D_AddForce_mDD5CAE0137A42660C2D585B090D7E24496976E1B(L_5, L_8, 1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:98>
+		Movement_t7ED030E814A2C7E091389CFDABC85C6995DD35E7* L_9 = __this->___movement;
+		NullCheck(L_9);
+		L_9->___disableMovement = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:99>
+		return;
+	}
+}
+// Method Definition Index: 81168
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_StartRespawn_mDCA688AC698A0F1C08AEC1AA867DB27A9395FD06 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8 ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:103>
+		bool L_0 = __this->___coroutineInPlay;
+		if (L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:104>
+		RuntimeObject* L_1;
+		L_1 = RespawnQuick_RespawnTimer_mDBF77CEDB1FC1E8532B54961E3C4F1A85542C1EF(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2;
+		L_2 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_1, NULL);
+		__this->___coroutine = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___coroutine), (void*)L_2);
+	}
+
+IL_001a:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:105>
+		return;
+	}
+}
+// Method Definition Index: 81169
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick_CancelRespawn_mCAE11473D8E30B48A7A2722446D673EA341682F2 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8 ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:109>
+		bool L_0 = __this->___coroutineInPlay;
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:110>
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___coroutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:111>
+		__this->___timer = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:112>
+		__this->___coroutineInPlay = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:113>
+		return;
+	}
+}
+// Method Definition Index: 81170
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RespawnQuick__ctor_m403249ACCD0E6896BE2B8C850242DE7F44835F60 (RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:10>
+		__this->___timeToRespawn = (2.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:11>
+		__this->___timeToChangePosition = (0.75f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:12>
+		__this->___respawnDelay = (2.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:13>
+		__this->___respawnForce = (8.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81171
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRespawnTimerU3Ed__21__ctor_mD7A27E0BB2261223A85FF2366EE043284A13CB33 (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81172
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRespawnTimerU3Ed__21_System_IDisposable_Dispose_m2BF756CB5313CB847566359A3FADABC7991A527D (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81173
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRespawnTimerU3Ed__21_MoveNext_mBE4B2314012007ECFFB19449288CD0DEB2DC374E (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_005d;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0017:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:62>
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_4 = V_1;
+		NullCheck(L_4);
+		L_4->___coroutineInPlay = (bool)1;
+	}
+
+IL_0025:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:65>
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_5 = V_1;
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_6 = V_1;
+		NullCheck(L_6);
+		float L_7 = L_6->___timer;
+		float L_8;
+		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		NullCheck(L_5);
+		L_5->___timer = ((float)il2cpp_codegen_add(L_7, L_8));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:66>
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_9 = V_1;
+		NullCheck(L_9);
+		float L_10 = L_9->___timer;
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_11 = V_1;
+		NullCheck(L_11);
+		float L_12 = L_11->___timeToRespawn;
+		if ((!(((float)L_10) >= ((float)L_12))))
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:68>
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_13 = V_1;
+		NullCheck(L_13);
+		RespawnQuick_Die_m813C21980A19B67C7323328E322344B082B0DF00(L_13, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:69>
+		goto IL_0066;
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:72>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_005d:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:63>
+		goto IL_0025;
+	}
+
+IL_0066:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:74>
+		RespawnQuick_tAC7D1BA1710E388420D2C956CEF6605833C41C9E* L_14 = V_1;
+		NullCheck(L_14);
+		L_14->___coroutineInPlay = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Player/RespawnQuick.cs:75>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81174
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRespawnTimerU3Ed__21_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mF53E658F61D216F984CC202D581C3B3AA88D8A51 (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81175
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRespawnTimerU3Ed__21_System_Collections_IEnumerator_Reset_m14815BA524747345407F148C2B11EFD2155B9863 (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CRespawnTimerU3Ed__21_System_Collections_IEnumerator_Reset_m14815BA524747345407F148C2B11EFD2155B9863_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81176
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRespawnTimerU3Ed__21_System_Collections_IEnumerator_get_Current_mB37324AB6657D6E59AFD8C04657390215147EB61 (U3CRespawnTimerU3Ed__21_tE33B833B9E57526466A958B9915EF1D9FF79CD60* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81177
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void adTutorial_Update_m6AC4F5F30E64716A6D263DB0A3B52586561A2E66 (adTutorial_tCAC9E806002FE6A065AF345D69BA7EF4F0540E5A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:10>
+		CameraFollower_t3C313BE9FECD9D85B24B549D4A01181D2818E405* L_0 = __this->___cameraFollower;
+		NullCheck(L_0);
+		bool L_1 = L_0->___olhando;
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:12>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_2 = __this->___tutorial;
+		NullCheck(L_2);
+		L_2->___avancarWS = (bool)1;
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:14>
+		return;
+	}
+}
+// Method Definition Index: 81178
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void adTutorial_OnTriggerEnter2D_m732C57B408F8E91BB658B7F9C9C96211E3D717D7 (adTutorial_tCAC9E806002FE6A065AF345D69BA7EF4F0540E5A* __this, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:18>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = ___0_other;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_0, _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:20>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_2 = __this->___tutorial;
+		NullCheck(L_2);
+		L_2->___avancarAD = (bool)1;
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/adTutorial.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 81179
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void adTutorial__ctor_m81D476325D1F19B77BB05DF6ACCD56BDF9D6D6C8 (adTutorial_tCAC9E806002FE6A065AF345D69BA7EF4F0540E5A* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81180
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_Awake_m6EA2B9F14C5E1E2701B61D4700C849466C33FBFA (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7399EC83D4DC123A764AEF40E4C58916D0C7724D);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:25>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___letrasContainer;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:26>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_2, _stringLiteral7399EC83D4DC123A764AEF40E4C58916D0C7724D, NULL);
+		__this->___letrasContainer = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___letrasContainer), (void*)L_3);
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:28>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___letrasContainer;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:29>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___letrasContainer = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___letrasContainer), (void*)L_6);
+	}
+
+IL_003e:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:31>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___letrasContainer;
+		NullCheck(L_7);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_8;
+		L_8 = Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64(L_7, Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64_RuntimeMethod_var);
+		__this->___letterImages = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___letterImages), (void*)L_8);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:33>
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_9 = __this->___letterImages;
+		NullCheck(L_9);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_10 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_9)->max_length)));
+		__this->___escalasOriginais = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___escalasOriginais), (void*)L_10);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:35>
+		V_0 = 0;
+		goto IL_0088;
+	}
+
+IL_0066:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:37>
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_11 = __this->___escalasOriginais;
+		int32_t L_12 = V_0;
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_13 = __this->___letterImages;
+		int32_t L_14 = V_0;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		NullCheck(L_16);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_17;
+		L_17 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_16, NULL);
+		NullCheck(L_17);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_17, NULL);
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_18);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:35>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_0088:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:35>
+		int32_t L_20 = V_0;
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_21 = __this->___letterImages;
+		NullCheck(L_21);
+		if ((((int32_t)L_20) < ((int32_t)((int32_t)(((RuntimeArray*)L_21)->max_length)))))
+		{
+			goto IL_0066;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:39>
+		return;
+	}
+}
+// Method Definition Index: 81181
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_Start_m0DB7F7FE47459769FF91288ED9C298FA57E4A604 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:43>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___normalColor;
+		changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1(__this, L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 81182
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_OnPointerEnter_m408B039492B0B5B7F48CADB34CF0958984F49994 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:48>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___hoverColor;
+		changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1(__this, L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:49>
+		float L_1 = __this->___tamanhoHover;
+		changeColor_Animar_mB5D124B5F084D08FF6F85392C98870E796471E90(__this, L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:50>
+		return;
+	}
+}
+// Method Definition Index: 81183
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_OnPointerExit_m4E532A924F356382E14DF328EF02B3133EBAB993 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:54>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___normalColor;
+		changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1(__this, L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:55>
+		float L_1 = __this->___tamanhoNormal;
+		changeColor_Animar_mB5D124B5F084D08FF6F85392C98870E796471E90(__this, L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:56>
+		return;
+	}
+}
+// Method Definition Index: 81184
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* V_0 = NULL;
+	int32_t V_1 = 0;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_2 = NULL;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:60>
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_0 = __this->___letterImages;
+		V_0 = L_0;
+		V_1 = 0;
+		goto IL_0023;
+	}
+
+IL_000b:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:60>
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_1 = V_0;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		V_2 = L_4;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:62>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:63>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_7 = V_2;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8 = ___0_color;
+		NullCheck(L_7);
+		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_7, L_8);
+	}
+
+IL_001f:
+	{
+		int32_t L_9 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:60>
+		int32_t L_10 = V_1;
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_11 = V_0;
+		NullCheck(L_11);
+		if ((((int32_t)L_10) < ((int32_t)((int32_t)(((RuntimeArray*)L_11)->max_length)))))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:65>
+		return;
+	}
+}
+// Method Definition Index: 81185
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_RestaurarCor_mAFEBFA25E63DC1C732EB167D6EF037A1A7E19597 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:69>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___normalColor;
+		changeColor_SetLettersColor_m6C0F740B9CF3050A31B5062F7B530F8915522FC1(__this, L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:70>
+		float L_1 = __this->___tamanhoNormal;
+		changeColor_Animar_mB5D124B5F084D08FF6F85392C98870E796471E90(__this, L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 81186
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor_Animar_mB5D124B5F084D08FF6F85392C98870E796471E90 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, float ___0_multiplicador, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:74>
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___animacao;
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:75>
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___animacao;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:77>
+		float L_2 = ___0_multiplicador;
+		RuntimeObject* L_3;
+		L_3 = changeColor_AnimarLetras_m862A9785382D052FE99AFC7436AA6FCDFC461F41(__this, L_2, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
+		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_3, NULL);
+		__this->___animacao = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___animacao), (void*)L_4);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:78>
+		return;
+	}
+}
+// Method Definition Index: 81187
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* changeColor_AnimarLetras_m862A9785382D052FE99AFC7436AA6FCDFC461F41 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, float ___0_multiplicador, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* L_0 = (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333*)il2cpp_codegen_object_new(U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333_il2cpp_TypeInfo_var);
+		U3CAnimarLetrasU3Ed__16__ctor_mA574E6A68D25109CCAF9D87BE25BD5D3A5F08EDE(L_0, 0, NULL);
+		U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* L_2 = L_1;
+		float L_3 = ___0_multiplicador;
+		NullCheck(L_2);
+		L_2->___multiplicador = L_3;
+		return L_2;
+	}
+}
+// Method Definition Index: 81188
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void changeColor__ctor_m31295285FCA0F687164DFB8BB421447E044BD1A9 (changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:11>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___normalColor = L_0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:12>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1;
+		L_1 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		__this->___hoverColor = L_1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:15>
+		__this->___tamanhoNormal = (1.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:16>
+		__this->___tamanhoHover = (1.07500005f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:17>
+		__this->___velocidade = (12.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81189
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarLetrasU3Ed__16__ctor_mA574E6A68D25109CCAF9D87BE25BD5D3A5F08EDE (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81190
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarLetrasU3Ed__16_System_IDisposable_Dispose_m9D574B0C7CB1227AC72C36BD0F8D66000A55ADA1 (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81191
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CAnimarLetrasU3Ed__16_MoveNext_m045252D7088097F58DF719176C32E08F49DCEB90 (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_010a;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:82>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_4 = V_1;
+		NullCheck(L_4);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_5 = L_4->___letterImages;
+		NullCheck(L_5);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_6 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_5)->max_length)));
+		__this->___U3CdestinosU3E5__2 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdestinosU3E5__2), (void*)L_6);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:84>
+		V_2 = 0;
+		goto IL_005f;
+	}
+
+IL_0038:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:86>
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_7 = __this->___U3CdestinosU3E5__2;
+		int32_t L_8 = V_2;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_9 = V_1;
+		NullCheck(L_9);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_10 = L_9->___escalasOriginais;
+		int32_t L_11 = V_2;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		float L_14 = __this->___multiplicador;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_13, L_14, NULL);
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_15);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:84>
+		int32_t L_16 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_005f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:84>
+		int32_t L_17 = V_2;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_18 = V_1;
+		NullCheck(L_18);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_19 = L_18->___letterImages;
+		NullCheck(L_19);
+		if ((((int32_t)L_17) < ((int32_t)((int32_t)(((RuntimeArray*)L_19)->max_length)))))
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:89>
+		__this->___U3CterminouU3E5__3 = (bool)0;
+		goto IL_0111;
+	}
+
+IL_0076:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:93>
+		__this->___U3CterminouU3E5__3 = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:95>
+		V_3 = 0;
+		goto IL_00ef;
+	}
+
+IL_0081:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:97>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_20 = V_1;
+		NullCheck(L_20);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_21 = L_20->___letterImages;
+		int32_t L_22 = V_3;
+		NullCheck(L_21);
+		int32_t L_23 = L_22;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_24 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_25;
+		L_25 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_24, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_25)
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:99>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_26 = V_1;
+		NullCheck(L_26);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_27 = L_26->___letterImages;
+		int32_t L_28 = V_3;
+		NullCheck(L_27);
+		int32_t L_29 = L_28;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
+		NullCheck(L_30);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31;
+		L_31 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_30, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:101>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:102>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:103>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:104>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:105>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_32 = L_31;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33 = L_32;
+		NullCheck(L_33);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_33, NULL);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_35 = __this->___U3CdestinosU3E5__2;
+		int32_t L_36 = V_3;
+		NullCheck(L_35);
+		int32_t L_37 = L_36;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		float L_39;
+		L_39 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_40 = V_1;
+		NullCheck(L_40);
+		float L_41 = L_40->___velocidade;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42;
+		L_42 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_34, L_38, ((float)il2cpp_codegen_multiply(L_39, L_41)), NULL);
+		NullCheck(L_33);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_33, L_42, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:107>
+		NullCheck(L_32);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_32, NULL);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_44 = __this->___U3CdestinosU3E5__2;
+		int32_t L_45 = V_3;
+		NullCheck(L_44);
+		int32_t L_46 = L_45;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
+		float L_48;
+		L_48 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_43, L_47, NULL);
+		if ((!(((float)L_48) > ((float)(0.00100000005f)))))
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:108>
+		__this->___U3CterminouU3E5__3 = (bool)0;
+	}
+
+IL_00eb:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:95>
+		int32_t L_49 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+	}
+
+IL_00ef:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:95>
+		int32_t L_50 = V_3;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_51 = V_1;
+		NullCheck(L_51);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_52 = L_51->___letterImages;
+		NullCheck(L_52);
+		if ((((int32_t)L_50) < ((int32_t)((int32_t)(((RuntimeArray*)L_52)->max_length)))))
+		{
+			goto IL_0081;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:111>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_010a:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0111:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:91>
+		bool L_53 = __this->___U3CterminouU3E5__3;
+		if (!L_53)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:114>
+		V_4 = 0;
+		goto IL_0158;
+	}
+
+IL_0121:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:116>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_54 = V_1;
+		NullCheck(L_54);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_55 = L_54->___letterImages;
+		int32_t L_56 = V_4;
+		NullCheck(L_55);
+		int32_t L_57 = L_56;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_58 = (L_55)->GetAt(static_cast<il2cpp_array_size_t>(L_57));
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_59;
+		L_59 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_58, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_59)
+		{
+			goto IL_0152;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:117>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_60 = V_1;
+		NullCheck(L_60);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_61 = L_60->___letterImages;
+		int32_t L_62 = V_4;
+		NullCheck(L_61);
+		int32_t L_63 = L_62;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_64 = (L_61)->GetAt(static_cast<il2cpp_array_size_t>(L_63));
+		NullCheck(L_64);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_65;
+		L_65 = Graphic_get_rectTransform_mF4752E8934267D630810E84CE02CDFB81EB1FD6D(L_64, NULL);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_66 = __this->___U3CdestinosU3E5__2;
+		int32_t L_67 = V_4;
+		NullCheck(L_66);
+		int32_t L_68 = L_67;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69 = (L_66)->GetAt(static_cast<il2cpp_array_size_t>(L_68));
+		NullCheck(L_65);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_65, L_69, NULL);
+	}
+
+IL_0152:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:114>
+		int32_t L_70 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_70, 1));
+	}
+
+IL_0158:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:114>
+		int32_t L_71 = V_4;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_72 = V_1;
+		NullCheck(L_72);
+		ImageU5BU5D_t8869694C217655DA7B1315DC02C80F1308B78B78* L_73 = L_72->___letterImages;
+		NullCheck(L_73);
+		if ((((int32_t)L_71) < ((int32_t)((int32_t)(((RuntimeArray*)L_73)->max_length)))))
+		{
+			goto IL_0121;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/changeColor.cs:119>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81192
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CAnimarLetrasU3Ed__16_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m783686F8A91B854E2594B02208F3A640F5E3D417 (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81193
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarLetrasU3Ed__16_System_Collections_IEnumerator_Reset_mE31490053EEDE6F40562B00087FF6689A2C057D9 (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CAnimarLetrasU3Ed__16_System_Collections_IEnumerator_Reset_mE31490053EEDE6F40562B00087FF6689A2C057D9_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81194
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CAnimarLetrasU3Ed__16_System_Collections_IEnumerator_get_Current_m051803DC354F7F84E818BBD23D49D0BF56562265 (U3CAnimarLetrasU3Ed__16_t4D173305932855B1A801EAF798C68723FD1B7333* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81195
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_Update_m84BCBA0E2E5BE09AAEAC117C9CDCD361A32D03F2 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:30>
+		GuideArrow_SetActualTarget_m9076156F91A9C78CFE42E923D290E7D9DF1E22B0(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:31>
+		GuideArrow_SetPosition_mDB789D8EB9B11D7FFA55F2CC2B01F392A05D6E23(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:32>
+		GuideArrow_VerifyPos_m4C3A93C4C5EBA9045C112C343B4BC71F897AE3A5(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 81196
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_FixedUpdate_m20C26B562C878EED496E9536F8E3CEC4CE6F0657 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:37>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___actualTarget;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:39>
+		GuideArrow_Rotate_m34A89A3E6A09F5AE88EC6F98AEA068B92DC075CC(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:40>
+		GuideArrow_Move_mB5ADF16BC2B9AFF2FCBC346F1C9516EEE13ECB82(__this, NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 81197
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_SetActualTarget_m9076156F91A9C78CFE42E923D290E7D9DF1E22B0 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_mCBBD283BB42C56D73B7C4194020EC95292B36129_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_m01FCD3FC513065087F7E312BC9DE2D1C3FF655E5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:46>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_0 = __this->___targets;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline(L_0, List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_RuntimeMethod_var);
+		if ((((int32_t)L_1) <= ((int32_t)0)))
+		{
+			goto IL_00af;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:48>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___actualTarget;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:50>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_4 = __this->___targets;
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA(L_4, 0, List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA_RuntimeMethod_var);
+		__this->___actualTarget = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___actualTarget), (void*)L_5);
+		return;
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:54>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_6 = __this->___targets;
+		NullCheck(L_6);
+		Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D L_7;
+		L_7 = List_1_GetEnumerator_m01FCD3FC513065087F7E312BC9DE2D1C3FF655E5(L_6, List_1_GetEnumerator_m01FCD3FC513065087F7E312BC9DE2D1C3FF655E5_RuntimeMethod_var);
+		V_0 = L_7;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00a1:
+			{
+				Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5((&V_0), Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0096_1;
+			}
+
+IL_0040_1:
+			{
+				//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:54>
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+				L_8 = Enumerator_get_Current_mCBBD283BB42C56D73B7C4194020EC95292B36129_inline((&V_0), Enumerator_get_Current_mCBBD283BB42C56D73B7C4194020EC95292B36129_RuntimeMethod_var);
+				V_1 = L_8;
+				//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:56>
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = V_1;
+				NullCheck(L_9);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+				L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11;
+				L_11 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_10, NULL);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___player;
+				NullCheck(L_12);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+				L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+				L_14 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_13, NULL);
+				float L_15;
+				L_15 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_11, L_14, NULL);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___actualTarget;
+				NullCheck(L_16);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+				L_17 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_16, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+				L_18 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_17, NULL);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = __this->___player;
+				NullCheck(L_19);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+				L_20 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_19, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21;
+				L_21 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_20, NULL);
+				float L_22;
+				L_22 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_18, L_21, NULL);
+				if ((!(((float)L_15) < ((float)L_22))))
+				{
+					goto IL_0096_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:58>
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = V_1;
+				__this->___actualTarget = L_23;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___actualTarget), (void*)L_23);
+			}
+
+IL_0096_1:
+			{
+				//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:54>
+				bool L_24;
+				L_24 = Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87((&V_0), Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87_RuntimeMethod_var);
+				if (L_24)
+				{
+					goto IL_0040_1;
+				}
+			}
+			{
+				goto IL_00b5;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00af:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:65>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(__this, NULL);
+	}
+
+IL_00b5:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:67>
+		return;
+	}
+}
+// Method Definition Index: 81198
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_VerifyPos_m4C3A93C4C5EBA9045C112C343B4BC71F897AE3A5 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:71>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___actualTarget;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		L_2 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_1, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___player;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
+		L_5 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_4, NULL);
+		float L_6;
+		L_6 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_2, L_5, NULL);
+		float L_7 = __this->___playerDist;
+		__this->___isAbove = (bool)((((int32_t)((!(((float)L_6) <= ((float)((float)il2cpp_codegen_multiply(L_7, (2.0f))))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:72>
+		return;
+	}
+}
+// Method Definition Index: 81199
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_SetPosition_mDB789D8EB9B11D7FFA55F2CC2B01F392A05D6E23 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:76>
+		bool L_0 = __this->___isAbove;
+		if (L_0)
+		{
+			goto IL_0059;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:78>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___actualTarget;
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___player;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_2, L_4, NULL);
+		V_1 = L_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_1), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
+		L_7 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_6, NULL);
+		V_0 = L_7;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:79>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___player;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
+		L_10 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_9, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = V_0;
+		float L_12 = __this->___playerDist;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13;
+		L_13 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_11, L_12, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		L_14 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_10, L_13, NULL);
+		__this->___pos = L_14;
+		return;
+	}
+
+IL_0059:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:81>
+		bool L_15 = __this->___isAbove;
+		if (!L_15)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:83>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___actualTarget;
+		NullCheck(L_16);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_16, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+		L_18 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_17, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline(NULL);
+		float L_20;
+		L_20 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_21 = __this->___oscilationSpeed;
+		float L_22;
+		L_22 = sinf(((float)il2cpp_codegen_multiply(L_20, L_21)));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23;
+		L_23 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_19, L_22, NULL);
+		float L_24 = __this->___oscilationValue;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_25;
+		L_25 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_23, L_24, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26;
+		L_26 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_18, L_25, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_27;
+		L_27 = Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline(NULL);
+		float L_28 = __this->___offset;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29;
+		L_29 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_27, L_28, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30;
+		L_30 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_26, L_29, NULL);
+		__this->___pos = L_30;
+	}
+
+IL_00b7:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:85>
+		return;
+	}
+}
+// Method Definition Index: 81200
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_Move_mB5ADF16BC2B9AFF2FCBC346F1C9516EEE13ECB82 (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	float G_B2_0 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B2_1;
+	memset((&G_B2_1), 0, sizeof(G_B2_1));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B2_2;
+	memset((&G_B2_2), 0, sizeof(G_B2_2));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B2_3 = NULL;
+	float G_B1_0 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B1_1;
+	memset((&G_B1_1), 0, sizeof(G_B1_1));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B1_2;
+	memset((&G_B1_2), 0, sizeof(G_B1_2));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B1_3 = NULL;
+	int32_t G_B3_0 = 0;
+	float G_B3_1 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B3_2;
+	memset((&G_B3_2), 0, sizeof(G_B3_2));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B3_3;
+	memset((&G_B3_3), 0, sizeof(G_B3_3));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B3_4 = NULL;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:89>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_2, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = __this->___pos;
+		float L_5 = __this->___moveSpeed;
+		bool L_6 = __this->___isAbove;
+		if (L_6)
+		{
+			G_B2_0 = L_5;
+			G_B2_1 = L_4;
+			G_B2_2 = L_3;
+			G_B2_3 = L_0;
+			goto IL_002d;
+		}
+		G_B1_0 = L_5;
+		G_B1_1 = L_4;
+		G_B1_2 = L_3;
+		G_B1_3 = L_0;
+	}
+	{
+		G_B3_0 = 3;
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		G_B3_3 = G_B1_2;
+		G_B3_4 = G_B1_3;
+		goto IL_002e;
+	}
+
+IL_002d:
+	{
+		G_B3_0 = 1;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+		G_B3_3 = G_B2_2;
+		G_B3_4 = G_B2_3;
+	}
+
+IL_002e:
+	{
+		float L_7;
+		L_7 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = Vector2_MoveTowards_m138E823B0F25EF10A2261E57C5706232E8EA9A9A_inline(G_B3_3, G_B3_2, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(G_B3_1, ((float)G_B3_0))), L_7)), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_8, NULL);
+		NullCheck(G_B3_4);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(G_B3_4, L_9, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:90>
+		return;
+	}
+}
+// Method Definition Index: 81201
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_Rotate_m34A89A3E6A09F5AE88EC6F98AEA068B92DC075CC (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:94>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___actualTarget;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_1, L_3, NULL);
+		V_2 = L_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_2), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_5, NULL);
+		V_0 = L_6;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:95>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
+		float L_8 = L_7.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
+		float L_10 = L_9.___y;
+		float L_11;
+		L_11 = atan2f(L_8, L_10);
+		V_1 = ((float)il2cpp_codegen_multiply(L_11, (57.2957802f)));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:96>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		float L_13 = V_1;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14;
+		L_14 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline((0.0f), (0.0f), ((-L_13)), NULL);
+		NullCheck(L_12);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_12, L_14, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:97>
+		return;
+	}
+}
+// Method Definition Index: 81202
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_DeleteTarget_mFFE38E00BA56C5FC7D66497B374128B02578F4BC (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tt, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_m2ED407EE04C433B314B858BDB193D055A0D33795_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Remove_mECB7FF3D5F371E6281E23CE94667A539695B1995_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:101>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_0 = __this->___targets;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_tt;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = List_1_Contains_m2ED407EE04C433B314B858BDB193D055A0D33795(L_0, L_1, List_1_Contains_m2ED407EE04C433B314B858BDB193D055A0D33795_RuntimeMethod_var);
+		if (!L_2)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:103>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_3 = __this->___targets;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_tt;
+		NullCheck(L_3);
+		bool L_5;
+		L_5 = List_1_Remove_mECB7FF3D5F371E6281E23CE94667A539695B1995(L_3, L_4, List_1_Remove_mECB7FF3D5F371E6281E23CE94667A539695B1995_RuntimeMethod_var);
+	}
+
+IL_001b:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:105>
+		__this->___actualTarget = (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___actualTarget), (void*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:106>
+		return;
+	}
+}
+// Method Definition Index: 81203
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow_AddTarget_m1F10C6BF85452D9108CCAA824A1A37DD8DABC10E (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tt, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:110>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_0 = __this->___targets;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_tt;
+		NullCheck(L_0);
+		List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_inline(L_0, L_1, List_1_Add_m36829EC89855C8C23CEDA8C5F5B12B76ADFE2248_RuntimeMethod_var);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/GuideArrow.cs:111>
+		return;
+	}
+}
+// Method Definition Index: 81204
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GuideArrow__ctor_mFCDB5D522240A98AE2E4079C5ADA38F74AE4538F (GuideArrow_t28D56E351F95FB81B04A08B3D3FC45EE6308AB19* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81205
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_Start_mC49986718939F87924A1391044721CAC6E28919D (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:19>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0;
+		L_0 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:21>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_2 = __this->___sfxSlider;
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_3;
+		L_3 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_3);
+		float L_4;
+		L_4 = AudioManager_GetSFXVolume_mA822673F53D59978D09A10425ACCDDE65DD1E35D(L_3, NULL);
+		NullCheck(L_2);
+		VirtualActionInvoker1< float >::Invoke(48, L_2, L_4);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:22>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_5 = __this->___musicSlider;
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_6;
+		L_6 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_6);
+		float L_7;
+		L_7 = AudioManager_GetMusicVolume_m74B839E592686A41AE7AC4C95E35DBAE5CC3384C(L_6, NULL);
+		NullCheck(L_5);
+		VirtualActionInvoker1< float >::Invoke(48, L_5, L_7);
+	}
+
+IL_0037:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 81206
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_takeScene_m66BC2FB5FCDE9034A2C435D23BC7483CA570D9C1 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:28>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		String_t* L_1;
+		L_1 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_0), NULL);
+		__this->___lastScene = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastScene), (void*)L_1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:29>
+		String_t* L_2 = __this->___lastScene;
+		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687, L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:30>
+		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 81207
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_LoadMenu_mB7BF7A1404B8163211F147B53A07EFDCBC3C86DE (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral000E6F488C4BFBAD929A9ED558662797D830E719);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:35>
+		Menu_takeScene_m66BC2FB5FCDE9034A2C435D23BC7483CA570D9C1(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:36>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:37>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(_stringLiteral000E6F488C4BFBAD929A9ED558662797D830E719, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 81208
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_analyse_m2D2EDD69BBF9D834E6B2E041E0AB125F5FAD6AA0 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:41>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_0 = __this->___tutorial;
+		NullCheck(L_0);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = L_0->___view;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_1, NULL);
+		if (L_2)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_3 = __this->___tutorial;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = L_3->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_6 = __this->___tutorial;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = L_6->___jump;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+	}
+
+IL_0035:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 81209
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_pausar_mC4B0A3F4E6ECC629AA6B32D4681C5BE728A31660 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:47>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0 = __this->___botao;
+		NullCheck(L_0);
+		int32_t L_1 = 0;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:48>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_3 = __this->___botao;
+		NullCheck(L_3);
+		int32_t L_4 = 1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:49>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_6 = __this->___botao;
+		NullCheck(L_6);
+		int32_t L_7 = 2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		NullCheck(L_8);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:50>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:51>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = __this->___ativadores;
+		NullCheck(L_9);
+		int32_t L_10 = 0;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_11);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:52>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_12 = __this->___ativadores;
+		NullCheck(L_12);
+		int32_t L_13 = 1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		NullCheck(L_14);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:53>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_15 = __this->___ativadores;
+		NullCheck(L_15);
+		int32_t L_16 = 2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		NullCheck(L_17);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_17, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:55>
+		return;
+	}
+}
+// Method Definition Index: 81210
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_opcoes_m618671487FBFE8E1626EAD8FC6CC234A1734BADA (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:60>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0 = __this->___botao;
+		NullCheck(L_0);
+		int32_t L_1 = 3;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 81211
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_closeOpt_mD93702A61183F552FA607012E9B59968083CA44F (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:64>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0 = __this->___botao;
+		NullCheck(L_0);
+		int32_t L_1 = 3;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:65>
+		return;
+	}
+}
+// Method Definition Index: 81212
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_fechar_mD128BC3C9124FCDA2EC8BE187A1FF378E32DD0DF (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:69>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0 = __this->___botao;
+		NullCheck(L_0);
+		int32_t L_1 = 0;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:70>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_3 = __this->___botao;
+		NullCheck(L_3);
+		int32_t L_4 = 1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:71>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_6 = __this->___botao;
+		NullCheck(L_6);
+		int32_t L_7 = 2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		NullCheck(L_8);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:72>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:73>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = __this->___ativadores;
+		NullCheck(L_9);
+		int32_t L_10 = 0;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_11);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:74>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_12 = __this->___ativadores;
+		NullCheck(L_12);
+		int32_t L_13 = 1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		NullCheck(L_14);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:75>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_15 = __this->___ativadores;
+		NullCheck(L_15);
+		int32_t L_16 = 2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		NullCheck(L_17);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_17, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:77>
+		return;
+	}
+}
+// Method Definition Index: 81213
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_restart_mE2EBE8D5E7132A0F25AB2307647771C635471397 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:82>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		String_t* L_1;
+		L_1 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_0), NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:83>
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:84>
+		Menu_fechar_mD128BC3C9124FCDA2EC8BE187A1FF378E32DD0DF(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:85>
+		Menu_closeOpt_mD93702A61183F552FA607012E9B59968083CA44F(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:86>
+		return;
+	}
+}
+// Method Definition Index: 81214
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_ChangeSfxVolume_m6C600A2477548C8CB8FE0676615B4AC35F3BFC9A (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, float ___0_sliderValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:90>
+		float L_0 = ___0_sliderValue;
+		float L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.single_class, &L_1);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:91>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_3;
+		L_3 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:92>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_5;
+		L_5 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		float L_6 = ___0_sliderValue;
+		NullCheck(L_5);
+		AudioManager_SetSFXVolume_m09240358997290D89E7B69A7A18D15B07CB92F3A(L_5, L_6, NULL);
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:94>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:95>
+		return;
+	}
+}
+// Method Definition Index: 81215
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_ChangeMusicVolume_m0949DD339DD9885F05A3A582380F1B1B44846E81 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, float ___0_sliderValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:99>
+		float L_0 = ___0_sliderValue;
+		float L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.single_class, &L_1);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:100>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_3;
+		L_3 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:101>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_5;
+		L_5 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		float L_6 = ___0_sliderValue;
+		NullCheck(L_5);
+		AudioManager_SetMusicVolume_m910F6090BDA7F3DFEF8C8534246D5CE21F91A005(L_5, L_6, NULL);
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:103>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/menu.cs:104>
+		return;
+	}
+}
+// Method Definition Index: 81216
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu__ctor_mBEF2B96BC9E3D64E020EBE40FEF9CF25E6C3ED00 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81217
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_Start_m177D7898C294341DB91EA59D6341F5C24159628F (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC7DB27B18C7041D9392EA06384420490D7253D1C);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:20>
+		int32_t L_0;
+		L_0 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteralC7DB27B18C7041D9392EA06384420490D7253D1C, 0, NULL);
+		__this->___jogoIniciado = (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:22>
+		bool L_1 = __this->___jogoIniciado;
+		if (!L_1)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:24>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_2 = __this->___but;
+		V_0 = L_2;
+		V_1 = 0;
+		goto IL_0034;
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:24>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_3 = V_0;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:25>
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)0, NULL);
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0034:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:24>
+		int32_t L_8 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = V_0;
+		NullCheck(L_9);
+		if ((((int32_t)L_8) < ((int32_t)((int32_t)(((RuntimeArray*)L_9)->max_length)))))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:27>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_10 = __this->___started;
+		V_0 = L_10;
+		V_1 = 0;
+		goto IL_0052;
+	}
+
+IL_0045:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:27>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_11 = V_0;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:28>
+		NullCheck(L_14);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)1, NULL);
+		int32_t L_15 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+	}
+
+IL_0052:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:27>
+		int32_t L_16 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_17 = V_0;
+		NullCheck(L_17);
+		if ((((int32_t)L_16) < ((int32_t)((int32_t)(((RuntimeArray*)L_17)->max_length)))))
+		{
+			goto IL_0045;
+		}
+	}
+
+IL_0058:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:31>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_18;
+		L_18 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_19;
+		L_19 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_18, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_19)
+		{
+			goto IL_008f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:33>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_20 = __this->___sfxSlider;
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_21;
+		L_21 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_21);
+		float L_22;
+		L_22 = AudioManager_GetSFXVolume_mA822673F53D59978D09A10425ACCDDE65DD1E35D(L_21, NULL);
+		NullCheck(L_20);
+		VirtualActionInvoker1< float >::Invoke(48, L_20, L_22);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:34>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_23 = __this->___musicSlider;
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_24;
+		L_24 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		NullCheck(L_24);
+		float L_25;
+		L_25 = AudioManager_GetMusicVolume_m74B839E592686A41AE7AC4C95E35DBAE5CC3384C(L_24, NULL);
+		NullCheck(L_23);
+		VirtualActionInvoker1< float >::Invoke(48, L_23, L_25);
+	}
+
+IL_008f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 81218
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_play_m038CDD49A0E5129434FA6DE6157BAC42C98E69ED (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC7DB27B18C7041D9392EA06384420490D7253D1C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF5AAD6AE872C4B5D904529E7D4B9CB482DCCF98E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:40>
+		PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30(_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:41>
+		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(_stringLiteralC7DB27B18C7041D9392EA06384420490D7253D1C, 1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:42>
+		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:44>
+		__this->___jogoIniciado = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:45>
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
+		L_0 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___startTime = L_0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:47>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(_stringLiteralF5AAD6AE872C4B5D904529E7D4B9CB482DCCF98E, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:48>
+		return;
+	}
+}
+// Method Definition Index: 81219
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_Continue_mE4BA44F7C22D5C21BAC1B0805834B5B8D1FF9006 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF5AAD6AE872C4B5D904529E7D4B9CB482DCCF98E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:52>
+		String_t* L_0;
+		L_0 = PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2(_stringLiteralBCD494BC246D4DD49A080E842AF9E9EB1D2E5687, _stringLiteralF5AAD6AE872C4B5D904529E7D4B9CB482DCCF98E, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:53>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:54>
+		return;
+	}
+}
+// Method Definition Index: 81220
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_Credits_mE1133B38C74CB8DD1C428F67FC3880E2D132BFD6 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:58>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___credits;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 81221
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_configs_m2AF73F170A8E2E1E3EDDA42311CDD180B160C0CA (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:63>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___opcoes;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:64>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = __this->___but;
+		NullCheck(L_1);
+		int32_t L_2 = 0;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:65>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_4 = __this->___but;
+		NullCheck(L_4);
+		int32_t L_5 = 1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:66>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_7 = __this->___but;
+		NullCheck(L_7);
+		int32_t L_8 = 2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		NullCheck(L_9);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:67>
+		return;
+	}
+}
+// Method Definition Index: 81222
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_close_mA365FBCE22FB2E5932894E3DACD838947AB27285 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_0 = NULL;
+	int32_t V_1 = 0;
+	changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329* V_2 = NULL;
+	changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* V_3 = NULL;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:71>
+		bool L_0 = __this->___jogoIniciado;
+		if (!L_0)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:73>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = __this->___but;
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0020;
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:73>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:74>
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+		int32_t L_6 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+	}
+
+IL_0020:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:73>
+		int32_t L_7 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_8 = V_0;
+		NullCheck(L_8);
+		if ((((int32_t)L_7) < ((int32_t)((int32_t)(((RuntimeArray*)L_8)->max_length)))))
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:76>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = __this->___started;
+		V_0 = L_9;
+		V_1 = 0;
+		goto IL_003e;
+	}
+
+IL_0031:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:76>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_10 = V_0;
+		int32_t L_11 = V_1;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:77>
+		NullCheck(L_13);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_13, (bool)1, NULL);
+		int32_t L_14 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+	}
+
+IL_003e:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:76>
+		int32_t L_15 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_16 = V_0;
+		NullCheck(L_16);
+		if ((((int32_t)L_15) < ((int32_t)((int32_t)(((RuntimeArray*)L_16)->max_length)))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		goto IL_0064;
+	}
+
+IL_0046:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:81>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_17 = __this->___but;
+		V_0 = L_17;
+		V_1 = 0;
+		goto IL_005e;
+	}
+
+IL_0051:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:81>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_18 = V_0;
+		int32_t L_19 = V_1;
+		NullCheck(L_18);
+		int32_t L_20 = L_19;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:82>
+		NullCheck(L_21);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_21, (bool)1, NULL);
+		int32_t L_22 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+	}
+
+IL_005e:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:81>
+		int32_t L_23 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_24 = V_0;
+		NullCheck(L_24);
+		if ((((int32_t)L_23) < ((int32_t)((int32_t)(((RuntimeArray*)L_24)->max_length)))))
+		{
+			goto IL_0051;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:85>
+		changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329* L_25 = __this->___coresBotoes;
+		V_2 = L_25;
+		V_1 = 0;
+		goto IL_0086;
+	}
+
+IL_006f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:85>
+		changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329* L_26 = V_2;
+		int32_t L_27 = V_1;
+		NullCheck(L_26);
+		int32_t L_28 = L_27;
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_29 = (L_26)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		V_3 = L_29;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:87>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_30 = V_3;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_31;
+		L_31 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_30, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_31)
+		{
+			goto IL_0082;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:88>
+		changeColor_tD0F3C37D18D9ACF6C09D5A84FAB68A1AF7B4D81B* L_32 = V_3;
+		NullCheck(L_32);
+		changeColor_RestaurarCor_mAFEBFA25E63DC1C732EB167D6EF037A1A7E19597(L_32, NULL);
+	}
+
+IL_0082:
+	{
+		int32_t L_33 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_33, 1));
+	}
+
+IL_0086:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:85>
+		int32_t L_34 = V_1;
+		changeColorU5BU5D_t88C7ED25645EE8FC35496998607E8AC5735FB329* L_35 = V_2;
+		NullCheck(L_35);
+		if ((((int32_t)L_34) < ((int32_t)((int32_t)(((RuntimeArray*)L_35)->max_length)))))
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:91>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_36 = __this->___opcoes;
+		NullCheck(L_36);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_36, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:92>
+		return;
+	}
+}
+// Method Definition Index: 81223
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_leave_m9CF901B464640F34B835D9F139E626822FCD8AE8 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:99>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_Quit_mE304382DB9A6455C2A474C8F364C7387F37E9281(NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:101>
+		return;
+	}
+}
+// Method Definition Index: 81224
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_ChangeSfxVolume_mBC625300B1089D505634B818385244FA688FA557 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, float ___0_sliderValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:105>
+		float L_0 = ___0_sliderValue;
+		float L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.single_class, &L_1);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:106>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_3;
+		L_3 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:107>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_5;
+		L_5 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		float L_6 = ___0_sliderValue;
+		NullCheck(L_5);
+		AudioManager_SetSFXVolume_m09240358997290D89E7B69A7A18D15B07CB92F3A(L_5, L_6, NULL);
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:109>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:110>
+		return;
+	}
+}
+// Method Definition Index: 81225
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_ChangeMusicVolume_mBD6F2FD53FF21ABCBEF1B6755E0451D87F398514 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, float ___0_sliderValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:114>
+		float L_0 = ___0_sliderValue;
+		float L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.single_class, &L_1);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:115>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_3;
+		L_3 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:116>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_5;
+		L_5 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
+		float L_6 = ___0_sliderValue;
+		NullCheck(L_5);
+		AudioManager_SetMusicVolume_m910F6090BDA7F3DFEF8C8534246D5CE21F91A005(L_5, L_6, NULL);
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:118>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral9C02FE0A855D87AF38F1D6248D4EA7B3CB1CA542, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:119>
+		return;
+	}
+}
+// Method Definition Index: 81226
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_EasyMode_mC57B6D938C245E42F2888B1985384118D630167F (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, bool ___0_state, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:123>
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_0 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:124>
+		bool L_1 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		bool L_2 = L_1;
+		RuntimeObject* L_3 = Box(il2cpp_defaults.boolean_class, &L_2);
+		MonoBehaviour_print_m9E6FF71C673B651F35DD418C293CFC50C46803B6(L_3, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:125>
+		return;
+	}
+}
+// Method Definition Index: 81227
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu_SpeedrunMode_m559063DA8F4CBA52AE14F2A92F5DF5000C6AD2A9 (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, bool ___0_state, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:129>
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_0 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___speedrunMode;
+		((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___speedrunMode = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/startMenu.cs:130>
+		return;
+	}
+}
+// Method Definition Index: 81228
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void startMenu__ctor_mC3959CA594F29BFC6D13FE5A98E84D3B5D5B9DCB (startMenu_tD5E4332C1091B147DCE08B502F09E0061683FAE8* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81229
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TooltipManager_SpawnTooltip_mF29D197F5D74C6DB125114B87E1C9BB37E3B19E5 (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, String_t* ___0_tooltipText, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____631DD2A447570DAED0FB71936AA88BF84C797C036F13ED17901D2B0482D9884D_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6F5DC295F8AA395185E978B7D6DE85F3427EDEA0);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:18>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___tooltipTransform;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = __this->___startPos;
+		NullCheck(L_0);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_0, L_1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:19>
+		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_2 = __this->___tooltip;
+		String_t* L_3 = ___0_tooltipText;
+		NullCheck(L_2);
+		VirtualActionInvoker1< String_t* >::Invoke(66, L_2, L_3);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:21>
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_4 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)3);
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_5 = L_4;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_6 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____631DD2A447570DAED0FB71936AA88BF84C797C036F13ED17901D2B0482D9884D_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_5, L_6, NULL);
+		V_0 = L_5;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:22>
+		String_t* L_7 = ___0_tooltipText;
+		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_8 = V_0;
+		NullCheck(L_7);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9;
+		L_9 = String_Split_m6811F7CF4DE7C68019D76E9DC6D17B2293BA8B12(L_7, L_8, 1, NULL);
+		NullCheck(L_9);
+		V_1 = ((int32_t)(((RuntimeArray*)L_9)->max_length));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:23>
+		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:24>
+		MonoBehaviour_CancelInvoke_m177BCBDFCEA3E09C02E3E444BF4FBA648FAE3CFA(__this, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:25>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = __this->___tooltipTransform;
+		NullCheck(L_10);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11;
+		L_11 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_10, NULL);
+		float L_12 = L_11.___x;
+		float L_13 = __this->___targetYPos;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_14), L_12, L_13, NULL);
+		float L_15 = __this->___timeToAppear;
+		RuntimeObject* L_16;
+		L_16 = TooltipManager_PositionSelf_m421484E9F379DE4A35F802EA7DF08BBBDD91DEDB(__this, L_14, L_15, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_17;
+		L_17 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_16, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:26>
+		float L_18 = __this->___durationPerWord;
+		int32_t L_19 = V_1;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral6F5DC295F8AA395185E978B7D6DE85F3427EDEA0, ((float)il2cpp_codegen_add((5.0f), ((float)il2cpp_codegen_multiply(L_18, ((float)L_19))))), NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 81230
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TooltipManager_GoBack_m76734507F64728CF0277096B7AEC22273072A817 (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9EDF371000C2C229538ABF863A9A2E835A4BD733);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:31>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___startPos;
+		float L_1 = __this->___timeToGoBack;
+		RuntimeObject* L_2;
+		L_2 = TooltipManager_PositionSelf_m421484E9F379DE4A35F802EA7DF08BBBDD91DEDB(__this, L_0, L_1, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3;
+		L_3 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_2, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:32>
+		float L_4 = __this->___timeToGoBack;
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral9EDF371000C2C229538ABF863A9A2E835A4BD733, L_4, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 81231
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TooltipManager_ClearText_m43C6C59C3F4D19D7C15CF9484152350AC464B7A1 (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:37>
+		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_0 = __this->___tooltip;
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(66, L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 81232
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TooltipManager_Start_mCE53EF25DCD0EE980D30996E46C88545C757BAE6 (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:42>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___tooltipTransform;
+		NullCheck(L_0);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_0, NULL);
+		__this->___startPos = L_1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:43>
+		return;
+	}
+}
+// Method Definition Index: 81233
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TooltipManager_PositionSelf_m421484E9F379DE4A35F802EA7DF08BBBDD91DEDB (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_target, float ___1_targetTime, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* L_0 = (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9*)il2cpp_codegen_object_new(U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9_il2cpp_TypeInfo_var);
+		U3CPositionSelfU3Ed__11__ctor_m94791D9C0D867F204F720BBB535E962B58A7E75C(L_0, 0, NULL);
+		U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* L_2 = L_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_target;
+		NullCheck(L_2);
+		L_2->___target = L_3;
+		U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* L_4 = L_2;
+		float L_5 = ___1_targetTime;
+		NullCheck(L_4);
+		L_4->___targetTime = L_5;
+		return L_4;
+	}
+}
+// Method Definition Index: 81234
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TooltipManager__ctor_m7C3A330C4FE1D100B24F967C18AA08777CC724DE (TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:7>
+		__this->___targetYPos = (-112.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:8>
+		__this->___durationPerWord = (1.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:9>
+		__this->___timeToAppear = (1.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:10>
+		__this->___timeToGoBack = (2.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81235
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPositionSelfU3Ed__11__ctor_m94791D9C0D867F204F720BBB535E962B58A7E75C (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81236
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPositionSelfU3Ed__11_System_IDisposable_Dispose_m60BF272489BA6DA8EC8B22BE8FFD41CE3FF0B5FC (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81237
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CPositionSelfU3Ed__11_MoveNext_m5E4BC07AD4B4438C022BECAC7DFE9B746D1245FF (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:48>
+		TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* L_4 = V_1;
+		NullCheck(L_4);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = L_4->___tooltipTransform;
+		NullCheck(L_5);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_5, NULL);
+		__this->___U3CpositionOnStartU3E5__2 = L_6;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:49>
+		__this->___U3CtimeElapsedU3E5__3 = (0.0f);
+		goto IL_00a0;
+	}
+
+IL_003f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:52>
+		float L_7 = __this->___U3CtimeElapsedU3E5__3;
+		float L_8;
+		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___U3CtimeElapsedU3E5__3 = ((float)il2cpp_codegen_add(L_7, L_8));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:53>
+		TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* L_9 = V_1;
+		NullCheck(L_9);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = L_9->___tooltipTransform;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = __this->___U3CpositionOnStartU3E5__2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_11, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = __this->___target;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_13, NULL);
+		float L_15 = __this->___U3CtimeElapsedU3E5__3;
+		float L_16 = __this->___targetTime;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline(L_12, L_14, ((float)(L_15/L_16)), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+		L_18 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_17, NULL);
+		NullCheck(L_10);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_10, L_18, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:54>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0099:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:50>
+		TooltipManager_t7D7DB16FF01703EE7B7A334D4A0FBE6C4C752A52* L_19 = V_1;
+		NullCheck(L_19);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_20 = L_19->___tooltipTransform;
+		NullCheck(L_20);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21;
+		L_21 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_20, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22 = __this->___target;
+		bool L_23;
+		L_23 = Vector2_op_Inequality_mBEA93B5A0E954FEFB863DC61CB209119980EC713_inline(L_21, L_22, NULL);
+		if (L_23)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/TooltipManager.cs:56>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81238
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPositionSelfU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m30B1915859E7767FBCE2523D024BF84AB52D5F70 (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81239
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPositionSelfU3Ed__11_System_Collections_IEnumerator_Reset_m948C6C59444EAA60637E671066BC3211BE7DF208 (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CPositionSelfU3Ed__11_System_Collections_IEnumerator_Reset_m948C6C59444EAA60637E671066BC3211BE7DF208_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81240
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPositionSelfU3Ed__11_System_Collections_IEnumerator_get_Current_m123110E2CC04683A6603A071E34E5275787041AC (U3CPositionSelfU3Ed__11_t72882D5C2B708987ADBF526BACE36FC5B0D2C8A9* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81241
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tutorialLetters_Start_mDEBCF1B178E852C46D1CBEC41729AD26115AF5F4 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral39A2A369177109802319DB9A9CB19D2D2FFF7091);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral97D3B7A1F142977B17830D929F2B4370227A0E66);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB60FE67B6C49AE1A43299C322A06600F9C81B53D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC3DCAA6979B30E6E5C8D11530D1E6290E9A9C1C6);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:87>
+		DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* L_0 = __this->___adapter;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = DeviceAdapter_get_isMobile_m32C094A1321F2705FC5B27377B9906A4258DD4D6_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0063;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:89>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___ad;
+		__this->___move = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___move), (void*)L_2);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:90>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___ws;
+		__this->___view = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___view), (void*)L_3);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:91>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___space;
+		__this->___jump = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___jump), (void*)L_4);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:92>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___c;
+		__this->___checkpoint = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___checkpoint), (void*)L_5);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:93>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = __this->___r;
+		__this->___respawn = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___respawn), (void*)L_6);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:94>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___pcCheckAct;
+		__this->___CheckpointAtivador = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CheckpointAtivador), (void*)L_7);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:95>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___pcRespAct;
+		__this->___RespawnAtivador = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___RespawnAtivador), (void*)L_8);
+		goto IL_00b7;
+	}
+
+IL_0063:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:99>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = __this->___moveJoys;
+		__this->___move = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___move), (void*)L_9);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:100>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = __this->___viewJoys;
+		__this->___view = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___view), (void*)L_10);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:101>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = __this->___jumpButton;
+		__this->___jump = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___jump), (void*)L_11);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:102>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = __this->___checkpointButton;
+		__this->___checkpoint = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___checkpoint), (void*)L_12);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:103>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = __this->___respawnButton;
+		__this->___respawn = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___respawn), (void*)L_13);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:104>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___mobCheckAct;
+		__this->___CheckpointAtivador = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CheckpointAtivador), (void*)L_14);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:105>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = __this->___mobRespAct;
+		__this->___RespawnAtivador = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___RespawnAtivador), (void*)L_15);
+	}
+
+IL_00b7:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:108>
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_16 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		if (L_16)
+		{
+			goto IL_00d6;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:109>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = __this->___CheckpointAtivador;
+		NullCheck(L_17);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_17, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:110>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = __this->___RespawnAtivador;
+		NullCheck(L_18);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_18, (bool)0, NULL);
+	}
+
+IL_00d6:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:113>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = __this->___move;
+		NullCheck(L_19);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
+		L_20 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_19, NULL);
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_20, NULL);
+		__this->___escalaAD = L_21;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:114>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = __this->___view;
+		NullCheck(L_22);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_22, NULL);
+		NullCheck(L_23);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_23, NULL);
+		__this->___escalaWS = L_24;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:115>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25 = __this->___jump;
+		NullCheck(L_25);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+		L_26 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_25, NULL);
+		NullCheck(L_26);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_26, NULL);
+		__this->___escalaSpace = L_27;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:116>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28 = __this->___checkpoint;
+		NullCheck(L_28);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_29;
+		L_29 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_28, NULL);
+		NullCheck(L_29);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
+		L_30 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_29, NULL);
+		__this->___escalaCheckpoint = L_30;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:117>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_31 = __this->___respawn;
+		NullCheck(L_31);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
+		L_32 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_31, NULL);
+		NullCheck(L_32);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_32, NULL);
+		__this->___escalaRespawn = L_33;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:119>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = __this->___move;
+		NullCheck(L_34);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_34, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:120>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_35 = __this->___view;
+		NullCheck(L_35);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_35, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:121>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_36 = __this->___jump;
+		NullCheck(L_36);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_36, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:122>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = __this->___checkpoint;
+		NullCheck(L_37);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_37, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:123>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = __this->___respawn;
+		NullCheck(L_38);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_38, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:125>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:126>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:127>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:128>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:129>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_39 = __this->___move;
+		NullCheck(L_39);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_40;
+		L_40 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_39, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_41 = __this->___move;
+		NullCheck(L_41);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42;
+		L_42 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_41, NULL);
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_42, NULL);
+		float L_44 = L_43.___x;
+		float L_45 = __this->___posicaoInicialY;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_46 = __this->___move;
+		NullCheck(L_46);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_47;
+		L_47 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_46, NULL);
+		NullCheck(L_47);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48;
+		L_48 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_47, NULL);
+		float L_49 = L_48.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
+		memset((&L_50), 0, sizeof(L_50));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_50), L_44, L_45, L_49, NULL);
+		NullCheck(L_40);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_40, L_50, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:131>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:132>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:133>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:134>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:135>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_51 = __this->___view;
+		NullCheck(L_51);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52;
+		L_52 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_51, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_53 = __this->___view;
+		NullCheck(L_53);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54;
+		L_54 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_53, NULL);
+		NullCheck(L_54);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
+		L_55 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_54, NULL);
+		float L_56 = L_55.___x;
+		float L_57 = __this->___posicaoInicialY;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_58 = __this->___view;
+		NullCheck(L_58);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59;
+		L_59 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_58, NULL);
+		NullCheck(L_59);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60;
+		L_60 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_59, NULL);
+		float L_61 = L_60.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62;
+		memset((&L_62), 0, sizeof(L_62));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_62), L_56, L_57, L_61, NULL);
+		NullCheck(L_52);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_52, L_62, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:137>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:138>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:139>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:140>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:141>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_63 = __this->___jump;
+		NullCheck(L_63);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_64;
+		L_64 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_63, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_65 = __this->___jump;
+		NullCheck(L_65);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_66;
+		L_66 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_65, NULL);
+		NullCheck(L_66);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67;
+		L_67 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_66, NULL);
+		float L_68 = L_67.___x;
+		float L_69 = __this->___posicaoInicialY;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_70 = __this->___jump;
+		NullCheck(L_70);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_71;
+		L_71 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_70, NULL);
+		NullCheck(L_71);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72;
+		L_72 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_71, NULL);
+		float L_73 = L_72.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_74;
+		memset((&L_74), 0, sizeof(L_74));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_74), L_68, L_69, L_73, NULL);
+		NullCheck(L_64);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_64, L_74, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:143>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:144>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:145>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:146>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:147>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_75 = __this->___checkpoint;
+		NullCheck(L_75);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_76;
+		L_76 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_75, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_77 = __this->___checkpoint;
+		NullCheck(L_77);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_78;
+		L_78 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_77, NULL);
+		NullCheck(L_78);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_79;
+		L_79 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_78, NULL);
+		float L_80 = L_79.___x;
+		float L_81 = __this->___posicaoInicialY;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_82 = __this->___checkpoint;
+		NullCheck(L_82);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_83;
+		L_83 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_82, NULL);
+		NullCheck(L_83);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_84;
+		L_84 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_83, NULL);
+		float L_85 = L_84.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_86;
+		memset((&L_86), 0, sizeof(L_86));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_86), L_80, L_81, L_85, NULL);
+		NullCheck(L_76);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_76, L_86, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:149>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:150>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:151>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:152>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:153>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_87 = __this->___respawn;
+		NullCheck(L_87);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_88;
+		L_88 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_87, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_89 = __this->___respawn;
+		NullCheck(L_89);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_90;
+		L_90 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_89, NULL);
+		NullCheck(L_90);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91;
+		L_91 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_90, NULL);
+		float L_92 = L_91.___x;
+		float L_93 = __this->___posicaoInicialY;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_94 = __this->___respawn;
+		NullCheck(L_94);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_95;
+		L_95 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_94, NULL);
+		NullCheck(L_95);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_96;
+		L_96 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_95, NULL);
+		float L_97 = L_96.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_98;
+		memset((&L_98), 0, sizeof(L_98));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_98), L_92, L_93, L_97, NULL);
+		NullCheck(L_88);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_88, L_98, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:155>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_99 = __this->___move;
+		RuntimeObject* L_100;
+		L_100 = tutorialLetters_DescerObjeto_m9044221B6FBF81D8865400C5D7A1BA0C4A927EC6(__this, L_99, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_101;
+		L_101 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_100, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:156>
+		RuntimeObject* L_102;
+		L_102 = tutorialLetters_AnimarEscala_m5B4F9DF7BB65E999ABC4F4811F37F60476BC491A(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_103;
+		L_103 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_102, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:158>
+		DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* L_104 = __this->___adapter;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_105;
+		L_105 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_104, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_0 = L_105;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.boolean_class);
+		String_t* L_106;
+		L_106 = Boolean_ToString_m6646C8026B1DF381A1EE8CD13549175E9703CC63((&V_0), NULL);
+		String_t* L_107;
+		L_107 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral39A2A369177109802319DB9A9CB19D2D2FFF7091, L_106, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_107, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:159>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_108 = __this->___CheckpointAtivador;
+		bool L_109;
+		L_109 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_108, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_0 = L_109;
+		String_t* L_110;
+		L_110 = Boolean_ToString_m6646C8026B1DF381A1EE8CD13549175E9703CC63((&V_0), NULL);
+		String_t* L_111;
+		L_111 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral97D3B7A1F142977B17830D929F2B4370227A0E66, L_110, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_111, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:160>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_112 = __this->___RespawnAtivador;
+		bool L_113;
+		L_113 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_112, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_0 = L_113;
+		String_t* L_114;
+		L_114 = Boolean_ToString_m6646C8026B1DF381A1EE8CD13549175E9703CC63((&V_0), NULL);
+		String_t* L_115;
+		L_115 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralB60FE67B6C49AE1A43299C322A06600F9C81B53D, L_114, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_115, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:161>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_116 = __this->___player;
+		bool L_117;
+		L_117 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_116, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_0 = L_117;
+		String_t* L_118;
+		L_118 = Boolean_ToString_m6646C8026B1DF381A1EE8CD13549175E9703CC63((&V_0), NULL);
+		String_t* L_119;
+		L_119 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralC3DCAA6979B30E6E5C8D11530D1E6290E9A9C1C6, L_118, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_119, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:162>
+		return;
+	}
+}
+// Method Definition Index: 81242
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tutorialLetters_Update_m26169E7E2013B15948DA3D656598AFEA8D37BB6A (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA9AEDC90441E9AA7E86F87C9D17975940289BC17);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:166>
+		bool L_0 = __this->___podeAvancar;
+		if (!L_0)
+		{
+			goto IL_00df;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:168>
+		bool L_1 = __this->___avancarAD;
+		if (!L_1)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___move;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		bool L_4 = __this->___concluiuAD;
+		if (L_4)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:170>
+		__this->___avancarAD = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:171>
+		__this->___podeAvancar = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:173>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___move;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = __this->___view;
+		RuntimeObject* L_7;
+		L_7 = tutorialLetters_SubirObjeto_mC24087A791E9A17D59383B5DF7125F166D236384(__this, L_5, L_6, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
+		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_7, NULL);
+	}
+
+IL_004f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:176>
+		bool L_9 = __this->___avancarWS;
+		if (!L_9)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = __this->___view;
+		NullCheck(L_10);
+		bool L_11;
+		L_11 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		bool L_12 = __this->___concluiuAD;
+		if (!L_12)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		bool L_13 = __this->___concluiuWS;
+		if (L_13)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:178>
+		__this->___avancarWS = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:179>
+		__this->___podeAvancar = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:181>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___view;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = __this->___jump;
+		RuntimeObject* L_16;
+		L_16 = tutorialLetters_SubirObjeto_mC24087A791E9A17D59383B5DF7125F166D236384(__this, L_14, L_15, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_17;
+		L_17 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_16, NULL);
+	}
+
+IL_009b:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:184>
+		bool L_18 = __this->___avancarCheckpoint;
+		if (!L_18)
+		{
+			goto IL_00df;
+		}
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = __this->___checkpoint;
+		NullCheck(L_19);
+		bool L_20;
+		L_20 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_19, NULL);
+		if (!L_20)
+		{
+			goto IL_00df;
+		}
+	}
+	{
+		bool L_21 = __this->___concluiuCheckpoint;
+		if (L_21)
+		{
+			goto IL_00df;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:186>
+		__this->___avancarCheckpoint = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:187>
+		__this->___podeAvancar = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:189>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = __this->___checkpoint;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = __this->___respawn;
+		RuntimeObject* L_24;
+		L_24 = tutorialLetters_SubirObjeto_mC24087A791E9A17D59383B5DF7125F166D236384(__this, L_22, L_23, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_25;
+		L_25 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_24, NULL);
+	}
+
+IL_00df:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:194>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:195>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:196>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26 = __this->___jump;
+		NullCheck(L_26);
+		bool L_27;
+		L_27 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_26, NULL);
+		if (!L_27)
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		bool L_28 = __this->___spaceDesceu;
+		if (!L_28)
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		bool L_29 = __this->___concluiuSpace;
+		if (L_29)
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		bool L_30 = __this->___subindoSpace;
+		if (L_30)
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31 = __this->___player;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_32;
+		L_32 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_31, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_32)
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_33 = __this->___player;
+		NullCheck(L_33);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_33, NULL);
+		float L_35 = L_34.___y;
+		if ((!(((float)L_35) > ((float)(-4.0f)))))
+		{
+			goto IL_0136;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:198>
+		RuntimeObject* L_36;
+		L_36 = tutorialLetters_SubirSpace_m29F6359C67F3E796950B59219FD73BBFFEE9620D(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_37;
+		L_37 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_36, NULL);
+	}
+
+IL_0136:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:202>
+		bool L_38 = __this->___avancarRespawn;
+		if (!L_38)
+		{
+			goto IL_0179;
+		}
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_39 = __this->___respawn;
+		NullCheck(L_39);
+		bool L_40;
+		L_40 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_39, NULL);
+		if (!L_40)
+		{
+			goto IL_0179;
+		}
+	}
+	{
+		bool L_41 = __this->___concluiuRespawn;
+		if (L_41)
+		{
+			goto IL_0179;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:204>
+		__this->___avancarRespawn = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:205>
+		__this->___podeAvancar = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:207>
+		MonoBehaviour_StopCoroutine_m1DA0B9343DCDB53221A6CD707CBF0827A6FFF17F(__this, _stringLiteralA9AEDC90441E9AA7E86F87C9D17975940289BC17, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:209>
+		RuntimeObject* L_42;
+		L_42 = tutorialLetters_SubirRespawn_m7B129E24219C0B4266A679665EED8EFFB4B3CD34(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_43;
+		L_43 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_42, NULL);
+	}
+
+IL_0179:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:211>
+		return;
+	}
+}
+// Method Definition Index: 81243
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_AnimarEscala_m5B4F9DF7BB65E999ABC4F4811F37F60476BC491A (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* L_0 = (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE*)il2cpp_codegen_object_new(U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE_il2cpp_TypeInfo_var);
+		U3CAnimarEscalaU3Ed__59__ctor_mBE79FC015873CBE8B0DA2EDF5B331FD5228F7A99(L_0, 0, NULL);
+		U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 81244
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_DescerObjeto_m9044221B6FBF81D8865400C5D7A1BA0C4A927EC6 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_objeto, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* L_0 = (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0*)il2cpp_codegen_object_new(U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0_il2cpp_TypeInfo_var);
+		U3CDescerObjetoU3Ed__60__ctor_m87D2D7DBA1B3CF955E7AF934B97532439D4614EE(L_0, 0, NULL);
+		U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* L_2 = L_1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_objeto;
+		NullCheck(L_2);
+		L_2->___objeto = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___objeto), (void*)L_3);
+		return L_2;
+	}
+}
+// Method Definition Index: 81245
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool tutorialLetters_MoverObjeto_mA70CBB1414E35419361DD8B6CD7A2B763151F6C6 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_objeto, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:339>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_objeto;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_1, NULL);
+		V_0 = L_2;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:341>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:342>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:343>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:344>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:345>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
+		float L_4 = L_3.___y;
+		float L_5 = __this->___posicaoFinalY;
+		float L_6 = __this->___velocidadeMovimento;
+		float L_7;
+		L_7 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_8;
+		L_8 = Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline(L_4, L_5, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_6, (100.0f))), L_7)), NULL);
+		(&V_0)->___y = L_8;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:347>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = ___0_objeto;
+		NullCheck(L_9);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_9, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
+		NullCheck(L_10);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_10, L_11, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:349>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		float L_13 = L_12.___y;
+		float L_14 = __this->___posicaoFinalY;
+		bool L_15;
+		L_15 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_13, L_14, NULL);
+		return L_15;
+	}
+}
+// Method Definition Index: 81246
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirObjeto_mC24087A791E9A17D59383B5DF7125F166D236384 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_atual, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_proximo, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* L_0 = (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC*)il2cpp_codegen_object_new(U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC_il2cpp_TypeInfo_var);
+		U3CSubirObjetoU3Ed__62__ctor_m8DB18A9F947AD8B56330C81D87D7C5B284770626(L_0, 0, NULL);
+		U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* L_2 = L_1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_atual;
+		NullCheck(L_2);
+		L_2->___atual = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___atual), (void*)L_3);
+		U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* L_4 = L_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = ___1_proximo;
+		NullCheck(L_4);
+		L_4->___proximo = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&L_4->___proximo), (void*)L_5);
+		return L_4;
+	}
+}
+// Method Definition Index: 81247
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirSpace_m29F6359C67F3E796950B59219FD73BBFFEE9620D (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* L_0 = (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F*)il2cpp_codegen_object_new(U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F_il2cpp_TypeInfo_var);
+		U3CSubirSpaceU3Ed__63__ctor_mA490FC5DE3965B356094AC387F7CE1C14FEB2F05(L_0, 0, NULL);
+		U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 81248
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_TempoRespawn_mC54E656F72A6E4C31CFE138A06F738F26991BC67 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* L_0 = (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929*)il2cpp_codegen_object_new(U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929_il2cpp_TypeInfo_var);
+		U3CTempoRespawnU3Ed__64__ctor_mFE5206A9D534CEF83B9F3A60F8C6CE9DDC16C276(L_0, 0, NULL);
+		U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 81249
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* tutorialLetters_SubirRespawn_m7B129E24219C0B4266A679665EED8EFFB4B3CD34 (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* L_0 = (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3*)il2cpp_codegen_object_new(U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3_il2cpp_TypeInfo_var);
+		U3CSubirRespawnU3Ed__65__ctor_mD6D30A4D12238C15BCB132D58E8D9BAE2D9918B7(L_0, 0, NULL);
+		U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 81250
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void tutorialLetters__ctor_m35209ABB787F575CFC248523EEF91BF1639408AD (tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:38>
+		__this->___posicaoInicialY = (330.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:40>
+		__this->___velocidadeMovimento = (2.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:41>
+		__this->___alturaFinalSpace = (500.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:44>
+		__this->___escalaFinal = (0.699999988f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:45>
+		__this->___velocidadeEscala = (1.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81251
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarEscalaU3Ed__59__ctor_mBE79FC015873CBE8B0DA2EDF5B331FD5228F7A99 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81252
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarEscalaU3Ed__59_System_IDisposable_Dispose_m3FA4941C2316628242E556B91239D7309899F639 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81253
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CAnimarEscalaU3Ed__59_MoveNext_mE0C97270538CB705E01652469383C6C4B6BE3974 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	float V_6 = 0.0f;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_020d;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0021:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:217>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_4 = V_1;
+		NullCheck(L_4);
+		bool L_5 = L_4->___animarAD;
+		if (!L_5)
+		{
+			goto IL_007f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:219>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_6 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_7 = V_1;
+		NullCheck(L_7);
+		float L_8 = L_7->___tempoAD;
+		float L_9;
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_10 = V_1;
+		NullCheck(L_10);
+		float L_11 = L_10->___velocidadeEscala;
+		NullCheck(L_6);
+		L_6->___tempoAD = ((float)il2cpp_codegen_add(L_8, ((float)il2cpp_codegen_multiply(L_9, L_11))));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:221>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:222>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:223>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:224>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_12 = V_1;
+		NullCheck(L_12);
+		float L_13 = L_12->___escalaFinal;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_14 = V_1;
+		NullCheck(L_14);
+		float L_15 = L_14->___tempoAD;
+		float L_16;
+		L_16 = Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline(L_15, (1.0f), NULL);
+		float L_17;
+		L_17 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), L_13, L_16, NULL);
+		V_2 = L_17;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:226>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_18 = V_1;
+		NullCheck(L_18);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = L_18->___move;
+		NullCheck(L_19);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
+		L_20 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_19, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_21 = V_1;
+		NullCheck(L_21);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = L_21->___escalaAD;
+		float L_23 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_22, L_23, NULL);
+		NullCheck(L_20);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_20, L_24, NULL);
+	}
+
+IL_007f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:229>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_25 = V_1;
+		NullCheck(L_25);
+		bool L_26 = L_25->___animarWS;
+		if (!L_26)
+		{
+			goto IL_00dd;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:231>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_27 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_28 = V_1;
+		NullCheck(L_28);
+		float L_29 = L_28->___tempoWS;
+		float L_30;
+		L_30 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_31 = V_1;
+		NullCheck(L_31);
+		float L_32 = L_31->___velocidadeEscala;
+		NullCheck(L_27);
+		L_27->___tempoWS = ((float)il2cpp_codegen_add(L_29, ((float)il2cpp_codegen_multiply(L_30, L_32))));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:233>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:234>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:235>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:236>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_33 = V_1;
+		NullCheck(L_33);
+		float L_34 = L_33->___escalaFinal;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_35 = V_1;
+		NullCheck(L_35);
+		float L_36 = L_35->___tempoWS;
+		float L_37;
+		L_37 = Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline(L_36, (1.0f), NULL);
+		float L_38;
+		L_38 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), L_34, L_37, NULL);
+		V_3 = L_38;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:238>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_39 = V_1;
+		NullCheck(L_39);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = L_39->___view;
+		NullCheck(L_40);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
+		L_41 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_40, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_42 = V_1;
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = L_42->___escalaWS;
+		float L_44 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45;
+		L_45 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_43, L_44, NULL);
+		NullCheck(L_41);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_41, L_45, NULL);
+	}
+
+IL_00dd:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:241>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_46 = V_1;
+		NullCheck(L_46);
+		bool L_47 = L_46->___animarSpace;
+		if (!L_47)
+		{
+			goto IL_013d;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:243>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_48 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_49 = V_1;
+		NullCheck(L_49);
+		float L_50 = L_49->___tempoSpace;
+		float L_51;
+		L_51 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_52 = V_1;
+		NullCheck(L_52);
+		float L_53 = L_52->___velocidadeEscala;
+		NullCheck(L_48);
+		L_48->___tempoSpace = ((float)il2cpp_codegen_add(L_50, ((float)il2cpp_codegen_multiply(L_51, L_53))));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:245>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:246>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:247>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:248>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_54 = V_1;
+		NullCheck(L_54);
+		float L_55 = L_54->___escalaFinal;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_56 = V_1;
+		NullCheck(L_56);
+		float L_57 = L_56->___tempoSpace;
+		float L_58;
+		L_58 = Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline(L_57, (1.0f), NULL);
+		float L_59;
+		L_59 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), L_55, L_58, NULL);
+		V_4 = L_59;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:250>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_60 = V_1;
+		NullCheck(L_60);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_61 = L_60->___jump;
+		NullCheck(L_61);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+		L_62 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_61, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_63 = V_1;
+		NullCheck(L_63);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64 = L_63->___escalaSpace;
+		float L_65 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66;
+		L_66 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_64, L_65, NULL);
+		NullCheck(L_62);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_62, L_66, NULL);
+	}
+
+IL_013d:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:253>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_67 = V_1;
+		NullCheck(L_67);
+		bool L_68 = L_67->___animarCheckpoint;
+		if (!L_68)
+		{
+			goto IL_019d;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:255>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_69 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_70 = V_1;
+		NullCheck(L_70);
+		float L_71 = L_70->___tempoCheckpoint;
+		float L_72;
+		L_72 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_73 = V_1;
+		NullCheck(L_73);
+		float L_74 = L_73->___velocidadeEscala;
+		NullCheck(L_69);
+		L_69->___tempoCheckpoint = ((float)il2cpp_codegen_add(L_71, ((float)il2cpp_codegen_multiply(L_72, L_74))));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:257>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:258>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:259>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:260>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_75 = V_1;
+		NullCheck(L_75);
+		float L_76 = L_75->___escalaFinal;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_77 = V_1;
+		NullCheck(L_77);
+		float L_78 = L_77->___tempoCheckpoint;
+		float L_79;
+		L_79 = Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline(L_78, (1.0f), NULL);
+		float L_80;
+		L_80 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), L_76, L_79, NULL);
+		V_5 = L_80;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:262>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_81 = V_1;
+		NullCheck(L_81);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_82 = L_81->___checkpoint;
+		NullCheck(L_82);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_83;
+		L_83 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_82, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_84 = V_1;
+		NullCheck(L_84);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_85 = L_84->___escalaCheckpoint;
+		float L_86 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_87;
+		L_87 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_85, L_86, NULL);
+		NullCheck(L_83);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_83, L_87, NULL);
+	}
+
+IL_019d:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:265>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_88 = V_1;
+		NullCheck(L_88);
+		bool L_89 = L_88->___animarRespawn;
+		if (!L_89)
+		{
+			goto IL_01fd;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:267>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_90 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_91 = V_1;
+		NullCheck(L_91);
+		float L_92 = L_91->___tempoRespawn;
+		float L_93;
+		L_93 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_94 = V_1;
+		NullCheck(L_94);
+		float L_95 = L_94->___velocidadeEscala;
+		NullCheck(L_90);
+		L_90->___tempoRespawn = ((float)il2cpp_codegen_add(L_92, ((float)il2cpp_codegen_multiply(L_93, L_95))));
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:269>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:270>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:271>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:272>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_96 = V_1;
+		NullCheck(L_96);
+		float L_97 = L_96->___escalaFinal;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_98 = V_1;
+		NullCheck(L_98);
+		float L_99 = L_98->___tempoRespawn;
+		float L_100;
+		L_100 = Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline(L_99, (1.0f), NULL);
+		float L_101;
+		L_101 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), L_97, L_100, NULL);
+		V_6 = L_101;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:274>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_102 = V_1;
+		NullCheck(L_102);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_103 = L_102->___respawn;
+		NullCheck(L_103);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_104;
+		L_104 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_103, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_105 = V_1;
+		NullCheck(L_105);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_106 = L_105->___escalaRespawn;
+		float L_107 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_108;
+		L_108 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_106, L_107, NULL);
+		NullCheck(L_104);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_104, L_108, NULL);
+	}
+
+IL_01fd:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:277>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_020d:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:215>
+		goto IL_0021;
+	}
+}
+// Method Definition Index: 81254
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CAnimarEscalaU3Ed__59_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mD0A6E1B343E63F0D4976D66F73F55113CC519ED6 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81255
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAnimarEscalaU3Ed__59_System_Collections_IEnumerator_Reset_mF48950A597116F0C24E2A2D975FDA4F71F4D1500 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CAnimarEscalaU3Ed__59_System_Collections_IEnumerator_Reset_mF48950A597116F0C24E2A2D975FDA4F71F4D1500_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81256
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CAnimarEscalaU3Ed__59_System_Collections_IEnumerator_get_Current_m5AC382B42E03693E0F04CFFC25C5F8158B5929B0 (U3CAnimarEscalaU3Ed__59_tDE7D80BC124CF834C60FD79E8627175F268996FE* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81257
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDescerObjetoU3Ed__60__ctor_m87D2D7DBA1B3CF955E7AF934B97532439D4614EE (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81258
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDescerObjetoU3Ed__60_System_IDisposable_Dispose_m8BB7757C36D17E4146799F156D8AA5B26DB47FDD (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81259
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDescerObjetoU3Ed__60_MoveNext_m8B84E593A87F3D2FD3388B2CAF85BB4FD454337A (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_00b5;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:283>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_5 = V_1;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:283>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_8 = V_1;
+		NullCheck(L_8);
+		L_8->___animarAD = (bool)0;
+	}
+
+IL_003b:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:284>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_10 = V_1;
+		NullCheck(L_10);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = L_10->___view;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_12;
+		L_12 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_9, L_11, NULL);
+		if (!L_12)
+		{
+			goto IL_0055;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:284>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_13 = V_1;
+		NullCheck(L_13);
+		L_13->___animarWS = (bool)0;
+	}
+
+IL_0055:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:285>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_15 = V_1;
+		NullCheck(L_15);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = L_15->___jump;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_17;
+		L_17 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_14, L_16, NULL);
+		if (!L_17)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:285>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_18 = V_1;
+		NullCheck(L_18);
+		L_18->___animarSpace = (bool)0;
+	}
+
+IL_006f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:286>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_20 = V_1;
+		NullCheck(L_20);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21 = L_20->___checkpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_22;
+		L_22 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_19, L_21, NULL);
+		if (!L_22)
+		{
+			goto IL_0089;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:286>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_23 = V_1;
+		NullCheck(L_23);
+		L_23->___animarCheckpoint = (bool)0;
+	}
+
+IL_0089:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:287>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_25 = V_1;
+		NullCheck(L_25);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26 = L_25->___respawn;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_27;
+		L_27 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_24, L_26, NULL);
+		if (!L_27)
+		{
+			goto IL_00bc;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:287>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_28 = V_1;
+		NullCheck(L_28);
+		L_28->___animarRespawn = (bool)0;
+		goto IL_00bc;
+	}
+
+IL_00a5:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:291>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00b5:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00bc:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:289>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_29 = V_1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_30 = __this->___objeto;
+		NullCheck(L_29);
+		bool L_31;
+		L_31 = tutorialLetters_MoverObjeto_mA70CBB1414E35419361DD8B6CD7A2B763151F6C6(L_29, L_30, NULL);
+		if (!L_31)
+		{
+			goto IL_00a5;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:294>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_33 = V_1;
+		NullCheck(L_33);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = L_33->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_35;
+		L_35 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_32, L_34, NULL);
+		if (!L_35)
+		{
+			goto IL_010c;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:296>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_36 = V_1;
+		NullCheck(L_36);
+		L_36->___tempoAD = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:297>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_37 = V_1;
+		NullCheck(L_37);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = L_37->___move;
+		NullCheck(L_38);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
+		L_39 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_38, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_40 = V_1;
+		NullCheck(L_40);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = L_40->___escalaAD;
+		NullCheck(L_39);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_39, L_41, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:298>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_42 = V_1;
+		NullCheck(L_42);
+		L_42->___animarAD = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:299>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_43 = V_1;
+		NullCheck(L_43);
+		L_43->___podeAvancar = (bool)1;
+	}
+
+IL_010c:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:302>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_44 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_45 = V_1;
+		NullCheck(L_45);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_46 = L_45->___view;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_47;
+		L_47 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_44, L_46, NULL);
+		if (!L_47)
+		{
+			goto IL_014e;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:304>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_48 = V_1;
+		NullCheck(L_48);
+		L_48->___tempoWS = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:305>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_49 = V_1;
+		NullCheck(L_49);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_50 = L_49->___view;
+		NullCheck(L_50);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_51;
+		L_51 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_50, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_52 = V_1;
+		NullCheck(L_52);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = L_52->___escalaWS;
+		NullCheck(L_51);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_51, L_53, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:306>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_54 = V_1;
+		NullCheck(L_54);
+		L_54->___animarWS = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:307>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_55 = V_1;
+		NullCheck(L_55);
+		L_55->___podeAvancar = (bool)1;
+	}
+
+IL_014e:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:310>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_56 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_57 = V_1;
+		NullCheck(L_57);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_58 = L_57->___jump;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_59;
+		L_59 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_56, L_58, NULL);
+		if (!L_59)
+		{
+			goto IL_0190;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:312>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_60 = V_1;
+		NullCheck(L_60);
+		L_60->___tempoSpace = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:313>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_61 = V_1;
+		NullCheck(L_61);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_62 = L_61->___jump;
+		NullCheck(L_62);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_63;
+		L_63 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_62, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_64 = V_1;
+		NullCheck(L_64);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_65 = L_64->___escalaSpace;
+		NullCheck(L_63);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_63, L_65, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:314>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_66 = V_1;
+		NullCheck(L_66);
+		L_66->___animarSpace = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:315>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_67 = V_1;
+		NullCheck(L_67);
+		L_67->___spaceDesceu = (bool)1;
+	}
+
+IL_0190:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:318>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_68 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_69 = V_1;
+		NullCheck(L_69);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_70 = L_69->___checkpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_71;
+		L_71 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_68, L_70, NULL);
+		if (!L_71)
+		{
+			goto IL_01d9;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_72 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		if (!L_72)
+		{
+			goto IL_01d9;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:320>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_73 = V_1;
+		NullCheck(L_73);
+		L_73->___tempoCheckpoint = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:321>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_74 = V_1;
+		NullCheck(L_74);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_75 = L_74->___checkpoint;
+		NullCheck(L_75);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_76;
+		L_76 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_75, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_77 = V_1;
+		NullCheck(L_77);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = L_77->___escalaCheckpoint;
+		NullCheck(L_76);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_76, L_78, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:322>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_79 = V_1;
+		NullCheck(L_79);
+		L_79->___animarCheckpoint = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:323>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_80 = V_1;
+		NullCheck(L_80);
+		L_80->___podeAvancar = (bool)1;
+	}
+
+IL_01d9:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:326>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_81 = __this->___objeto;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_82 = V_1;
+		NullCheck(L_82);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_83 = L_82->___respawn;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_84;
+		L_84 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_81, L_83, NULL);
+		if (!L_84)
+		{
+			goto IL_022f;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
+		bool L_85 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___easyMode;
+		if (!L_85)
+		{
+			goto IL_022f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:328>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_86 = V_1;
+		NullCheck(L_86);
+		L_86->___tempoRespawn = (0.0f);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:329>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_87 = V_1;
+		NullCheck(L_87);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_88 = L_87->___respawn;
+		NullCheck(L_88);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_89;
+		L_89 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_88, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_90 = V_1;
+		NullCheck(L_90);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91 = L_90->___escalaRespawn;
+		NullCheck(L_89);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_89, L_91, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:330>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_92 = V_1;
+		NullCheck(L_92);
+		L_92->___animarRespawn = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:331>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_93 = V_1;
+		NullCheck(L_93);
+		L_93->___podeAvancar = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:333>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_94 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_95 = V_1;
+		NullCheck(L_95);
+		RuntimeObject* L_96;
+		L_96 = tutorialLetters_TempoRespawn_mC54E656F72A6E4C31CFE138A06F738F26991BC67(L_95, NULL);
+		NullCheck(L_94);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_97;
+		L_97 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_94, L_96, NULL);
+	}
+
+IL_022f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:335>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81260
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDescerObjetoU3Ed__60_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mCA7CB313212BF54750225C9A564A226D0A6D49AF (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81261
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDescerObjetoU3Ed__60_System_Collections_IEnumerator_Reset_mC4854835B762EFAE02F0040AC611D585232D1C56 (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDescerObjetoU3Ed__60_System_Collections_IEnumerator_Reset_mC4854835B762EFAE02F0040AC611D585232D1C56_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81262
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDescerObjetoU3Ed__60_System_Collections_IEnumerator_get_Current_mD4BFA00839E4A580AC23D7E71D69A3E07BAF6CE6 (U3CDescerObjetoU3Ed__60_t4F573869FAA0A2F415520ADE08A76F08826B1EE0* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81263
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirObjetoU3Ed__62__ctor_m8DB18A9F947AD8B56330C81D87D7C5B284770626 (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81264
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirObjetoU3Ed__62_System_IDisposable_Dispose_m3EEE33E218912A2E3330BD2BF43F4385B8D3B0CA (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81265
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSubirObjetoU3Ed__62_MoveNext_m30A6870C39F5D2C95AC16E611AA4C3627BD36DB5 (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_00e8;
+			}
+			case 2:
+			{
+				goto IL_0265;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:354>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_4 = V_1;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = L_4->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:354>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_7 = V_1;
+		NullCheck(L_7);
+		L_7->___animarAD = (bool)0;
+	}
+
+IL_0043:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:355>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_9 = V_1;
+		NullCheck(L_9);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = L_9->___view;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_8, L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_005d;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:355>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_12 = V_1;
+		NullCheck(L_12);
+		L_12->___animarWS = (bool)0;
+	}
+
+IL_005d:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:356>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_14 = V_1;
+		NullCheck(L_14);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = L_14->___checkpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_16;
+		L_16 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_13, L_15, NULL);
+		if (!L_16)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:356>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_17 = V_1;
+		NullCheck(L_17);
+		L_17->___animarCheckpoint = (bool)0;
+	}
+
+IL_0077:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:358>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = __this->___atual;
+		NullCheck(L_18);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
+		L_19 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_18, NULL);
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_19, NULL);
+		__this->___U3CposicaoU3E5__2 = L_20;
+		goto IL_00ef;
+	}
+
+IL_008f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:362>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:363>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:364>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:365>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:366>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_21 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_22 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_23 = L_22->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_24 = V_1;
+		NullCheck(L_24);
+		float L_25 = L_24->___posicaoInicialY;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_26 = V_1;
+		NullCheck(L_26);
+		float L_27 = L_26->___velocidadeMovimento;
+		float L_28;
+		L_28 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_29;
+		L_29 = Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline(L_23, L_25, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_27, (100.0f))), L_28)), NULL);
+		L_21->___y = L_29;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:368>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_30 = __this->___atual;
+		NullCheck(L_30);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
+		L_31 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_30, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = __this->___U3CposicaoU3E5__2;
+		NullCheck(L_31);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_31, L_32, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:370>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00e8:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00ef:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:360>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_33 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_34 = L_33->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_35 = V_1;
+		NullCheck(L_35);
+		float L_36 = L_35->___posicaoInicialY;
+		if ((((float)L_34) < ((float)L_36)))
+		{
+			goto IL_008f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:373>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = __this->___atual;
+		NullCheck(L_37);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_37, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:375>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_39 = V_1;
+		NullCheck(L_39);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = L_39->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_41;
+		L_41 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_38, L_40, NULL);
+		if (!L_41)
+		{
+			goto IL_0128;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:375>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_42 = V_1;
+		NullCheck(L_42);
+		L_42->___concluiuAD = (bool)1;
+	}
+
+IL_0128:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:376>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_43 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_44 = V_1;
+		NullCheck(L_44);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_45 = L_44->___view;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_46;
+		L_46 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_43, L_45, NULL);
+		if (!L_46)
+		{
+			goto IL_0142;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:376>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_47 = V_1;
+		NullCheck(L_47);
+		L_47->___concluiuWS = (bool)1;
+	}
+
+IL_0142:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:377>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_48 = __this->___atual;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_49 = V_1;
+		NullCheck(L_49);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_50 = L_49->___checkpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_51;
+		L_51 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_48, L_50, NULL);
+		if (!L_51)
+		{
+			goto IL_015c;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:377>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_52 = V_1;
+		NullCheck(L_52);
+		L_52->___concluiuCheckpoint = (bool)1;
+	}
+
+IL_015c:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:379>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_53 = __this->___proximo;
+		NullCheck(L_53);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54;
+		L_54 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_53, NULL);
+		NullCheck(L_54);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
+		L_55 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_54, NULL);
+		V_2 = L_55;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:381>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:382>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:383>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:384>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:385>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_56 = __this->___proximo;
+		NullCheck(L_56);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_57;
+		L_57 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_56, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58 = V_2;
+		float L_59 = L_58.___x;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_60 = V_1;
+		NullCheck(L_60);
+		float L_61 = L_60->___posicaoInicialY;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62 = V_2;
+		float L_63 = L_62.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64;
+		memset((&L_64), 0, sizeof(L_64));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_64), L_59, L_61, L_63, NULL);
+		NullCheck(L_57);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_57, L_64, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:387>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_65 = __this->___proximo;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_66 = V_1;
+		NullCheck(L_66);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_67 = L_66->___move;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_68;
+		L_68 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_65, L_67, NULL);
+		if (!L_68)
+		{
+			goto IL_01bd;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:387>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_69 = V_1;
+		NullCheck(L_69);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_70 = L_69->___move;
+		NullCheck(L_70);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_71;
+		L_71 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_70, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_72 = V_1;
+		NullCheck(L_72);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = L_72->___escalaWS;
+		NullCheck(L_71);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_71, L_73, NULL);
+	}
+
+IL_01bd:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:388>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_74 = __this->___proximo;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_75 = V_1;
+		NullCheck(L_75);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_76 = L_75->___jump;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_77;
+		L_77 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_74, L_76, NULL);
+		if (!L_77)
+		{
+			goto IL_01e6;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:388>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_78 = V_1;
+		NullCheck(L_78);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_79 = L_78->___jump;
+		NullCheck(L_79);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_80;
+		L_80 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_79, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_81 = V_1;
+		NullCheck(L_81);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_82 = L_81->___escalaSpace;
+		NullCheck(L_80);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_80, L_82, NULL);
+	}
+
+IL_01e6:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:389>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_83 = __this->___proximo;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_84 = V_1;
+		NullCheck(L_84);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_85 = L_84->___checkpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_86;
+		L_86 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_83, L_85, NULL);
+		if (!L_86)
+		{
+			goto IL_020f;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:389>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_87 = V_1;
+		NullCheck(L_87);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_88 = L_87->___checkpoint;
+		NullCheck(L_88);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_89;
+		L_89 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_88, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_90 = V_1;
+		NullCheck(L_90);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91 = L_90->___escalaCheckpoint;
+		NullCheck(L_89);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_89, L_91, NULL);
+	}
+
+IL_020f:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:390>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_92 = __this->___proximo;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_93 = V_1;
+		NullCheck(L_93);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_94 = L_93->___respawn;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_95;
+		L_95 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_92, L_94, NULL);
+		if (!L_95)
+		{
+			goto IL_0238;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:390>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_96 = V_1;
+		NullCheck(L_96);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_97 = L_96->___respawn;
+		NullCheck(L_97);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_98;
+		L_98 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_97, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_99 = V_1;
+		NullCheck(L_99);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_100 = L_99->___escalaRespawn;
+		NullCheck(L_98);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_98, L_100, NULL);
+	}
+
+IL_0238:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:392>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_101 = __this->___proximo;
+		NullCheck(L_101);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_101, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:394>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_102 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_103 = V_1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_104 = __this->___proximo;
+		NullCheck(L_103);
+		RuntimeObject* L_105;
+		L_105 = tutorialLetters_DescerObjeto_m9044221B6FBF81D8865400C5D7A1BA0C4A927EC6(L_103, L_104, NULL);
+		NullCheck(L_102);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_106;
+		L_106 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_102, L_105, NULL);
+		__this->___U3CU3E2__current = L_106;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_106);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_0265:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:395>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81266
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirObjetoU3Ed__62_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mD8B1F291F4CA52E3E8046FD74E8AB2BEF69D9C1D (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81267
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirObjetoU3Ed__62_System_Collections_IEnumerator_Reset_m9C6F8785481F277D6C0796E9F2425C8E476F9DB3 (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSubirObjetoU3Ed__62_System_Collections_IEnumerator_Reset_m9C6F8785481F277D6C0796E9F2425C8E476F9DB3_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81268
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirObjetoU3Ed__62_System_Collections_IEnumerator_get_Current_m3F267C0FC8F5B8DB64F786E585FD90B4A21F5352 (U3CSubirObjetoU3Ed__62_t87EAD70A9F38E981E207FC013D70CB1B6567B0EC* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81269
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirRespawnU3Ed__65__ctor_mD6D30A4D12238C15BCB132D58E8D9BAE2D9918B7 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81270
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirRespawnU3Ed__65_System_IDisposable_Dispose_m5B68D9065AE7094F8F13FE315F65A126660E8D44 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81271
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSubirRespawnU3Ed__65_MoveNext_m25E8831BAABF9EABA2F10079517EE24C6B450202 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:444>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_4 = V_1;
+		NullCheck(L_4);
+		L_4->___animarRespawn = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:446>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_5 = V_1;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___respawn;
+		NullCheck(L_6);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_6, NULL);
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_7, NULL);
+		__this->___U3CposicaoU3E5__2 = L_8;
+		goto IL_00a0;
+	}
+
+IL_0040:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:450>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:451>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:452>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:453>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:454>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_11 = L_10->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_12 = V_1;
+		NullCheck(L_12);
+		float L_13 = L_12->___posicaoInicialY;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_14 = V_1;
+		NullCheck(L_14);
+		float L_15 = L_14->___velocidadeMovimento;
+		float L_16;
+		L_16 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_17;
+		L_17 = Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline(L_11, L_13, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_15, (100.0f))), L_16)), NULL);
+		L_9->___y = L_17;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:456>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_18 = V_1;
+		NullCheck(L_18);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = L_18->___respawn;
+		NullCheck(L_19);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
+		L_20 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_19, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = __this->___U3CposicaoU3E5__2;
+		NullCheck(L_20);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_20, L_21, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:458>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0099:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:448>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_22 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_23 = L_22->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_24 = V_1;
+		NullCheck(L_24);
+		float L_25 = L_24->___posicaoInicialY;
+		if ((((float)L_23) < ((float)L_25)))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:461>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_26 = V_1;
+		NullCheck(L_26);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_27 = L_26->___respawn;
+		NullCheck(L_27);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_27, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:462>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_28 = V_1;
+		NullCheck(L_28);
+		L_28->___concluiuRespawn = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:463>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_29 = V_1;
+		NullCheck(L_29);
+		L_29->___podeAvancar = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:464>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81272
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirRespawnU3Ed__65_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m73F67666422B23DBD80778C2EEBCC053D2581127 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81273
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirRespawnU3Ed__65_System_Collections_IEnumerator_Reset_m9EF73FC12DB4A71AB7C4E70FC1CF276302C65B44 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSubirRespawnU3Ed__65_System_Collections_IEnumerator_Reset_m9EF73FC12DB4A71AB7C4E70FC1CF276302C65B44_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81274
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirRespawnU3Ed__65_System_Collections_IEnumerator_get_Current_m42CEF1CFFA5F1B8D30C0BA4EE3509D231628E507 (U3CSubirRespawnU3Ed__65_tF1C001D16C60237E6C5A4B6DE4F353C466D6AEE3* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81275
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirSpaceU3Ed__63__ctor_mA490FC5DE3965B356094AC387F7CE1C14FEB2F05 (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81276
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirSpaceU3Ed__63_System_IDisposable_Dispose_mDC89F2AF825287CC0A6DB52F2A18E1CEF7FD27AC (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81277
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSubirSpaceU3Ed__63_MoveNext_mE2D6D465536BF3133DE6BC611070E433247B8C96 (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_00af;
+			}
+			case 2:
+			{
+				goto IL_014e;
+			}
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:399>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_3 = V_1;
+		NullCheck(L_3);
+		L_3->___subindoSpace = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:400>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_4 = V_1;
+		NullCheck(L_4);
+		L_4->___animarSpace = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:401>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_5 = V_1;
+		NullCheck(L_5);
+		L_5->___spaceDesceu = (bool)0;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:403>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_6 = V_1;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = L_6->___jump;
+		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_7, NULL);
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_8, NULL);
+		__this->___U3CposicaoU3E5__2 = L_9;
+		goto IL_00b6;
+	}
+
+IL_0056:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:407>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:408>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:409>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:410>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:411>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_11 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_12 = L_11->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_13 = V_1;
+		NullCheck(L_13);
+		float L_14 = L_13->___alturaFinalSpace;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_15 = V_1;
+		NullCheck(L_15);
+		float L_16 = L_15->___velocidadeMovimento;
+		float L_17;
+		L_17 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_18;
+		L_18 = Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline(L_12, L_14, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_16, (100.0f))), L_17)), NULL);
+		L_10->___y = L_18;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:413>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_19 = V_1;
+		NullCheck(L_19);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20 = L_19->___jump;
+		NullCheck(L_20);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
+		L_21 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_20, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = __this->___U3CposicaoU3E5__2;
+		NullCheck(L_21);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_21, L_22, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:415>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00af:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00b6:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:405>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_23 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CposicaoU3E5__2);
+		float L_24 = L_23->___y;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_25 = V_1;
+		NullCheck(L_25);
+		float L_26 = L_25->___alturaFinalSpace;
+		if ((((float)L_24) < ((float)L_26)))
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:418>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_27 = V_1;
+		NullCheck(L_27);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28 = L_27->___jump;
+		NullCheck(L_28);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_28, (bool)0, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:419>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_29 = V_1;
+		NullCheck(L_29);
+		L_29->___concluiuSpace = (bool)1;
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:421>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:422>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:423>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:424>
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:425>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_30 = V_1;
+		NullCheck(L_30);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_31 = L_30->___checkpoint;
+		NullCheck(L_31);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
+		L_32 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_31, NULL);
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_33 = V_1;
+		NullCheck(L_33);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = L_33->___checkpoint;
+		NullCheck(L_34);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35;
+		L_35 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_34, NULL);
+		NullCheck(L_35);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36;
+		L_36 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_35, NULL);
+		float L_37 = L_36.___x;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_38 = V_1;
+		NullCheck(L_38);
+		float L_39 = L_38->___posicaoInicialY;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_40 = V_1;
+		NullCheck(L_40);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_41 = L_40->___checkpoint;
+		NullCheck(L_41);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42;
+		L_42 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_41, NULL);
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_42, NULL);
+		float L_44 = L_43.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45;
+		memset((&L_45), 0, sizeof(L_45));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_45), L_37, L_39, L_44, NULL);
+		NullCheck(L_32);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_32, L_45, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:427>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_46 = V_1;
+		NullCheck(L_46);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_47 = L_46->___checkpoint;
+		NullCheck(L_47);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_47, (bool)1, NULL);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:429>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_48 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_49 = V_1;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_50 = V_1;
+		NullCheck(L_50);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_51 = L_50->___checkpoint;
+		NullCheck(L_49);
+		RuntimeObject* L_52;
+		L_52 = tutorialLetters_DescerObjeto_m9044221B6FBF81D8865400C5D7A1BA0C4A927EC6(L_49, L_51, NULL);
+		NullCheck(L_48);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_53;
+		L_53 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_48, L_52, NULL);
+		__this->___U3CU3E2__current = L_53;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_53);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_014e:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:430>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81278
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirSpaceU3Ed__63_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5DC1F8CB9FCEBBE46E38E58A4059BA2035CD6863 (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81279
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubirSpaceU3Ed__63_System_Collections_IEnumerator_Reset_m22B5AABFB6A6FC15C93D6C5E187BFB8FB0C5015A (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSubirSpaceU3Ed__63_System_Collections_IEnumerator_Reset_m22B5AABFB6A6FC15C93D6C5E187BFB8FB0C5015A_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81280
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSubirSpaceU3Ed__63_System_Collections_IEnumerator_get_Current_mF2EC3561302A584972EF6C5FCA268883F327D89C (U3CSubirSpaceU3Ed__63_t008C65614B4EB9B720C8F720E0978C4E1600ED0F* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81281
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTempoRespawnU3Ed__64__ctor_mFE5206A9D534CEF83B9F3A60F8C6CE9DDC16C276 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 81282
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTempoRespawnU3Ed__64_System_IDisposable_Dispose_m7A4FAC70F72E7F0AD7DE8BB676C396C3E515FFC3 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 81283
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTempoRespawnU3Ed__64_MoveNext_mC49DFA612C08EFC63718C9F247386A890D4BD272 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* V_1 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0017:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:434>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (5.0f), NULL);
+		__this->___U3CU3E2__current = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_4);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0037:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:436>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_5 = V_1;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___respawn;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_8 = V_1;
+		NullCheck(L_8);
+		bool L_9 = L_8->___concluiuRespawn;
+		if (L_9)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:438>
+		tutorialLetters_tBCD85B5ECD03A7C99957ED65E1FF2A587B0EE1C7* L_10 = V_1;
+		NullCheck(L_10);
+		L_10->___avancarRespawn = (bool)1;
+	}
+
+IL_005a:
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Ui/tutorialLetters.cs:440>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 81284
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTempoRespawnU3Ed__64_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m16605ECA1FF29938BAAB71D8E2E51681D4CA5CF1 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 81285
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTempoRespawnU3Ed__64_System_Collections_IEnumerator_Reset_m9D93D6F4020F060C2359A22B541873D2695A07A9 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CTempoRespawnU3Ed__64_System_Collections_IEnumerator_Reset_m9D93D6F4020F060C2359A22B541873D2695A07A9_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 81286
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTempoRespawnU3Ed__64_System_Collections_IEnumerator_get_Current_m03E5CA3D680670B0603BEF03E547B478C9768866 (U3CTempoRespawnU3Ed__64_t666A16F183E21DC51DE499765AE1567AA58A4929* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 81287
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____1491CEDAB9B927763926AA6ABEC027E4D039AC8791E677726A2204E8FD5235F9_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AAC225CCEA02EBD62275AD7EDAC51CA486FBAD6AA21A6C146797452602B11FAC_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)2342));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____1491CEDAB9B927763926AA6ABEC027E4D039AC8791E677726A2204E8FD5235F9_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)871));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AAC225CCEA02EBD62275AD7EDAC51CA486FBAD6AA21A6C146797452602B11FAC_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)52);
+		(&V_0)->___TotalTypes = ((int32_t)53);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 81288
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 80750
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Audio/AudioManager.cs:7>
+		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0 = ((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 80752
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* AudioManager_get_Events_m75082D05D3ACAD752E12FC25AFA4FB0AA76E369A_inline (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Audio/AudioManager.cs:10>
+		FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* L_0 = __this->___fmodEvents;
+		return L_0;
+	}
+}
+// Method Definition Index: 80814
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 FMODEvents_get_gameOver_m1A820C8B8518CE003E763EC5BE9E923C88ADC3E8_inline (FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Audio/FMODEvents.cs:46>
+		EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 L_0 = __this->___U3CgameOverU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 80794
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 FMODEvents_get_respawn_mC8E783CF10BB9950025C597C609C8223430F7522_inline (FMODEvents_tDBA599FB6AA3809087011DE5F8B5EE78DE922B06* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Audio/FMODEvents.cs:27>
+		EventReference_tA4CA1F882DC447E6B50F989D1FC08F065C91FB51 L_0 = __this->___U3CrespawnU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 35532
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35523
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 35215
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35212
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35373
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 35326
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		float L_0 = ___2_t;
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		___2_t = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___1_b;
+		float L_5 = L_4.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___x;
+		float L_8 = ___2_t;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_5, L_7)), L_8))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_a;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_b;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_a;
+		float L_14 = L_13.___y;
+		float L_15 = ___2_t;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_12, L_14)), L_15))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_a;
+		float L_17 = L_16.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_b;
+		float L_19 = L_18.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___0_a;
+		float L_21 = L_20.___z;
+		float L_22 = ___2_t;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_19, L_21)), L_22))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		V_1 = L_23;
+		goto IL_0064;
+	}
+
+IL_0064:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = V_1;
+		return L_24;
+	}
+}
+// Method Definition Index: 35352
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		float L_12 = V_0;
+		float L_13 = V_0;
+		float L_14 = V_1;
+		float L_15 = V_1;
+		float L_16 = V_2;
+		float L_17 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_18;
+		L_18 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), ((float)il2cpp_codegen_multiply(L_14, L_15)))), ((float)il2cpp_codegen_multiply(L_16, L_17))))));
+		V_3 = ((float)L_18);
+		goto IL_0040;
+	}
+
+IL_0040:
+	{
+		float L_19 = V_3;
+		return L_19;
+	}
+}
+// Method Definition Index: 35528
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 35513
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		float L_8 = V_0;
+		float L_9 = V_0;
+		float L_10 = V_1;
+		float L_11 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_12;
+		L_12 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_9)), ((float)il2cpp_codegen_multiply(L_10, L_11))))));
+		V_2 = ((float)L_12);
+		goto IL_002e;
+	}
+
+IL_002e:
+	{
+		float L_13 = V_2;
+		return L_13;
+	}
+}
+// Method Definition Index: 35371
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 35344
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35518
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 35497
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_MoveTowards_m138E823B0F25EF10A2261E57C5706232E8EA9A9A_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_current, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_target, float ___2_maxDistanceDelta, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	int32_t G_B4_0 = 0;
+	int32_t G_B6_0 = 0;
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___1_target;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_current;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___1_target;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___0_current;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		float L_8 = V_0;
+		float L_9 = V_0;
+		float L_10 = V_1;
+		float L_11 = V_1;
+		V_2 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_9)), ((float)il2cpp_codegen_multiply(L_10, L_11))));
+		float L_12 = V_2;
+		if ((((float)L_12) == ((float)(0.0f))))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		float L_13 = ___2_maxDistanceDelta;
+		if ((!(((float)L_13) >= ((float)(0.0f)))))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		float L_14 = V_2;
+		float L_15 = ___2_maxDistanceDelta;
+		float L_16 = ___2_maxDistanceDelta;
+		G_B4_0 = ((((int32_t)((!(((float)L_14) <= ((float)((float)il2cpp_codegen_multiply(L_15, L_16)))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0041;
+	}
+
+IL_0040:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_0041:
+	{
+		G_B6_0 = G_B4_0;
+		goto IL_0044;
+	}
+
+IL_0043:
+	{
+		G_B6_0 = 1;
+	}
+
+IL_0044:
+	{
+		V_5 = (bool)G_B6_0;
+		bool L_17 = V_5;
+		if (!L_17)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = ___1_target;
+		V_6 = L_18;
+		goto IL_0084;
+	}
+
+IL_004f:
+	{
+		float L_19 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_20;
+		L_20 = sqrt(((double)L_19));
+		V_3 = ((float)L_20);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = ___0_current;
+		float L_22 = L_21.___x;
+		float L_23 = V_0;
+		float L_24 = V_3;
+		float L_25 = ___2_maxDistanceDelta;
+		(&V_4)->___x = ((float)il2cpp_codegen_add(L_22, ((float)il2cpp_codegen_multiply(((float)(L_23/L_24)), L_25))));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26 = ___0_current;
+		float L_27 = L_26.___y;
+		float L_28 = V_1;
+		float L_29 = V_3;
+		float L_30 = ___2_maxDistanceDelta;
+		(&V_4)->___y = ((float)il2cpp_codegen_add(L_27, ((float)il2cpp_codegen_multiply(((float)(L_28/L_29)), L_30))));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31 = V_4;
+		V_6 = L_31;
+		goto IL_0084;
+	}
+
+IL_0084:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32 = V_6;
+		return L_32;
+	}
+}
+// Method Definition Index: 35529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		(&V_0)->___z = (0.0f);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 35412
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		float L_0 = ___0_x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
+		float L_1 = ___1_y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_1, (0.0174532924f)));
+		float L_2 = ___2_z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_2, (0.0174532924f)));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3;
+		L_3 = Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49((&V_0), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 35494
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 35325
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___2_t;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_Internal_Slerp_m35A70ECE16468E7E543C14B7396B8183709C8464((&___0_a), (&___1_b), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 35527
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Inequality_mBEA93B5A0E954FEFB863DC61CB209119980EC713_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
+{
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_lhs;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = ___1_rhs;
+		bool L_2;
+		L_2 = Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1_inline(L_0, L_1, NULL);
+		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 80929
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DeviceAdapter_get_isMobile_m32C094A1321F2705FC5B27377B9906A4258DD4D6_inline (DeviceAdapter_tF61D94CA33F5C30916891A1ED8E5C7E747F108C9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/rocha/Documents/GitHub/CucoStudio-CancoesDoHavai/CancoesDoHavai/Assets/Scripts/Game/DeviceAdapter.cs:11>
+		bool L_0 = __this->___U3CisMobileU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 35332
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 35473
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_MoveTowards_m69751B5EC50D8E7127D4BB2C8D908E38808AF45D_inline (float ___0_current, float ___1_target, float ___2_maxDelta, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	float V_1 = 0.0f;
+	{
+		float L_0 = ___1_target;
+		float L_1 = ___0_current;
+		float L_2;
+		L_2 = fabsf(((float)il2cpp_codegen_subtract(L_0, L_1)));
+		float L_3 = ___2_maxDelta;
+		V_0 = (bool)((((int32_t)((!(((float)L_2) <= ((float)L_3)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		float L_5 = ___1_target;
+		V_1 = L_5;
+		goto IL_0026;
+	}
+
+IL_0017:
+	{
+		float L_6 = ___0_current;
+		float L_7 = ___1_target;
+		float L_8 = ___0_current;
+		float L_9;
+		L_9 = Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline(((float)il2cpp_codegen_subtract(L_7, L_8)), NULL);
+		float L_10 = ___2_maxDelta;
+		V_1 = ((float)il2cpp_codegen_add(L_6, ((float)il2cpp_codegen_multiply(L_9, L_10))));
+		goto IL_0026;
+	}
+
+IL_0026:
+	{
+		float L_11 = V_1;
+		return L_11;
+	}
+}
+// Method Definition Index: 35476
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		float L_0 = ___1_b;
+		float L_1 = ___0_a;
+		float L_2;
+		L_2 = fabsf(((float)il2cpp_codegen_subtract(L_0, L_1)));
+		float L_3 = ___0_a;
+		float L_4;
+		L_4 = fabsf(L_3);
+		float L_5 = ___1_b;
+		float L_6;
+		L_6 = fabsf(L_5);
+		float L_7;
+		L_7 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4, L_6, NULL);
+		float L_8 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		float L_9;
+		L_9 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_multiply((9.99999997E-07f), L_7)), ((float)il2cpp_codegen_multiply(L_8, (8.0f))), NULL);
+		V_0 = (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
+		goto IL_0035;
+	}
+
+IL_0035:
+	{
+		bool L_10 = V_0;
+		return L_10;
+	}
+}
+// Method Definition Index: 35479
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___0_t;
+		float L_1 = ___1_length;
+		float L_2;
+		L_2 = Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA_inline(L_0, ((float)il2cpp_codegen_multiply(L_1, (2.0f))), NULL);
+		___0_t = L_2;
+		float L_3 = ___1_length;
+		float L_4 = ___0_t;
+		float L_5 = ___1_length;
+		float L_6;
+		L_6 = fabsf(((float)il2cpp_codegen_subtract(L_4, L_5)));
+		V_0 = ((float)il2cpp_codegen_subtract(L_3, L_6));
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		float L_7 = V_0;
+		return L_7;
+	}
+}
+// Method Definition Index: 35470
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		V_0 = ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		float L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 20869
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 20929
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 20879
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___0_item;
+		List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
+// Method Definition Index: 35185
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}
+// Method Definition Index: 35469
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	float V_1 = 0.0f;
+	bool V_2 = false;
+	{
+		float L_0 = ___0_value;
+		V_0 = (bool)((((float)L_0) < ((float)(0.0f)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		V_1 = (0.0f);
+		goto IL_002d;
+	}
+
+IL_0015:
+	{
+		float L_2 = ___0_value;
+		V_2 = (bool)((((float)L_2) > ((float)(1.0f)))? 1 : 0);
+		bool L_3 = V_2;
+		if (!L_3)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		V_1 = (1.0f);
+		goto IL_002d;
+	}
+
+IL_0029:
+	{
+		float L_4 = ___0_value;
+		V_1 = L_4;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		float L_5 = V_1;
+		return L_5;
+	}
+}
+// Method Definition Index: 35342
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		G_B3_0 = L_3;
+		goto IL_004d;
+	}
+
+IL_0017:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		G_B3_0 = L_13;
+	}
+
+IL_004d:
+	{
+		V_2 = G_B3_0;
+		goto IL_0050;
+	}
+
+IL_0050:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_2;
+		return L_14;
+	}
+}
+// Method Definition Index: 35526
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	bool V_2 = false;
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		float L_8 = V_0;
+		float L_9 = V_0;
+		float L_10 = V_1;
+		float L_11 = V_1;
+		V_2 = (bool)((((float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_9)), ((float)il2cpp_codegen_multiply(L_10, L_11))))) < ((float)(9.99999944E-11f)))? 1 : 0);
+		goto IL_002e;
+	}
+
+IL_002e:
+	{
+		bool L_12 = V_2;
+		return L_12;
+	}
+}
+// Method Definition Index: 35466
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_f;
+		if ((((float)L_0) >= ((float)(0.0f))))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		G_B3_0 = (-1.0f);
+		goto IL_0015;
+	}
+
+IL_0010:
+	{
+		G_B3_0 = (1.0f);
+	}
+
+IL_0015:
+	{
+		V_0 = G_B3_0;
+		goto IL_0018;
+	}
+
+IL_0018:
+	{
+		float L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 35452
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 35478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___0_t;
+		float L_1 = ___0_t;
+		float L_2 = ___1_length;
+		float L_3;
+		L_3 = floorf(((float)(L_1/L_2)));
+		float L_4 = ___1_length;
+		float L_5 = ___1_length;
+		float L_6;
+		L_6 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_subtract(L_0, ((float)il2cpp_codegen_multiply(L_3, L_4)))), (0.0f), L_5, NULL);
+		V_0 = L_6;
+		goto IL_001b;
+	}
+
+IL_001b:
+	{
+		float L_7 = V_0;
+		return L_7;
+	}
+}
+// Method Definition Index: 35355
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_6;
+		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
+		return ((float)L_6);
+	}
+}
+// Method Definition Index: 35467
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	float V_2 = 0.0f;
+	{
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		V_0 = (bool)((((float)L_0) < ((float)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		float L_3 = ___1_min;
+		___0_value = L_3;
+		goto IL_0019;
+	}
+
+IL_000e:
+	{
+		float L_4 = ___0_value;
+		float L_5 = ___2_max;
+		V_1 = (bool)((((float)L_4) > ((float)L_5))? 1 : 0);
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		float L_7 = ___2_max;
+		___0_value = L_7;
+	}
+
+IL_0019:
+	{
+		float L_8 = ___0_value;
+		V_2 = L_8;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		float L_9 = V_2;
+		return L_9;
+	}
+}

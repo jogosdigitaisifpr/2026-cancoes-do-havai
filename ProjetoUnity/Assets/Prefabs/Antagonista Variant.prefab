@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8041988047949336793
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1223170837001145755, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: blockingCollider
+      value: 
+      objectReference: {fileID: 4535218577129713423}
+    - target: {fileID: 2904691087991132447, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6388504073182290032, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_Name
+      value: Antagonista Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8488370651976484811, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8488370651976484811, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -5675716643971599528, guid: 7afff3327bd591d6cb0a05060e8e913f, type: 3}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 43.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8972734272121872350, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 4315389653554541743, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+    - {fileID: 6381778573219295080, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6388504073182290032, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6193524514537228898}
+    - targetCorrespondingSourceObject: {fileID: 2904691087991132447, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4535218577129713423}
+    - targetCorrespondingSourceObject: {fileID: 2904691087991132447, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6801215622295149338}
+  m_SourcePrefab: {fileID: 100100000, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+--- !u!1 &3977354800237883561 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6388504073182290032, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+  m_PrefabInstance: {fileID: 8041988047949336793}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6193524514537228898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3977354800237883561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -553460392
+      Data2: 1280001582
+      Data3: 918462108
+      Data4: 1143445323
+    Path: event:/character/npc_sickcough
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!1 &5176158395283096006 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2904691087991132447, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+  m_PrefabInstance: {fileID: 8041988047949336793}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &4535218577129713423
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5176158395283096006}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.009773254, y: 0}
+  m_Radius: 1.4440727
+--- !u!114 &6801215622295149338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5176158395283096006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c67aa166e61d95c4eb7036852059183c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interactable
+  OnInteract:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: SingManager, Assembly-CSharp
+        m_MethodName: StartSong
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: b35083d417f7983c39d19a4023723be4, type: 2}
+          m_ObjectArgumentAssemblyTypeName: Song, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: SingManager, Assembly-CSharp
+        m_MethodName: RegisterCaller
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 9179306772763450690}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.MonoBehaviour, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &9179306772763450690 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1223170837001145755, guid: b926a3af7b91686608fec89db5b24141, type: 3}
+  m_PrefabInstance: {fileID: 8041988047949336793}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3977354800237883561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b4507b63b71295e9ad4222fb3ee4241, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VersusBird
